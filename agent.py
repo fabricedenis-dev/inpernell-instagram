@@ -33,7 +33,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 import kategorien
@@ -423,11 +423,43 @@ def punkt_warten():
         time.sleep(rest)
 
 
+def schon_online(basis, ig_id, token, caption, story=False, stunden=6):
+    """Doppelpost-Sperre: Gibt die ID eines Beitrags zurück, der in den letzten Stunden schon mit derselben ersten
+    Bildtextzeile (bzw. als Story) veröffentlicht wurde – sonst None. Fragt Instagram selbst, ist also unabhängig
+    davon, ob der Arbeitsstand im Repository aktuell ist."""
+    try:
+        if story:
+            daten = http(f"{basis}/{ig_id}/stories?" + urllib.parse.urlencode(
+                {"fields": "id,timestamp", "access_token": token})).get("data", [])
+        else:
+            daten = http(f"{basis}/{ig_id}/media?" + urllib.parse.urlencode(
+                {"fields": "id,timestamp,caption", "limit": 15, "access_token": token})).get("data", [])
+    except Exception as e:                                   # Prüfung darf das Posten nicht verhindern
+        print("::warning::Doppelpost-Prüfung nicht möglich:", str(e)[:160])
+        return None
+    grenze = datetime.now(timezone.utc) - timedelta(hours=stunden)
+    erste = (caption or "").strip().split("\n")[0][:60]
+    for m in daten:
+        try:
+            ts = datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z")
+        except Exception:
+            continue
+        if ts < grenze:
+            continue
+        if story or (erste and (m.get("caption") or "").strip().split("\n")[0][:60] == erste):
+            return m["id"]
+    return None
+
+
 def veroeffentlichen(token, caption, bild_url=None, video_url=None, titelbild_url=None, story_url=None,
                      bild_urls=None):
     """Bild, Reel oder Story über die offizielle Instagram-Schnittstelle veröffentlichen; gibt die ID zurück."""
     basis, ig_id, name = instagram_konto(token)
     print("Instagram-Konto:", name, "· Schnittstelle:", basis.split("//")[1].split("/")[0])
+    vorhanden = schon_online(basis, ig_id, token, caption, story=bool(story_url))
+    if vorhanden:
+        print(f"::warning::Dieser Beitrag ist bereits online (ID {vorhanden}) – NICHT erneut veröffentlicht.")
+        return vorhanden
     def warten(container, runden, pause):
         for _ in range(runden):
             status = http(f"{basis}/{container}?" + urllib.parse.urlencode({"fields": "status_code,status",
@@ -465,6 +497,10 @@ def veroeffentlichen(token, caption, bild_url=None, video_url=None, titelbild_ur
     container = http(f"{basis}/{ig_id}/media", daten)["id"]
     warten(container, runden, pause)
     punkt_warten()
+    vorhanden = schon_online(basis, ig_id, token, caption, story=bool(story_url))   # zweite Prüfung direkt davor
+    if vorhanden:
+        print(f"::warning::Inzwischen bereits online (ID {vorhanden}) – NICHT erneut veröffentlicht.")
+        return vorhanden
     return http(f"{basis}/{ig_id}/media_publish", {"creation_id": container, "access_token": token})["id"]
 
 
