@@ -1,0 +1,313 @@
+{
+ "hook": "POV: Der Fachkräftemangel wird richtig schlimm",
+ "hintergrund": "assets/sketche/bg_strasse.png",
+ "musik": "assets/musik/monkeys_spinning_monkeys_kevin_macleod.mp3",
+ "links": "chef",
+ "figuren": {
+  "chef": {
+   "typ": "CHEF",
+   "stimme": "IWm8DnJ4NGjFI7QAM5lM"
+  },
+  "bewerber": {
+   "typ": "BEWERBER",
+   "stimme": "JNpQqni9iUx1Jxy9h0P1"
+  }
+ },
+ "dialog": [
+  {
+   "wer": "chef",
+   "sprich": "[aggressive] Das ist ein Überfall!",
+   "pose": {
+    "augen": "gross",
+    "mund": "zaehne",
+    "brauen": [
+     18,
+     0
+    ],
+    "arm_l": [
+     100,
+     150
+    ],
+    "faust": [
+     true,
+     false
+    ]
+   },
+   "einst": "total",
+   "gegen": {
+    "augen": "gross",
+    "mund": "offen",
+    "brauen": [
+     -14,
+     18
+    ]
+   }
+  },
+  {
+   "wer": "bewerber",
+   "sprich": "[scared] Was? Ich hab kein Geld. Ich warte seit einer Stunde auf den Bus.",
+   "pose": {
+    "augen": "gross",
+    "mund": "offen",
+    "brauen": [
+     -14,
+     18
+    ]
+   }
+  },
+  {
+   "wer": "chef",
+   "sprich": "[aggressive] Ich will kein Geld. Ich will dich.",
+   "pose": {
+    "augen": "gross",
+    "mund": "zaehne",
+    "brauen": [
+     18,
+     0
+    ],
+    "arm_l": [
+     100,
+     150
+    ],
+    "faust": [
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "wer": "bewerber",
+   "sprich": "[shocked] Mich?",
+   "pose": {
+    "augen": "gross",
+    "mund": "offen",
+    "brauen": [
+     -14,
+     18
+    ]
+   }
+  },
+  {
+   "wer": "chef",
+   "sprich": "[suspicious] Du siehst aus wie eine Fachkraft. Was machst du beruflich?",
+   "pose": {
+    "augen": "genervt",
+    "mund": "skeptisch",
+    "brauen": [
+     12,
+     0
+    ]
+   }
+  },
+  {
+   "wer": "bewerber",
+   "sprich": "[nervous] Elektriker.",
+   "pose": {
+    "augen": "gross",
+    "mund": "neutral",
+    "brauen": [
+     -10,
+     12
+    ]
+   }
+  },
+  {
+   "wer": "chef",
+   "sprich": "[gasping] Elektriker? Bitte, keine hektischen Bewegungen.",
+   "pose": {
+    "augen": "gross",
+    "mund": "offen",
+    "brauen": [
+     -16,
+     20
+    ],
+    "arm_l": [
+     60,
+     60
+    ],
+    "arm_r": [
+     60,
+     60
+    ]
+   },
+   "zoom": true
+  },
+  {
+   "wer": "bewerber",
+   "sprich": "[confused] Okay. Und was willst du jetzt?",
+   "pose": {
+    "augen": "genervt",
+    "mund": "skeptisch",
+    "brauen": [
+     12,
+     0
+    ]
+   }
+  },
+  {
+   "wer": "chef",
+   "sprich": "[pleading] Du fängst Montag bei mir an. Unbefristet.",
+   "pose": {
+    "mund": "grinsen",
+    "brauen": [
+     -14,
+     16
+    ]
+   }
+  },
+  {
+   "wer": "bewerber",
+   "sprich": "[cool] Und was zahlst du?",
+   "pose": {
+    "augen": "genervt",
+    "mund": "neutral",
+    "brauen": [
+     10,
+     0
+    ]
+   }
+  },
+  {
+   "wer": "chef",
+   "sprich": "[desperate] Was willst du?",
+   "pose": {
+    "augen": "gross",
+    "mund": "zaehne",
+    "brauen": [
+     -14,
+     18
+    ]
+   }
+  },
+  {
+   "wer": "bewerber",
+   "sprich": "[cool] Viel.",
+   "pose": {
+    "augen": "genervt",
+    "mund": "grinsen",
+    "brauen": [
+     6,
+     0
+    ]
+   }
+  },
+  {
+   "wer": "chef",
+   "sprich": "[eager] Deal. Plus Dienstwagen.",
+   "pose": {
+    "mund": "lachen",
+    "brauen": [
+     -10,
+     10
+    ]
+   }
+  },
+  {
+   "wer": "bewerber",
+   "sprich": "[skeptical] Mit Sitzheizung?",
+   "pose": {
+    "augen": "genervt",
+    "mund": "skeptisch",
+    "brauen": [
+     12,
+     0
+    ]
+   }
+  },
+  {
+   "wer": "chef",
+   "sprich": "[eager] Mit Massagesitz.",
+   "pose": {
+    "mund": "lachen",
+    "brauen": [
+     -10,
+     10
+    ]
+   }
+  },
+  {
+   "wer": "bewerber",
+   "sprich": "[friendly] Okay. Was geht? Wie heißt du eigentlich?",
+   "pose": {
+    "mund": "lachen",
+    "brauen": [
+     -10,
+     10
+    ]
+   }
+  },
+  {
+   "wer": "chef",
+   "sprich": "[proud] Jürgen. Ich hab einen Handwerksbetrieb in Villingen.",
+   "pose": {
+    "mund": "grinsen",
+    "brauen": [
+     -8,
+     8
+    ]
+   }
+  },
+  {
+   "wer": "bewerber",
+   "sprich": "[friendly] Komm, wir gehen ein Stück zusammen.",
+   "pose": {
+    "mund": "laecheln",
+    "brauen": [
+     -6,
+     6
+    ]
+   },
+   "einst": "total",
+   "gegen": {
+    "mund": "lachen",
+    "brauen": [
+     -10,
+     10
+    ]
+   }
+  },
+  {
+   "wer": "chef",
+   "sprich": "[worried] Gerne. Aber pass auf dich auf.",
+   "pose": {
+    "mund": "neutral",
+    "brauen": [
+     -12,
+     14
+    ]
+   }
+  },
+  {
+   "wer": "bewerber",
+   "sprich": "[confused] Warum?",
+   "pose": {
+    "augen": "genervt",
+    "mund": "skeptisch",
+    "brauen": [
+     12,
+     0
+    ]
+   }
+  },
+  {
+   "wer": "chef",
+   "sprich": "[serious] Hier laufen nachts viele Chefs rum, die Elektriker suchen.",
+   "pose": {
+    "augen": "genervt",
+    "mund": "neutral",
+    "brauen": [
+     10,
+     0
+    ]
+   },
+   "badumtss": 0.3
+  }
+ ],
+ "ausklang": 1.0,
+ "abspann": [
+  "Fachkräfte gesucht?",
+  "Wir finden sie für dich.",
+  "Ganz ohne Überfall."
+ ],
+ "abspann_dauer": 3.0
+}
