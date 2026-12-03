@@ -1,12 +1,13 @@
 {
  "hook": "Wenn du im Vorstellungsgespräch ehrlich antwortest",
- "hintergrund": "assets/sketche/bg_buero.png",
+ "hintergrund": "assets/sketche/bg_buero_hell.png",
  "musik": "assets/musik/monkeys_spinning_monkeys_kevin_macleod.mp3",
  "links": "personalerin",
  "figuren": {
   "personalerin": {
    "typ": "PERSONALERIN",
-   "stimme": "zKHQdbB8oaQ7roNTiDTK"
+   "stimme": "zKHQdbB8oaQ7roNTiDTK",
+   "tisch": true
   },
   "bewerber": {
    "typ": "BEWERBER",
@@ -391,5 +392,6 @@
   "Wir finden den Job dazu.",
   "Top Jobs aus der Region."
  ],
- "abspann_dauer": 3.0
+ "abspann_dauer": 3.0,
+ "stil": "hell"
 }

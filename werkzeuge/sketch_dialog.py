@@ -118,11 +118,46 @@ def haeppchen(zl, rel):
         akt.append(j)
     gruppen.append(akt)
     g = next(gr for gr in gruppen if i in gr)
+    haeppchen.aktuell = g.index(i)
     return [w[x] for x in g]
+
+
+HELL = False      # heller Look: Großbuchstaben, aktuelles Wort orange hinterlegt
+
+
+def tisch(img, x0, x1, y, tief):
+    """Schreibtisch im Vordergrund (Platte, Front, Laptop, Papier)."""
+    d = ImageDraw.Draw(img)
+    k = (20, 20, 24)
+    b = x1 - x0
+    d.rectangle([x0, y + 70, x1, y + tief], fill=(205, 160, 100), outline=k, width=7)
+    d.rectangle([x0 - 20, y, x1 + 20, y + 74], fill=(232, 190, 128), outline=k, width=7)
+    d.rounded_rectangle([x0 + b * 0.68, y - b * 0.16, x0 + b * 0.92, y], radius=8, fill=(84, 90, 104), outline=k, width=6)
+    d.polygon([(x0 + b * 0.08, y - 30), (x0 + b * 0.30, y - 30), (x0 + b * 0.33, y), (x0 + b * 0.06, y)],
+              fill=(255, 255, 255), outline=k)
 
 
 def untertitel(img, teile):
     if not teile:
+        return
+    if HELL:
+        d = ImageDraw.Draw(img)
+        gr = 76
+        gross = [(t.upper().replace("SS", "SS"), st) for t, st in teile]
+        while gr > 40 and d.textlength(" ".join(t for t, _ in gross), font=font("h800", gr)) > 960:
+            gr -= 4
+        f = font("h800", gr)
+        breiten = [d.textlength(t + " ", font=f) for t, _ in gross]
+        leer = d.textlength(" ", font=f)
+        x = W // 2 - (sum(breiten) - leer) / 2
+        akt = getattr(haeppchen, "aktuell", 0)
+        for n, ((t, st), bw) in enumerate(zip(gross, breiten)):
+            if n == akt:
+                d.rounded_rectangle([x - 14, SUB_Y - gr * 0.66, x + bw - leer + 14, SUB_Y + gr * 0.66], radius=12,
+                                    fill=(237, 109, 5))
+            d.text((x, SUB_Y), t, font=f, fill=(255, 90, 90) if st else (255, 255, 255), anchor="lm", stroke_width=8,
+                   stroke_fill=(10, 10, 14))
+            x += bw
         return
     d = ImageDraw.Draw(img)
     gr = 74
@@ -214,11 +249,15 @@ def frame(sk, zeilen, zeit, k, blinz, gesamt):
                 dx = (1 if f != sk.links else -1) * (r ** 1.6) * 900
                 p = {**p, "arm_l": (95, 100), "arm_r": (95, 100), "mund": "laecheln", "augen": "zu"}
             setze(img, sk.ebene(f, x, 1836 if sk.figuren[f].get("bein") == "sitzen" else 1790, 1.2, **p), dx=dx, dy=wip if f == wer else -wip)
+            if sk.cfg["figuren"][f].get("tisch"):
+                tisch(img, x - 250, x + 250, 1380, 440)
     else:
         seite = "links" if wer == sk.links else "rechts"
         img = (sk.bg_figur.get(wer) or sk.bg_nah[seite]).copy()
         x = 470 if wer == sk.links else 610
         setze(img, sk.ebene(wer, x, 2052 if sk.figuren[wer].get("bein") == "sitzen" else 2330, 1.85, **pose), dy=wip)
+        if sk.cfg["figuren"][wer].get("tisch"):
+            tisch(img, -10, W + 10, 1450, 520)
     img = img.convert("RGB")
     if z.get("zoom") and rel > 0:
         zz = 1 + 0.22 * min(1, rel / max(0.3, akt["ende"] - akt["start"] + z.get("nach", 0)))
@@ -232,6 +271,10 @@ def frame(sk, zeilen, zeit, k, blinz, gesamt):
         sms_karte(img, z["sms"], rel + z.get("vor", 0.12))
     untertitel(img, haeppchen(akt, rel))
     img = img.convert("RGBA")
+    if HELL:                                             # weißes Logo braucht auf hellem Grund ein Navy-Feld
+        x0, y0 = rd.LOGO_XY
+        ImageDraw.Draw(img).rounded_rectangle([x0 - 18, y0 - 14, x0 + rd.LOGO_BREITE + 18, y0 + 76], radius=16,
+                                              fill=(*NAVY, 255))
     rd.logo_marke(img)
     return img.convert("RGB")
 
@@ -350,6 +393,9 @@ def tonspur(sk, zeilen, gesamt):
 
 
 def main(pfad, ziel):
+    global HELL
+    HELL = json.load(open(pfad, encoding="utf-8")).get("stil") == "hell"
+    sm.SCHLANK = HELL
     sk = Sketch(pfad)
     zeilen, ende_dialog = bauen(sk)
     gesamt = ende_dialog + sk.cfg.get("abspann_dauer", 3.0)
