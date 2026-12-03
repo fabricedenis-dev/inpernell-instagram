@@ -1,0 +1,314 @@
+{
+ "hook": "Wenn du im Vorstellungsgespräch ehrlich antwortest",
+ "hintergrund": "assets/sketche/bg_buero.png",
+ "musik": "assets/musik/monkeys_spinning_monkeys_kevin_macleod.mp3",
+ "links": "personalerin",
+ "figuren": {
+  "personalerin": {
+   "typ": "PERSONALERIN",
+   "stimme": "zKHQdbB8oaQ7roNTiDTK"
+  },
+  "bewerber": {
+   "typ": "BEWERBER",
+   "stimme": "JNpQqni9iUx1Jxy9h0P1"
+  },
+  "zweiter": {
+   "typ": "KUMPEL",
+   "stimme": "aTTiK3YzK3dXETpuDE2h"
+  }
+ },
+ "dialog": [
+  {
+   "wer": "personalerin",
+   "sprich": "[friendly] Und warum willst du bei uns arbeiten?",
+   "pose": {
+    "mund": "laecheln",
+    "brauen": [
+     -6,
+     6
+    ]
+   },
+   "einst": "total",
+   "gegen": {
+    "mund": "laecheln",
+    "brauen": [
+     -6,
+     6
+    ]
+   }
+  },
+  {
+   "wer": "bewerber",
+   "sprich": "[unsure] Weil ihr die Einzigen wart, die zurückgerufen haben?",
+   "pose": {
+    "mund": "grinsen",
+    "brauen": [
+     -10,
+     12
+    ]
+   }
+  },
+  {
+   "wer": "personalerin",
+   "sprich": "[laughing] Haha. Nein, ganz ehrlich jetzt.",
+   "pose": {
+    "mund": "lachen",
+    "brauen": [
+     -10,
+     10
+    ]
+   }
+  },
+  {
+   "wer": "bewerber",
+   "sprich": "[serious] Ganz ehrlich? Okay.",
+   "pose": {
+    "augen": "genervt",
+    "mund": "neutral",
+    "brauen": [
+     10,
+     0
+    ]
+   }
+  },
+  {
+   "wer": "bewerber",
+   "sprich": "[intense] Hast du in letzter Zeit mal auf deinen Kontoauszug geschaut?",
+   "pose": {
+    "augen": "gross",
+    "mund": "offen",
+    "brauen": [
+     14,
+     0
+    ],
+    "arm_l": [
+     70,
+     140
+    ]
+   }
+  },
+  {
+   "wer": "bewerber",
+   "sprich": "[ranting] Miete kostet Geld. Strom kostet Geld. Essen kostet Geld.",
+   "pose": {
+    "augen": "gross",
+    "mund": "zaehne",
+    "brauen": [
+     18,
+     0
+    ],
+    "arm_l": [
+     120,
+     170
+    ],
+    "faust": [
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "wer": "bewerber",
+   "sprich": "[outraged] Sogar Luft kostet Geld! An der Tankstelle. Für den Reifen!",
+   "pose": {
+    "augen": "gross",
+    "mund": "zaehne",
+    "brauen": [
+     18,
+     0
+    ],
+    "arm_l": [
+     120,
+     170
+    ],
+    "faust": [
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "wer": "bewerber",
+   "sprich": "[ranting] Ich hab nie darum gebeten, hier zu sein.",
+   "pose": {
+    "augen": "gross",
+    "mund": "offen",
+    "brauen": [
+     14,
+     0
+    ],
+    "arm_l": [
+     70,
+     140
+    ]
+   }
+  },
+  {
+   "wer": "bewerber",
+   "sprich": "[desperate] Aber jetzt bin ich hier. Und ich brauche Sachen. Sachen kosten Geld.",
+   "pose": {
+    "augen": "gross",
+    "mund": "zaehne",
+    "brauen": [
+     -14,
+     16
+    ]
+   }
+  },
+  {
+   "wer": "personalerin",
+   "sprich": "[moved] Wow. Das ist ehrlich.",
+   "pose": {
+    "augen": "zu",
+    "mund": "neutral",
+    "brauen": [
+     -14,
+     16
+    ]
+   }
+  },
+  {
+   "wer": "bewerber",
+   "sprich": "[dreamy] Manchmal will ich alles hinschmeißen. Auf eine Alm ziehen. Ziegen hüten.",
+   "pose": {
+    "augen": "zu",
+    "mund": "laecheln",
+    "brauen": [
+     -10,
+     10
+    ]
+   }
+  },
+  {
+   "wer": "personalerin",
+   "sprich": "[softly] Und warum machst du es nicht?",
+   "pose": {
+    "augen": "zu",
+    "mund": "neutral",
+    "brauen": [
+     -14,
+     16
+    ]
+   }
+  },
+  {
+   "wer": "bewerber",
+   "sprich": "[deadpan] Die Alm will auch Miete.",
+   "pose": {
+    "augen": "genervt",
+    "mund": "neutral",
+    "brauen": [
+     10,
+     0
+    ]
+   },
+   "zoom": true,
+   "grillen_nach": 1.2,
+   "nach": 1.2
+  },
+  {
+   "wer": "personalerin",
+   "sprich": "[emotional] Fang hier nicht an.",
+   "pose": {
+    "augen": "gross",
+    "mund": "neutral",
+    "brauen": [
+     -14,
+     18
+    ]
+   }
+  },
+  {
+   "wer": "bewerber",
+   "sprich": "[confused] Aber ich brauche doch Geld!",
+   "pose": {
+    "augen": "gross",
+    "mund": "offen",
+    "brauen": [
+     -14,
+     18
+    ]
+   }
+  },
+  {
+   "wer": "personalerin",
+   "sprich": "[emotional] Du gehörst auf die Alm. Zu den Ziegen. Geh!",
+   "pose": {
+    "augen": "zu",
+    "mund": "offen",
+    "brauen": [
+     -14,
+     16
+    ],
+    "arm_l": [
+     120,
+     170
+    ]
+   }
+  },
+  {
+   "wer": "bewerber",
+   "sprich": "[touched] Danke.",
+   "pose": {
+    "augen": "zu",
+    "mund": "laecheln",
+    "brauen": [
+     -12,
+     12
+    ]
+   },
+   "einst": "abgang",
+   "gegen": {
+    "augen": "zu",
+    "mund": "neutral",
+    "brauen": [
+     -14,
+     16
+    ]
+   },
+   "nach": 1.2
+  },
+  {
+   "wer": "personalerin",
+   "sprich": "[composed] Der Nächste, bitte.",
+   "pose": {
+    "mund": "laecheln",
+    "brauen": [
+     -6,
+     6
+    ]
+   }
+  },
+  {
+   "wer": "zweiter",
+   "sprich": "[eager] Hallo! Ich liebe neue Herausforderungen und arbeite gerne im Team.",
+   "pose": {
+    "mund": "lachen",
+    "brauen": [
+     -10,
+     10
+    ]
+   }
+  },
+  {
+   "wer": "personalerin",
+   "sprich": "[suspicious] Was zahlst du eigentlich für deine Miete?",
+   "pose": {
+    "augen": "genervt",
+    "mund": "skeptisch",
+    "brauen": [
+     12,
+     0
+    ]
+   },
+   "badumtss": 0.3
+  }
+ ],
+ "ausklang": 1.0,
+ "abspann": [
+  "Ehrlich währt am längsten.",
+  "Wir finden den Job,",
+  "der deine Miete zahlt."
+ ],
+ "abspann_dauer": 3.0
+}
