@@ -1,0 +1,435 @@
+{
+ "titel": [
+  "Direktvermittlung",
+  "erklärt von Pinguinen"
+ ],
+ "stimme": "87AwpS6yC86wa2WglbsK",
+ "musik": "assets/musik/carefree_kevin_macleod.mp3",
+ "szenen": [
+  {
+   "sprich": "[deadpan] Direktvermittlung. Erklärt von Pinguinen.",
+   "teile": [
+    {
+     "bild": "pinguin",
+     "x": 540,
+     "y": 1250,
+     "h": 640
+    }
+   ]
+  },
+  {
+   "sprich": "[deadpan] Pinguin sucht neuen Job.",
+   "teile": [
+    {
+     "bild": "pinguin",
+     "x": 540,
+     "y": 1250,
+     "h": 600
+    },
+    {
+     "frage": [
+      760,
+      700
+     ]
+    }
+   ]
+  },
+  {
+   "sprich": "[deadpan] Pinguin geht zu Zeitarbeitsfirma.",
+   "teile": [
+    {
+     "bild": "pinguin",
+     "x": 300,
+     "y": 1250,
+     "h": 520
+    },
+    {
+     "bild": "buero",
+     "x": 780,
+     "y": 1250,
+     "h": 520
+    },
+    {
+     "schild": "ZEITARBEIT",
+     "x": 780,
+     "y": 660,
+     "farbe": [
+      120,
+      120,
+      130
+     ]
+    }
+   ]
+  },
+  {
+   "sprich": "[deadpan] Zeitarbeitsfirma sagt: Du arbeitest bei Firma Eisberg.",
+   "teile": [
+    {
+     "bild": "pinguin",
+     "x": 300,
+     "y": 1250,
+     "h": 560,
+     "deko": [
+      "krawatte_grau"
+     ]
+    },
+    {
+     "bild": "eisberg",
+     "x": 820,
+     "y": 1250,
+     "h": 380,
+     "ab": 1.2
+    },
+    {
+     "schild": "FIRMA EISBERG",
+     "x": 820,
+     "y": 800,
+     "ab": 1.2
+    }
+   ]
+  },
+  {
+   "sprich": "[deadpan] Aber angestellt bist du bei uns.",
+   "teile": [
+    {
+     "bild": "pinguin",
+     "x": 300,
+     "y": 1250,
+     "h": 560,
+     "deko": [
+      "krawatte_grau"
+     ]
+    },
+    {
+     "zettel": [
+      "Arbeitsvertrag",
+      "Arbeitgeber:",
+      "Zeitarbeitsfirma"
+     ],
+     "x": 770,
+     "y": 900
+    }
+   ]
+  },
+  {
+   "sprich": "[deadpan] Firma Eisberg zahlt für Pinguin viele Fische.",
+   "teile": [
+    {
+     "bild": "eisberg",
+     "x": 300,
+     "y": 1250,
+     "h": 380
+    },
+    {
+     "pfeil": [
+      480,
+      1050,
+      620,
+      1050
+     ]
+    },
+    {
+     "bild": "fische",
+     "x": 820,
+     "y": 1250,
+     "h": 380,
+     "ab": 0.8
+    }
+   ]
+  },
+  {
+   "sprich": "[deadpan] Zeitarbeitsfirma behält ein paar davon.",
+   "teile": [
+    {
+     "bild": "pinguin",
+     "x": 300,
+     "y": 1250,
+     "h": 560,
+     "deko": [
+      "krawatte_grau"
+     ]
+    },
+    {
+     "bild": "fische",
+     "x": 780,
+     "y": 1250,
+     "h": 260
+    },
+    {
+     "pfeil": [
+      640,
+      1100,
+      460,
+      1100
+     ],
+     "ab": 0.6
+    }
+   ]
+  },
+  {
+   "sprich": "[deadpan] Pinguin arbeitet hart. Will bei Eisberg bleiben.",
+   "teile": [
+    {
+     "bild": "pinguin",
+     "x": 320,
+     "y": 1250,
+     "h": 560,
+     "deko": [
+      "helm"
+     ]
+    },
+    {
+     "bild": "eisberg",
+     "x": 820,
+     "y": 1250,
+     "h": 380,
+     "ab": 1.0
+    }
+   ]
+  },
+  {
+   "sprich": "[deadpan] Eisberg sagt: Du bist nicht unser Pinguin.",
+   "teile": [
+    {
+     "bild": "eisberg",
+     "x": 320,
+     "y": 1250,
+     "h": 420
+    },
+    {
+     "bild": "pinguin",
+     "x": 800,
+     "y": 1250,
+     "h": 480,
+     "spiegeln": true
+    }
+   ]
+  },
+  {
+   "sprich": "[sad] Pinguin traurig.",
+   "teile": [
+    {
+     "bild": "pinguin",
+     "x": 540,
+     "y": 1250,
+     "h": 600,
+     "deko": [
+      "traene",
+      "wolke"
+     ]
+    }
+   ]
+  },
+  {
+   "sprich": "[deadpan] Dann kommt Inpernell-Pinguin.",
+   "teile": [
+    {
+     "bild": "pinguin",
+     "x": 540,
+     "y": 1250,
+     "h": 600,
+     "deko": [
+      "krawatte"
+     ]
+    },
+    {
+     "schild": "INPERNELL",
+     "x": 540,
+     "y": 560,
+     "farbe": [
+      237,
+      109,
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "sprich": "[deadpan] Inpernell-Pinguin bringt Pinguin direkt zu Firma Eisberg.",
+   "teile": [
+    {
+     "bild": "pinguin",
+     "x": 200,
+     "y": 1250,
+     "h": 440,
+     "deko": [
+      "krawatte"
+     ]
+    },
+    {
+     "bild": "pinguin",
+     "x": 440,
+     "y": 1250,
+     "h": 440,
+     "ab": 0.3
+    },
+    {
+     "pfeil": [
+      570,
+      1050,
+      690,
+      1050
+     ],
+     "ab": 1.0
+    },
+    {
+     "bild": "eisberg",
+     "x": 880,
+     "y": 1250,
+     "h": 340,
+     "ab": 1.0
+    }
+   ]
+  },
+  {
+   "sprich": "[deadpan] Pinguin unterschreibt. Festanstellung bei Eisberg.",
+   "teile": [
+    {
+     "bild": "pinguin",
+     "x": 300,
+     "y": 1250,
+     "h": 560
+    },
+    {
+     "zettel": [
+      "Arbeitsvertrag",
+      "Arbeitgeber:",
+      "Firma Eisberg"
+     ],
+     "x": 770,
+     "y": 900
+    }
+   ]
+  },
+  {
+   "sprich": "[happy] Alle Fische für Pinguin.",
+   "teile": [
+    {
+     "bild": "pinguin",
+     "x": 320,
+     "y": 1250,
+     "h": 560,
+     "huepfen": true
+    },
+    {
+     "bild": "fische",
+     "x": 780,
+     "y": 1250,
+     "h": 440
+    }
+   ]
+  },
+  {
+   "sprich": "[curious] Und wer bezahlt Inpernell-Pinguin?",
+   "teile": [
+    {
+     "bild": "pinguin",
+     "x": 540,
+     "y": 1250,
+     "h": 600,
+     "deko": [
+      "krawatte"
+     ]
+    },
+    {
+     "frage": [
+      780,
+      680
+     ]
+    }
+   ]
+  },
+  {
+   "sprich": "[deadpan] Firma Eisberg. Für Pinguin kostenlos.",
+   "teile": [
+    {
+     "bild": "eisberg",
+     "x": 300,
+     "y": 1250,
+     "h": 380
+    },
+    {
+     "pfeil": [
+      480,
+      1050,
+      620,
+      1050
+     ]
+    },
+    {
+     "bild": "pinguin",
+     "x": 820,
+     "y": 1250,
+     "h": 480,
+     "deko": [
+      "krawatte"
+     ]
+    },
+    {
+     "schild": "0 FISCHE FÜR DICH",
+     "x": 540,
+     "y": 560,
+     "farbe": [
+      237,
+      109,
+      5
+     ],
+     "ab": 1.2
+    }
+   ]
+  },
+  {
+   "sprich": "[happy] Pinguin glücklich. Kauft neues Auto. Neues Haus.",
+   "teile": [
+    {
+     "bild": "pinguin",
+     "x": 540,
+     "y": 1250,
+     "h": 520,
+     "huepfen": true,
+     "deko": [
+      "brille"
+     ]
+    },
+    {
+     "bild": "auto",
+     "x": 250,
+     "y": 1290,
+     "h": 200,
+     "ab": 1.2
+    },
+    {
+     "bild": "haus",
+     "x": 850,
+     "y": 1250,
+     "h": 340,
+     "ab": 2.0
+    }
+   ]
+  },
+  {
+   "sprich": "[deadpan] Moral: Kein Fisch für Zwischenhändler.",
+   "teile": [
+    {
+     "bild": "pinguin",
+     "x": 540,
+     "y": 1250,
+     "h": 560,
+     "deko": [
+      "brille"
+     ]
+    },
+    {
+     "text": "Kein Fisch für Zwischenhändler.",
+     "y": 560,
+     "gr": 54
+    }
+   ]
+  }
+ ],
+ "abspann": [
+  "Wir bringen dich direkt",
+  "zum Arbeitgeber.",
+  "Für dich kostenlos."
+ ]
+}
