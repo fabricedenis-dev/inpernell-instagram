@@ -65,7 +65,14 @@ def _glied(st, x0, y0, w1, w2, l1, l2, b=11):
     return x2, y2, w2
 
 
+SCHLANK = False   # True: schlanker Körper, dünnere Linien, Fäustlingshände (Meme-Cartoon-Look)
+
+
 def _hand(st, x, y, w, faust=False):
+    if SCHLANK:
+        dx, dy = math.sin(math.radians(w)), math.cos(math.radians(w))
+        st.ellipse(x + dx * 8, y + dy * 8, 19, 23, HAND, b=4)
+        return
     if faust:
         st.ellipse(x, y, 24, 22, HAND, b=4)
         return
@@ -139,23 +146,25 @@ def figur(img, x, y_fuss, groesse=1.0, spiegeln=False,
     d = ImageDraw.Draw(ebene)
     st = _Stift(d, x, y_fuss, groesse, -1 if spiegeln else 1)
 
+    GB = 8 if SCHLANK else 11
+    BX = 22 if SCHLANK else 34
     sitz = bein == "sitzen"
     huefte = -230 if sitz else -380
     t_oben = huefte - 290
     # Beine
     for sx in (-1, 1):
         if sitz:
-            st.linie([(sx * 40, huefte), (sx * 70, huefte + 40), (sx * 74, -10), (sx * 74 + sx * 26, 0)], 11)
+            st.linie([(sx * 40, huefte), (sx * 70, huefte + 40), (sx * 74, -10), (sx * 74 + sx * 26, 0)], GB)
         else:
-            st.linie([(sx * 34, huefte), (sx * 40, -4), (sx * 40 + sx * 30, 0)], 11)
+            st.linie([(sx * BX, huefte), (sx * (BX + 4), -4), (sx * (BX + 4) + sx * 28, 0)], GB)
     # Arme hinter dem Oberkörper beginnen
     sch_y = t_oben + 34
     hand = []
     for sx, (w1, w2), fa in ((-1, arm_l, faust[0]), (1, arm_r, faust[1])):
-        xh, yh, wh = _glied(st, sx * 70, sch_y, sx * w1, sx * w2, 150, 140)
+        xh, yh, wh = _glied(st, sx * (44 if SCHLANK else 70), sch_y, sx * w1, sx * w2, 150, 140, GB)
         hand.append((xh, yh, wh, fa))
     # Oberkörper
-    tb, ub = 78, 96
+    tb, ub = (50, 74) if SCHLANK else (78, 96)
     rumpf = [(-tb, t_oben + 20), (-tb + 20, t_oben), (tb - 20, t_oben), (tb, t_oben + 20), (ub, huefte), (-ub, huefte)]
     if oberteil == "lederjacke":
         st.poly(rumpf, (34, 34, 38), (10, 10, 12), 7)
@@ -207,7 +216,7 @@ def figur(img, x, y_fuss, groesse=1.0, spiegeln=False,
     if haar == "lang" and not ruecken:                     # lange Haare hinter dem Kopf
         st.poly([(-150, hy - 60), (-120, hy - 160), (0, hy - 196), (120, hy - 160), (150, hy - 60), (168, hy + 150),
                  (110, hy + 190), (-110, hy + 190), (-168, hy + 150)], haar_farbe, SCHWARZ, 7)
-    st.ellipse(0, hy, 132, 152, haut, b=7)
+    st.ellipse(0, hy, 140 if SCHLANK else 132, 142 if SCHLANK else 152, haut, b=9 if SCHLANK else 7)
     if haar == "lang" and not ruecken:                     # Pony
         st.poly([(-136, hy - 20), (-130, hy - 100), (-80, hy - 150), (0, hy - 160), (80, hy - 150), (130, hy - 100),
                  (136, hy - 20), (110, hy - 70), (60, hy - 100), (10, hy - 112), (-10, hy - 80), (-60, hy - 96),
