@@ -1,0 +1,779 @@
+{
+ "titel": [
+  "Steuerhinterziehung",
+  "erklärt von Pinguinen"
+ ],
+ "stimme": "87AwpS6yC86wa2WglbsK",
+ "musik": "assets/musik/carefree_kevin_macleod.mp3",
+ "szenen": [
+  {
+   "sprich": "[deadpan] Steuerhinterziehung. Erklärt von Pinguinen.",
+   "teile": [
+    {
+     "bild": "pinguin",
+     "x": 540,
+     "y": 1250,
+     "h": 640
+    }
+   ]
+  },
+  {
+   "sprich": "[deadpan] Pinguin hat normalen Job.",
+   "teile": [
+    {
+     "bild": "pinguin",
+     "x": 320,
+     "y": 1250,
+     "h": 560
+    },
+    {
+     "bild": "buero",
+     "x": 800,
+     "y": 1250,
+     "h": 480
+    }
+   ]
+  },
+  {
+   "sprich": "[deadpan] Chef zahlt Pinguin hundert Fische für harte Arbeit.",
+   "text": "Chef zahlt Pinguin 100 Fische für harte Arbeit.",
+   "teile": [
+    {
+     "bild": "pinguin_fa",
+     "x": 260,
+     "y": 1250,
+     "h": 520,
+     "deko": [
+      "krawatte_grau"
+     ]
+    },
+    {
+     "bild": "pinguin",
+     "x": 800,
+     "y": 1250,
+     "h": 520,
+     "spiegeln": true
+    },
+    {
+     "bild": "fische",
+     "x": 430,
+     "y": 1250,
+     "h": 120,
+     "ab": 0.8
+    },
+    {
+     "bild": "fische",
+     "x": 540,
+     "y": 1250,
+     "h": 120,
+     "ab": 0.8
+    },
+    {
+     "bild": "fische",
+     "x": 650,
+     "y": 1250,
+     "h": 120,
+     "ab": 0.8
+    },
+    {
+     "bild": "fische",
+     "x": 430,
+     "y": 1160,
+     "h": 120,
+     "ab": 0.8
+    },
+    {
+     "bild": "fische",
+     "x": 540,
+     "y": 1160,
+     "h": 120,
+     "ab": 0.8
+    },
+    {
+     "bild": "fische",
+     "x": 650,
+     "y": 1160,
+     "h": 120,
+     "ab": 0.8
+    }
+   ]
+  },
+  {
+   "sprich": "[happy] Pinguin glücklich. Kann endlich neues Auto kaufen.",
+   "teile": [
+    {
+     "bild": "pinguin",
+     "x": 320,
+     "y": 1250,
+     "h": 560,
+     "huepfen": true
+    },
+    {
+     "bild": "auto",
+     "x": 800,
+     "y": 1280,
+     "h": 240,
+     "ab": 1.0
+    }
+   ]
+  },
+  {
+   "sprich": "[stern] Halt, stopp! Sagt Finanzamt-Pinguin.",
+   "teile": [
+    {
+     "bild": "pinguin",
+     "x": 280,
+     "y": 1250,
+     "h": 520
+    },
+    {
+     "bild": "pinguin_fa",
+     "x": 780,
+     "y": 1250,
+     "h": 560,
+     "deko": [
+      "krawatte_rot"
+     ]
+    },
+    {
+     "schild": "FINANZAMT",
+     "x": 780,
+     "y": 600,
+     "farbe": [
+      200,
+      30,
+      40
+     ]
+    }
+   ]
+  },
+  {
+   "sprich": "[stern] Fülle diese Steuererklärung aus.",
+   "teile": [
+    {
+     "bild": "pinguin",
+     "x": 280,
+     "y": 1250,
+     "h": 520
+    },
+    {
+     "zettel": [
+      "Steuererklärung",
+      "Einnahmen:",
+      "__________"
+     ],
+     "x": 770,
+     "y": 900
+    }
+   ]
+  },
+  {
+   "sprich": "[stern] Du verdienst hundert Fische? Dann nehme ich die Hälfte.",
+   "text": "Du verdienst 100 Fische? Dann nehme ich die Hälfte.",
+   "teile": [
+    {
+     "bild": "pinguin",
+     "x": 260,
+     "y": 1250,
+     "h": 500
+    },
+    {
+     "bild": "pinguin_fa",
+     "x": 820,
+     "y": 1250,
+     "h": 540,
+     "deko": [
+      "krawatte_rot"
+     ]
+    },
+    {
+     "pfeil": [
+      420,
+      1050,
+      640,
+      1050
+     ],
+     "ab": 1.6
+    },
+    {
+     "bild": "fische",
+     "x": 430,
+     "y": 1000,
+     "h": 120,
+     "ab": 1.6
+    },
+    {
+     "bild": "fische",
+     "x": 540,
+     "y": 1000,
+     "h": 120,
+     "ab": 1.6
+    },
+    {
+     "bild": "fische",
+     "x": 650,
+     "y": 1000,
+     "h": 120,
+     "ab": 1.6
+    }
+   ]
+  },
+  {
+   "sprich": "[stern] Ich muss neue Brücke und Schule bauen.",
+   "teile": [
+    {
+     "bild": "pinguin_fa",
+     "x": 540,
+     "y": 1250,
+     "h": 600,
+     "deko": [
+      "krawatte_rot",
+      "helm"
+     ]
+    },
+    {
+     "schild": "BRÜCKE",
+     "x": 260,
+     "y": 640
+    },
+    {
+     "schild": "SCHULE",
+     "x": 820,
+     "y": 640,
+     "ab": 1.2
+    }
+   ]
+  },
+  {
+   "sprich": "[sad] Pinguin traurig. Fühlt sich ausgeraubt.",
+   "teile": [
+    {
+     "bild": "pinguin",
+     "x": 540,
+     "y": 1250,
+     "h": 600,
+     "deko": [
+      "traene",
+      "wolke"
+     ]
+    }
+   ]
+  },
+  {
+   "sprich": "[deadpan] Pinguin hat Idee.",
+   "teile": [
+    {
+     "bild": "pinguin",
+     "x": 540,
+     "y": 1250,
+     "h": 600
+    },
+    {
+     "schild": "IDEE!",
+     "x": 540,
+     "y": 560,
+     "farbe": [
+      237,
+      109,
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "sprich": "[sneaky] Nächstes Mal lügt er bei Steuererklärung.",
+   "teile": [
+    {
+     "bild": "pinguin",
+     "x": 300,
+     "y": 1250,
+     "h": 560
+    },
+    {
+     "zettel": [
+      "Steuererklärung",
+      "Einnahmen:",
+      "10 Fische"
+     ],
+     "x": 770,
+     "y": 900,
+     "ab": 0.8
+    }
+   ]
+  },
+  {
+   "sprich": "[deadpan] Chef zahlt wieder hundert Fische. Pinguin schreibt: nur zehn.",
+   "text": "Chef zahlt wieder 100 Fische. Pinguin schreibt: nur 10.",
+   "teile": [
+    {
+     "bild": "pinguin",
+     "x": 300,
+     "y": 1250,
+     "h": 560
+    },
+    {
+     "bild": "fische",
+     "x": 670,
+     "y": 1250,
+     "h": 120,
+     "ab": 0
+    },
+    {
+     "bild": "fische",
+     "x": 780,
+     "y": 1250,
+     "h": 120,
+     "ab": 0
+    },
+    {
+     "bild": "fische",
+     "x": 890,
+     "y": 1250,
+     "h": 120,
+     "ab": 0
+    },
+    {
+     "bild": "fische",
+     "x": 670,
+     "y": 1160,
+     "h": 120,
+     "ab": 0
+    },
+    {
+     "bild": "fische",
+     "x": 780,
+     "y": 1160,
+     "h": 120,
+     "ab": 0
+    },
+    {
+     "bild": "fische",
+     "x": 890,
+     "y": 1160,
+     "h": 120,
+     "ab": 0
+    },
+    {
+     "schild": "verdient: 10",
+     "x": 780,
+     "y": 760,
+     "ab": 2.0
+    }
+   ]
+  },
+  {
+   "sprich": "[deadpan] Finanzamt nimmt nur fünf Fische.",
+   "text": "Finanzamt nimmt nur 5 Fische.",
+   "teile": [
+    {
+     "bild": "pinguin_fa",
+     "x": 300,
+     "y": 1250,
+     "h": 560,
+     "deko": [
+      "krawatte_rot"
+     ]
+    },
+    {
+     "bild": "fische",
+     "x": 670,
+     "y": 1250,
+     "h": 150,
+     "ab": 0
+    },
+    {
+     "bild": "fische",
+     "x": 780,
+     "y": 1250,
+     "h": 150,
+     "ab": 0
+    }
+   ]
+  },
+  {
+   "sprich": "[happy] Pinguin glücklich. Spart fünfundvierzig Fische.",
+   "text": "Pinguin glücklich. Spart 45 Fische.",
+   "teile": [
+    {
+     "bild": "pinguin",
+     "x": 300,
+     "y": 1250,
+     "h": 560,
+     "huepfen": true
+    },
+    {
+     "bild": "fische",
+     "x": 670,
+     "y": 1250,
+     "h": 120,
+     "ab": 0
+    },
+    {
+     "bild": "fische",
+     "x": 780,
+     "y": 1250,
+     "h": 120,
+     "ab": 0
+    },
+    {
+     "bild": "fische",
+     "x": 890,
+     "y": 1250,
+     "h": 120,
+     "ab": 0
+    },
+    {
+     "bild": "fische",
+     "x": 670,
+     "y": 1160,
+     "h": 120,
+     "ab": 0
+    },
+    {
+     "bild": "fische",
+     "x": 780,
+     "y": 1160,
+     "h": 120,
+     "ab": 0
+    },
+    {
+     "bild": "fische",
+     "x": 890,
+     "y": 1160,
+     "h": 120,
+     "ab": 0
+    },
+    {
+     "bild": "fische",
+     "x": 670,
+     "y": 1070,
+     "h": 120,
+     "ab": 0
+    },
+    {
+     "bild": "fische",
+     "x": 780,
+     "y": 1070,
+     "h": 120,
+     "ab": 0
+    },
+    {
+     "bild": "fische",
+     "x": 890,
+     "y": 1070,
+     "h": 120,
+     "ab": 0
+    }
+   ]
+  },
+  {
+   "sprich": "[happy] Kauft neues Auto, neues Haus, neue Frau.",
+   "teile": [
+    {
+     "bild": "pinguin",
+     "x": 300,
+     "y": 1250,
+     "h": 480,
+     "deko": [
+      "brille"
+     ]
+    },
+    {
+     "bild": "auto",
+     "x": 300,
+     "y": 1330,
+     "h": 170
+    },
+    {
+     "bild": "haus",
+     "x": 800,
+     "y": 1000,
+     "h": 330,
+     "ab": 1.0
+    },
+    {
+     "bild": "pinguin_bp",
+     "x": 800,
+     "y": 1330,
+     "h": 300,
+     "spiegeln": true,
+     "ab": 1.9
+    }
+   ]
+  },
+  {
+   "sprich": "[suspicious] Finanzamt-Pinguin aber misstrauisch.",
+   "teile": [
+    {
+     "bild": "pinguin_fa",
+     "x": 540,
+     "y": 1250,
+     "h": 640,
+     "deko": [
+      "krawatte_rot"
+     ]
+    },
+    {
+     "frage": [
+      820,
+      640
+     ]
+    }
+   ]
+  },
+  {
+   "sprich": "[suspicious] Wie all das kaufen mit nur zehn Fischen?",
+   "text": "Wie all das kaufen mit nur 10 Fischen?",
+   "teile": [
+    {
+     "bild": "pinguin_fa",
+     "x": 280,
+     "y": 1250,
+     "h": 520,
+     "deko": [
+      "krawatte_rot"
+     ]
+    },
+    {
+     "bild": "auto",
+     "x": 760,
+     "y": 1250,
+     "h": 190
+    },
+    {
+     "bild": "haus",
+     "x": 780,
+     "y": 1020,
+     "h": 300
+    }
+   ]
+  },
+  {
+   "sprich": "[deadpan] Finanzamt-Pinguin ruft Betriebsprüfer.",
+   "teile": [
+    {
+     "bild": "pinguin_fa",
+     "x": 280,
+     "y": 1250,
+     "h": 520,
+     "deko": [
+      "krawatte_rot"
+     ]
+    },
+    {
+     "pfeil": [
+      440,
+      1000,
+      600,
+      1000
+     ],
+     "ab": 0.8
+    },
+    {
+     "bild": "pinguin_bp",
+     "x": 820,
+     "y": 1250,
+     "h": 520,
+     "deko": [
+      "krawatte_schwarz",
+      "brille"
+     ],
+     "ab": 0.8
+    },
+    {
+     "schild": "BETRIEBSPRÜFER",
+     "x": 780,
+     "y": 600,
+     "gr": 40,
+     "ab": 0.8
+    }
+   ]
+  },
+  {
+   "sprich": "[deadpan] Betriebsprüfer überwacht Pinguin. Sieht Lüge.",
+   "teile": [
+    {
+     "bild": "pinguin_bp",
+     "x": 280,
+     "y": 1250,
+     "h": 560,
+     "deko": [
+      "krawatte_schwarz",
+      "brille"
+     ]
+    },
+    {
+     "bild": "pinguin",
+     "x": 820,
+     "y": 1250,
+     "h": 400,
+     "spiegeln": true
+    },
+    {
+     "schild": "verdient 100!",
+     "x": 800,
+     "y": 720,
+     "farbe": [
+      200,
+      30,
+      40
+     ],
+     "ab": 1.8
+    }
+   ]
+  },
+  {
+   "sprich": "[deadpan] Er jagt Pinguin.",
+   "teile": [
+    {
+     "bild": "pinguin_bp",
+     "x": 260,
+     "y": 1250,
+     "h": 560,
+     "deko": [
+      "krawatte_schwarz",
+      "brille"
+     ],
+     "huepfen": true
+    },
+    {
+     "bild": "pinguin",
+     "x": 820,
+     "y": 1250,
+     "h": 480,
+     "huepfen": true
+    }
+   ]
+  },
+  {
+   "sprich": "[deadpan] Pinguin versteckt sich zu Hause. Betriebsprüfer schon da.",
+   "teile": [
+    {
+     "bild": "haus",
+     "x": 540,
+     "y": 1250,
+     "h": 620
+    },
+    {
+     "bild": "pinguin",
+     "x": 300,
+     "y": 1300,
+     "h": 320
+    },
+    {
+     "bild": "pinguin_bp",
+     "x": 800,
+     "y": 1300,
+     "h": 360,
+     "deko": [
+      "krawatte_schwarz",
+      "brille"
+     ],
+     "ab": 2.2
+    }
+   ]
+  },
+  {
+   "sprich": "[deadpan] Pinguin versteckt sich im Wald. Betriebsprüfer auch da.",
+   "teile": [
+    {
+     "schild": "WALD",
+     "x": 540,
+     "y": 560,
+     "farbe": [
+      40,
+      130,
+      70
+     ]
+    },
+    {
+     "bild": "pinguin",
+     "x": 300,
+     "y": 1250,
+     "h": 480
+    },
+    {
+     "bild": "pinguin_bp",
+     "x": 800,
+     "y": 1250,
+     "h": 520,
+     "deko": [
+      "krawatte_schwarz",
+      "brille"
+     ],
+     "ab": 2.2
+    }
+   ]
+  },
+  {
+   "sprich": "[deadpan] Betriebsprüfer fängt Pinguin.",
+   "teile": [
+    {
+     "bild": "pinguin_bp",
+     "x": 380,
+     "y": 1250,
+     "h": 600,
+     "deko": [
+      "krawatte_schwarz",
+      "brille"
+     ]
+    },
+    {
+     "bild": "pinguin",
+     "x": 700,
+     "y": 1250,
+     "h": 520,
+     "spiegeln": true
+    }
+   ]
+  },
+  {
+   "sprich": "[deadpan] Pinguin muss fünfzig Fische zahlen. Dann Gefängnis.",
+   "text": "Pinguin muss 50 Fische zahlen. Dann Gefängnis.",
+   "teile": [
+    {
+     "bild": "pinguin",
+     "x": 540,
+     "y": 1250,
+     "h": 600,
+     "deko": [
+      "traene"
+     ]
+    },
+    {
+     "gitter": [
+      260,
+      600,
+      820,
+      1260
+     ],
+     "ab": 2.2
+    }
+   ]
+  },
+  {
+   "sprich": "[deadpan] Zwei Dinge im Leben sicher: Tod und Steuern.",
+   "teile": [
+    {
+     "bild": "pinguin",
+     "x": 540,
+     "y": 1250,
+     "h": 600
+    },
+    {
+     "gitter": [
+      260,
+      600,
+      820,
+      1260
+     ]
+    }
+   ]
+  }
+ ],
+ "abspann": [
+  "Lieber ehrlich Fische verdienen.",
+  "Top Jobs aus der Region:",
+  "Link in der Bio."
+ ]
+}

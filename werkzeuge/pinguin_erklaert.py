@@ -49,8 +49,9 @@ def deko(img, t, x, y, h):
     d = ImageDraw.Draw(img)
     s = h / 600
     for art in t.get("deko", []):
-        if art in ("krawatte", "krawatte_grau"):
-            f = ORANGE if art == "krawatte" else (150, 30, 40)
+        if art in ("krawatte", "krawatte_grau", "krawatte_rot", "krawatte_schwarz"):
+            f = {"krawatte": ORANGE, "krawatte_grau": (120, 120, 130), "krawatte_rot": (200, 30, 40),
+                 "krawatte_schwarz": (25, 25, 30)}[art]
             cx, cy = x, y - h * 0.62
             d.polygon([(cx - 16 * s, cy), (cx + 16 * s, cy), (cx + 8 * s, cy + 18 * s), (cx + 22 * s, cy + 120 * s),
                        (cx, cy + 150 * s), (cx - 22 * s, cy + 120 * s), (cx - 8 * s, cy + 18 * s)], fill=f, outline=K)
@@ -120,6 +121,13 @@ def szene_bild(sz, rel, k):
             deko(img, t, x, y, h)
         elif "zettel" in t:
             zettel(img, t["zettel"], t.get("x", 540), t.get("y", 800))
+        elif "gitter" in t:
+            d = ImageDraw.Draw(img)
+            x0, y0, x1, y1 = t["gitter"]
+            for gx in range(x0, x1 + 1, 70):
+                d.rectangle([gx - 9, y0, gx + 9, y1], fill=(70, 70, 78), outline=K)
+            for gy in (y0, y1):
+                d.rectangle([x0 - 20, gy - 12, x1 + 20, gy + 12], fill=(70, 70, 78), outline=K)
         elif "pfeil" in t:
             pfeil(img, *t["pfeil"])
         elif "schild" in t:

@@ -1,22 +1,29 @@
 {
- "hook": "POV: Der Fachkräftemangel wird richtig schlimm",
+ "hook": "POV: Der Überfall endet in einer Freundschaft",
  "hintergrund": "assets/sketche/bg_strasse.png",
  "musik": "assets/musik/monkeys_spinning_monkeys_kevin_macleod.mp3",
- "links": "chef",
+ "links": "raeuber",
  "figuren": {
-  "chef": {
-   "typ": "CHEF",
-   "stimme": "IWm8DnJ4NGjFI7QAM5lM"
+  "raeuber": {
+   "typ": "KUMPEL",
+   "stimme": "aTTiK3YzK3dXETpuDE2h",
+   "extra": {
+    "farbe": [
+     40,
+     40,
+     46
+    ]
+   }
   },
-  "bewerber": {
+  "opfer": {
    "typ": "BEWERBER",
    "stimme": "JNpQqni9iUx1Jxy9h0P1"
   }
  },
  "dialog": [
   {
-   "wer": "chef",
-   "sprich": "[aggressive] Das ist ein Überfall!",
+   "wer": "raeuber",
+   "sprich": "[aggressive] Hey! Das ist ein Überfall!",
    "pose": {
     "augen": "gross",
     "mund": "zaehne",
@@ -35,29 +42,56 @@
    },
    "einst": "total",
    "gegen": {
-    "augen": "gross",
-    "mund": "offen",
+    "augen": "genervt",
+    "mund": "neutral",
     "brauen": [
-     -14,
-     18
+     10,
+     0
     ]
    }
   },
   {
-   "wer": "bewerber",
-   "sprich": "[scared] Was? Ich hab kein Geld. Ich warte seit einer Stunde auf den Bus.",
+   "wer": "opfer",
+   "sprich": "[annoyed] Was für ein Überfall? Was willst du, Geld? Ich hab kein Geld.",
+   "pose": {
+    "augen": "genervt",
+    "mund": "neutral",
+    "brauen": [
+     10,
+     0
+    ]
+   }
+  },
+  {
+   "wer": "opfer",
+   "sprich": "[annoyed] Ich hab nicht mal Geld für den Bus. Der kommt seit zwei Stunden nicht.",
    "pose": {
     "augen": "gross",
-    "mund": "offen",
+    "mund": "zaehne",
     "brauen": [
-     -14,
-     18
+     14,
+     0
     ]
    }
   },
   {
-   "wer": "chef",
-   "sprich": "[aggressive] Ich will kein Geld. Ich will dich.",
+   "wer": "opfer",
+   "sprich": "[helpful] Versuch es an der nächsten Haltestelle. Einfach die Straße runter.",
+   "pose": {
+    "mund": "neutral",
+    "brauen": [
+     -4,
+     4
+    ],
+    "arm_l": [
+     80,
+     90
+    ]
+   }
+  },
+  {
+   "wer": "raeuber",
+   "sprich": "[aggressive] Ich will nicht dein Geld. Ich will deine Unterhose.",
    "pose": {
     "augen": "gross",
     "mund": "zaehne",
@@ -76,8 +110,8 @@
    }
   },
   {
-   "wer": "bewerber",
-   "sprich": "[shocked] Mich?",
+   "wer": "opfer",
+   "sprich": "[confused] Was willst du?",
    "pose": {
     "augen": "gross",
     "mund": "offen",
@@ -88,91 +122,26 @@
    }
   },
   {
-   "wer": "chef",
-   "sprich": "[suspicious] Du siehst aus wie eine Fachkraft. Was machst du beruflich?",
+   "wer": "raeuber",
+   "sprich": "[firm] Deine Unterhose.",
    "pose": {
     "augen": "genervt",
-    "mund": "skeptisch",
-    "brauen": [
-     12,
-     0
-    ]
-   }
-  },
-  {
-   "wer": "bewerber",
-   "sprich": "[nervous] Elektriker.",
-   "pose": {
-    "augen": "gross",
     "mund": "neutral",
     "brauen": [
-     -10,
-     12
-    ]
-   }
-  },
-  {
-   "wer": "chef",
-   "sprich": "[gasping] Elektriker? Bitte, keine hektischen Bewegungen.",
-   "pose": {
-    "augen": "gross",
-    "mund": "offen",
-    "brauen": [
-     -16,
-     20
-    ],
-    "arm_l": [
-     60,
-     60
-    ],
-    "arm_r": [
-     60,
-     60
+     14,
+     0
     ]
    },
-   "zoom": true
+   "zoom": true,
+   "grillen_nach": 1.0,
+   "nach": 1.0
   },
   {
-   "wer": "bewerber",
-   "sprich": "[confused] Okay. Und was willst du jetzt?",
-   "pose": {
-    "augen": "genervt",
-    "mund": "skeptisch",
-    "brauen": [
-     12,
-     0
-    ]
-   }
-  },
-  {
-   "wer": "chef",
-   "sprich": "[pleading] Du fängst Montag bei mir an. Unbefristet.",
-   "pose": {
-    "mund": "grinsen",
-    "brauen": [
-     -14,
-     16
-    ]
-   }
-  },
-  {
-   "wer": "bewerber",
-   "sprich": "[cool] Und was zahlst du?",
-   "pose": {
-    "augen": "genervt",
-    "mund": "neutral",
-    "brauen": [
-     10,
-     0
-    ]
-   }
-  },
-  {
-   "wer": "chef",
-   "sprich": "[desperate] Was willst du?",
+   "wer": "opfer",
+   "sprich": "[disbelief] Meine Unterhose? Bruder, da sind Bremsspuren drin, von hier bis nach Rio de Janeiro.",
    "pose": {
     "augen": "gross",
-    "mund": "zaehne",
+    "mund": "offen",
     "brauen": [
      -14,
      18
@@ -180,31 +149,8 @@
    }
   },
   {
-   "wer": "bewerber",
-   "sprich": "[cool] Viel.",
-   "pose": {
-    "augen": "genervt",
-    "mund": "grinsen",
-    "brauen": [
-     6,
-     0
-    ]
-   }
-  },
-  {
-   "wer": "chef",
-   "sprich": "[eager] Deal. Plus Dienstwagen.",
-   "pose": {
-    "mund": "lachen",
-    "brauen": [
-     -10,
-     10
-    ]
-   }
-  },
-  {
-   "wer": "bewerber",
-   "sprich": "[skeptical] Mit Sitzheizung?",
+   "wer": "opfer",
+   "sprich": "[curious] Kriegst du die überhaupt verkauft?",
    "pose": {
     "augen": "genervt",
     "mund": "skeptisch",
@@ -215,30 +161,8 @@
    }
   },
   {
-   "wer": "chef",
-   "sprich": "[eager] Mit Massagesitz.",
-   "pose": {
-    "mund": "lachen",
-    "brauen": [
-     -10,
-     10
-    ]
-   }
-  },
-  {
-   "wer": "bewerber",
-   "sprich": "[friendly] Okay. Was geht? Wie heißt du eigentlich?",
-   "pose": {
-    "mund": "lachen",
-    "brauen": [
-     -10,
-     10
-    ]
-   }
-  },
-  {
-   "wer": "chef",
-   "sprich": "[proud] Jürgen. Ich hab einen Handwerksbetrieb in Villingen.",
+   "wer": "raeuber",
+   "sprich": "[proud] Ich hab Kunden dafür. Natürlich krieg ich die verkauft.",
    "pose": {
     "mund": "grinsen",
     "brauen": [
@@ -248,13 +172,72 @@
    }
   },
   {
-   "wer": "bewerber",
-   "sprich": "[friendly] Komm, wir gehen ein Stück zusammen.",
+   "wer": "opfer",
+   "sprich": "[interested] Ach, was? Wie heißt du eigentlich?",
+   "pose": {
+    "mund": "grinsen",
+    "brauen": [
+     -8,
+     10
+    ]
+   }
+  },
+  {
+   "wer": "raeuber",
+   "sprich": "[friendly] Ich bin Ali.",
    "pose": {
     "mund": "laecheln",
     "brauen": [
      -6,
      6
+    ]
+   }
+  },
+  {
+   "wer": "opfer",
+   "sprich": "[happy] Ali! Ich bin Florian. Pass auf, wir machen halbe-halbe.",
+   "pose": {
+    "mund": "lachen",
+    "brauen": [
+     -10,
+     10
+    ]
+   }
+  },
+  {
+   "wer": "opfer",
+   "sprich": "[businesslike] Ich bring dir jeden zweiten Tag fünf, sechs Unterhosen vorbei.",
+   "pose": {
+    "mund": "grinsen",
+    "brauen": [
+     -6,
+     6
+    ],
+    "arm_l": [
+     70,
+     140
+    ]
+   }
+  },
+  {
+   "wer": "raeuber",
+   "sprich": "[happy] Bester Mann! Schreib dir meine Nummer auf.",
+   "pose": {
+    "mund": "lachen",
+    "brauen": [
+     -10,
+     10
+    ]
+   }
+  },
+  {
+   "wer": "opfer",
+   "sprich": "[happy] Vergiss den Bus. Komm, wir laufen zusammen heim.",
+   "pose": {
+    "mund": "lachen",
+    "brauen": [
+     -10,
+     10
     ]
    },
    "einst": "total",
@@ -267,8 +250,19 @@
    }
   },
   {
-   "wer": "chef",
-   "sprich": "[worried] Gerne. Aber pass auf dich auf.",
+   "wer": "raeuber",
+   "sprich": "[friendly] Ich muss gleich geradeaus. An der Kreuzung trennen wir uns.",
+   "pose": {
+    "mund": "laecheln",
+    "brauen": [
+     -6,
+     6
+    ]
+   }
+  },
+  {
+   "wer": "raeuber",
+   "sprich": "[worried] Aber du schaffst es alleine nach Hause, oder?",
    "pose": {
     "mund": "neutral",
     "brauen": [
@@ -278,8 +272,8 @@
    }
   },
   {
-   "wer": "bewerber",
-   "sprich": "[confused] Warum?",
+   "wer": "opfer",
+   "sprich": "[confused] Klar. Warum denn nicht?",
    "pose": {
     "augen": "genervt",
     "mund": "skeptisch",
@@ -290,8 +284,8 @@
    }
   },
   {
-   "wer": "chef",
-   "sprich": "[serious] Hier laufen nachts viele Chefs rum, die Elektriker suchen.",
+   "wer": "raeuber",
+   "sprich": "[serious] Bruder, hier draußen klauen sie Unterhosen.",
    "pose": {
     "augen": "genervt",
     "mund": "neutral",
@@ -300,14 +294,23 @@
      0
     ]
    },
+   "einst": "total",
+   "gegen": {
+    "augen": "gross",
+    "mund": "offen",
+    "brauen": [
+     -14,
+     18
+    ]
+   },
    "badumtss": 0.3
   }
  ],
  "ausklang": 1.0,
  "abspann": [
-  "Fachkräfte gesucht?",
-  "Wir finden sie für dich.",
-  "Ganz ohne Überfall."
+  "Lust auf ein ehrliches Geschäft?",
+  "Top Jobs aus der Region:",
+  "Link in der Bio."
  ],
  "abspann_dauer": 3.0
 }
