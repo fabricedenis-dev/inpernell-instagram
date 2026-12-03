@@ -31,17 +31,17 @@ K = (22, 22, 26)
 HANDF = (60, 60, 66)
 SITZ_X = 330                       # Abstand der Stühle von der Tischmitte
 # Armhaltungen: (Oberarm, Unterarm) für den vorderen und den hinteren Arm; 0 = hängt, positiv = nach vorn
-POSEN = {
-    "ruhe": ((22, 82), (16, 78)),
-    "verschraenkt": ((38, 118), (44, 108)),
-    "geste": ((58, 150), (16, 78)),
-    "beide": ((62, 148), (48, 138)),
-    "zeigen": ((84, 92), (16, 78)),
-    "hoch": ((150, 172), (16, 78)),
-    "jubel": ((150, 172), (140, 168)),
-    "kopf": ((34, 186), (16, 78)),
-    "tisch": ((52, 92), (46, 90)),
-    "abwehr": ((72, 122), (64, 118)),
+POSEN = {   # je Arm (Oberarm, Unterarm): 0 = hängt, 90 = waagerecht nach außen, 180 = hoch, negativ = nach innen
+    "ruhe": ((24, 62), (20, -34)),
+    "verschraenkt": ((46, -96), (46, -96)),
+    "geste": ((48, 142), (20, -34)),
+    "beide": ((50, 142), (50, 142)),
+    "zeigen": ((66, 102), (20, -34)),
+    "hoch": ((138, 176), (20, -34)),
+    "jubel": ((138, 176), (138, 176)),
+    "kopf": ((58, 204), (20, -34)),
+    "tisch": ((52, 84), (20, -34)),
+    "abwehr": ((62, 152), (62, 152)),
 }
 MIMIK = {   # Brauen-Neigung (positiv = innen tief/böse), Brauen-Höhe, Augen, Mund in Ruhe
     "neutral": (0, 0, "normal", "neutral"), "froh": (-4, 4, "normal", "laecheln"),
@@ -115,127 +115,158 @@ def raum(d, k):
 
 
 def tisch(d, k):
-    for x in (-170, 170):
-        poly(d, k, [(x - 14, -330), (x + 14, -330), (x + 14, 0), (x - 14, 0)], (40, 40, 46), K, 4)
-    poly(d, k, [(-215, -356), (215, -356), (215, -326), (-215, -326)], (222, 184, 130), K, 6)
-    poly(d, k, [(-150, -372), (-40, -372), (-30, -356), (-160, -356)], (255, 255, 255), K, 4)       # Papier
-    poly(d, k, [(40, -372), (150, -372), (160, -356), (30, -356)], (60, 62, 72), K, 4)             # Mappe
+    for x in (-180, 180):
+        poly(d, k, [(x - 16, -318), (x + 16, -318), (x + 16, 0), (x - 16, 0)], (52, 54, 60), K, 3)
+    poly(d, k, [(-222, -330), (222, -330), (222, -306), (-222, -306)], (52, 54, 60), K, 3)
+    poly(d, k, [(-200, -372), (200, -372), (246, -330), (-246, -330)], (226, 192, 146), K, 4)
+    poly(d, k, [(-120, -362), (-30, -362), (-22, -344), (-128, -344)], (255, 255, 255), K, 3)       # Papier
+    linie(d, k, [(-100, -353), (-56, -353)], 4)
+    poly(d, k, [(40, -362), (130, -362), (140, -344), (34, -344)], (52, 54, 62), K, 3)             # Mappe
 
 
 def stuhl(d, k, x, r):
-    """r = Blickrichtung der sitzenden Figur (+1 nach rechts)."""
-    g = (150, 150, 154)
-    poly(d, k, [(x - r * 96, -560), (x - r * 66, -560), (x - r * 44, -250), (x - r * 78, -250)], g, K, 5)
-    poly(d, k, [(x - r * 80, -262), (x + r * 100, -262), (x + r * 100, -236), (x - r * 80, -236)], g, K, 5)
-    for a, b_ in ((-70, -96), (88, 104)):
-        linie(d, k, [(x + r * a, -236), (x + r * b_, 0)], 7, (110, 110, 116))
+    """Gepolsterter Stuhl mit Rohrgestell; r = Seite, zu der die Figur sitzt (+1 = Tisch rechts)."""
+    rohr = (176, 176, 180)
+    linie(d, k, [(x - r * 118, -236), (x - r * 128, -8), (x + r * 96, -8), (x + r * 112, -246)], 7, rohr)
+    linie(d, k, [(x - r * 70, -236), (x - r * 76, -60), (x + r * 60, -60)], 6, rohr)
+    poly(d, k, [(x - r * 156, -560), (x - r * 120, -590), (x - r * 30, -596), (x - r * 6, -570), (x + r * 8, -300),
+                (x - r * 128, -268)], (136, 136, 142), K, 4)
+    poly(d, k, [(x - r * 146, -292), (x + r * 126, -304), (x + r * 152, -268), (x + r * 140, -238), (x - r * 120, -224),
+                (x - r * 150, -250)], (158, 158, 164), K, 4)
 
 
-def _arm(d, k, sx, sy, r, wo, wu, offen, farbe):
-    lo, lu = 124, 112
-    ex = sx + r * lo * math.sin(math.radians(wo))
-    ey = sy + lo * math.cos(math.radians(wo))
-    hx = ex + r * lu * math.sin(math.radians(wu))
-    hy = ey + lu * math.cos(math.radians(wu))
-    linie(d, k, [(sx, sy), (ex, ey), (hx, hy)], 9)
-    ell(d, k, hx, hy, 15, 15, farbe, K, 3)
-    if offen:                                            # Finger bei offenen Gesten
-        for a in (-32, 0, 32):
+def _hand(d, k, hx, hy, s, wu, art):
+    """Schwarze Hand mit Fingern; art: offen | faust | zeigen."""
+    ux, uy = s * math.sin(math.radians(wu)), math.cos(math.radians(wu))
+    ell(d, k, hx + ux * 8, hy + uy * 8, 13, 13, K, None)
+    if art == "zeigen":
+        linie(d, k, [(hx + ux * 8, hy + uy * 8), (hx + ux * 44, hy + uy * 44)], 7)
+    elif art == "offen":
+        for a in (-40, -14, 12, 38):
             w = math.radians(wu + a)
-            linie(d, k, [(hx, hy), (hx + r * 30 * math.sin(w), hy + 30 * math.cos(w))], 6, farbe)
+            linie(d, k, [(hx + ux * 8, hy + uy * 8), (hx + ux * 8 + s * 28 * math.sin(w), hy + uy * 8 + 28 * math.cos(w))], 6)
+
+
+def _arm(d, k, sx, sy, s, wo, wu, art):
+    lo, lu = 122, 112
+    ex = sx + s * lo * math.sin(math.radians(wo))
+    ey = sy + lo * math.cos(math.radians(wo))
+    hx = ex + s * lu * math.sin(math.radians(wu))
+    hy = ey + lu * math.cos(math.radians(wu))
+    linie(d, k, [(sx, sy), (ex, ey), (hx, hy)], 6.5)
+    _hand(d, k, hx, hy, s, wu, art)
+
+
+def _haar(d, k, hx, hy, r, farbe, a0=-48, a1=128):
+    aussen = []
+    n = int((a1 - a0) / 14)
+    for i in range(n + 1):
+        w = math.radians(a0 + (a1 - a0) * i / n)
+        rad = 112 + (10 if i % 2 else 2)
+        aussen.append((hx - r * rad * math.sin(w), hy - rad * math.cos(w)))
+    innen = []
+    for i in range(n + 1):
+        w = math.radians(a1 - 12 - (a1 - a0 - 20) * i / n)
+        rad = 84 + (8 if i % 2 else -4)
+        innen.append((hx - r * rad * math.sin(w), hy - rad * math.cos(w)))
+    poly(d, k, aussen + innen, farbe, K, 4)
 
 
 def figur(d, k, f, z):
-    """f: Aussehen, z: Zustand (x, r, pose (4 Winkel), steh 0..1, mimik, mund, blinzeln, nick, gang)."""
+    """Strichfigur im Meme-Cartoon-Stil: großer runder Kopf, schwarze ovale Augen, dünne Linien, schmaler Körper."""
     x, r = z["x"], z["r"]
     steh = z.get("steh", 0.0)
-    hueft_y = -262 - 138 * steh
+    hueft_y = -268 - 132 * steh
     gang = z.get("gang")
-    # Beine
-    if steh < 1:
-        knie = (x + r * 150 * (1 - steh), -256 * (1 - steh) + (-200) * steh)
-        fuss = (x + r * 162 * (1 - steh), 0)
-        for off in (0, 10):
-            linie(d, k, [(x, hueft_y), (knie[0] + off * 0.3, knie[1]), (fuss[0] + off, 0), (fuss[0] + off + r * 36, 0)], 9)
+    if steh < 1:                                             # sitzt: Oberschenkel zum Tisch, Unterschenkel nach unten
+        for off in (0, 26):
+            kx = x + r * (150 - off) * (1 - steh) + (r * 8 if off else 0) * steh
+            ky = (hueft_y + 22) * (1 - steh) + (-200) * steh
+            linie(d, k, [(x + r * off * 0.3, hueft_y), (kx, ky), (kx - r * 8 * (1 - steh), 0),
+                         (kx - r * 8 * (1 - steh) + r * 40, 0)], 7.5)
     else:
         for i, ph in enumerate((0, math.pi)):
-            s = 46 * math.sin(gang * 9 + ph) if gang is not None else (10 if i else -10)
-            linie(d, k, [(x, hueft_y), (x + s * 0.5, -200), (x + s, 0), (x + s + r * 34, 0)], 9)
-    neig = r * (6 + 6 * z.get("nick", 0)) * (1 - steh)       # leicht nach vorn gelehnt
-    schulter = (x + neig, hueft_y - 226)
+            sw = 46 * math.sin(gang * 9 + ph) if gang is not None else (12 if i else -12)
+            linie(d, k, [(x, hueft_y), (x + sw * 0.5, -200), (x + sw, 0), (x + sw + r * 36, 0)], 7.5)
+    nick = z.get("nick", 0)
+    sx0, sy0 = x + r * 4 * (1 - steh), hueft_y - 196
     wo1, wu1, wo2, wu2 = z["pose"]
-    offen = z.get("offen", False)
-    _arm(d, k, schulter[0] - r * 14, schulter[1] + 26, r, wo2, wu2, offen, HANDF)          # hinterer Arm
-    # Oberkörper
-    poly(d, k, [(schulter[0] - 40, schulter[1] + 6), (schulter[0] + 40, schulter[1] + 6), (x + 46, hueft_y + 6),
-                (x - 46, hueft_y + 6)], f["farbe"], K, 6)
+    art = z.get("hand", "faust")
+    _arm(d, k, sx0 - r * 20, sy0 + 12, -r, wo2, wu2, "offen" if art == "offen" else "faust")   # Arm auf der abgewandten Seite
+    # Körper
+    koerper = [(sx0 - 30, sy0), (sx0 + 30, sy0), (x + 46, hueft_y + 10), (x - 46, hueft_y + 10)]
+    if f.get("sakko"):
+        poly(d, k, koerper, (255, 255, 255), K, 4)
+        for sgn in (-1, 1):
+            poly(d, k, [(sx0 + sgn * 30, sy0), (sx0 + sgn * 9, sy0), (x + sgn * 14, hueft_y + 10), (x + sgn * 46, hueft_y + 10)],
+                 f["farbe"], K, 3)
+    else:
+        poly(d, k, koerper, f["farbe"], K, 4)
     if f.get("krawatte"):
-        poly(d, k, [(schulter[0] + r * 14 - 9, schulter[1] + 12), (schulter[0] + r * 14 + 9, schulter[1] + 12),
-                    (schulter[0] + r * 12 + 13, schulter[1] + 130), (schulter[0] + r * 12, schulter[1] + 150),
-                    (schulter[0] + r * 12 - 13, schulter[1] + 130)], f["krawatte"], K, 3)
+        poly(d, k, [(sx0 - 8, sy0 + 4), (sx0 + 8, sy0 + 4), (sx0 + 12, sy0 + 96), (sx0, sy0 + 118), (sx0 - 12, sy0 + 96)],
+             f["krawatte"], K, 3)
     if f.get("hoodie"):
-        linie(d, k, [(schulter[0] + r * 8, schulter[1] + 20), (schulter[0] + r * 10, schulter[1] + 90)], 3, (240, 240, 240))
-        linie(d, k, [(schulter[0] + r * 24, schulter[1] + 20), (schulter[0] + r * 26, schulter[1] + 90)], 3, (240, 240, 240))
-    _arm(d, k, schulter[0] + r * 14, schulter[1] + 26, r, wo1, wu1, offen, HANDF)          # vorderer Arm
-    # Kopf
-    hx, hy = schulter[0] + r * 4, schulter[1] - 118 + 5 * z.get("nick", 0)
+        for sgn in (-1, 1):
+            linie(d, k, [(sx0 + sgn * 8, sy0 + 8), (sx0 + sgn * 9, sy0 + 70)], 3, (245, 245, 245))
+    _arm(d, k, sx0 + r * 20, sy0 + 12, r, wo1, wu1, art)                                        # Arm zur Tischseite
+    # Hals und Kopf
+    hx, hy = sx0 + r * 6, sy0 - 124 + 4 * nick
+    linie(d, k, [(sx0, sy0 + 4), (hx, hy + 96)], 6.5)
+    hf = f.get("haar_farbe", (62, 46, 30))
     haar = f.get("haar")
-    hf = f.get("haar_farbe", (70, 50, 36))
     if haar == "lang":
-        poly(d, k, [(hx - r * 30, hy - 112), (hx - r * 112, hy - 70), (hx - r * 124, hy + 150), (hx - r * 30, hy + 170),
-                    (hx - r * 10, hy + 40)], hf, K, 6)
-    ell(d, k, hx, hy, 98, 104, f["haut"], K, 7)
-    if haar in ("kurz", "lang"):
-        poly(d, k, [(hx + r * 70, hy - 66), (hx + r * 44, hy - 112), (hx - r * 10, hy - 124), (hx - r * 70, hy - 100),
-                    (hx - r * 104, hy - 40), (hx - r * 100, hy + 20), (hx - r * 80, hy - 20), (hx - r * 40, hy - 62),
-                    (hx + r * 20, hy - 70)], hf, K, 6)
-    fx = hx + r * 26
+        poly(d, k, [(hx - 112, hy - 40), (hx - 122, hy + 60), (hx - 104, hy + 150), (hx - 60, hy + 170), (hx, hy + 120),
+                    (hx + 60, hy + 170), (hx + 104, hy + 150), (hx + 122, hy + 60), (hx + 112, hy - 40)], hf, K, 4)
+    ell(d, k, hx, hy, 106, 108, f["haut"], K, 5)
+    if haar == "kurz":
+        _haar(d, k, hx, hy, r, hf)
+    elif haar == "lang":
+        _haar(d, k, hx, hy, r, hf, -80, 80)
+    fx = hx + r * 14
     nb, hb, augen, ruhe_mund = MIMIK[z.get("mimik", "neutral")]
     if z.get("blinzeln") and augen != "gross":
         augen = "zu"
-    for i, dx in enumerate((-34, 36)):
-        ex, ey = fx + dx, hy - 14
-        rx = 19 if (dx * r) < 0 else 22
+    for i, dx in enumerate((-30, 32)):
+        ex, ey = fx + dx, hy - 20
         if augen == "zu":
-            bogen(d, k, ex, ey + 4, rx, 12, 200, 340, 5)
+            bogen(d, k, ex, ey + 6, 14, 10, 200, 340, 4.5)
         else:
-            ry = 30 if augen == "gross" else 26
-            ell(d, k, ex, ey, rx, ry, (255, 255, 255), K, 4)
-            ell(d, k, ex + r * 6, ey + 4, 6, 8, K, None)
+            ry = {"gross": 25, "halb": 12}.get(augen, 21)
+            ell(d, k, ex, ey + (8 if augen == "halb" else 0), 9.5 if augen != "gross" else 11, ry, K, None)
             if augen == "halb":
-                poly(d, k, [(ex - rx - 3, ey - ry - 3), (ex + rx + 3, ey - ry - 3), (ex + rx + 3, ey - 4),
-                            (ex - rx - 3, ey - 4)], f["haut"], None)
-                linie(d, k, [(ex - rx, ey - 4), (ex + rx, ey - 4)], 5)
-        innen = 1 if i == 0 else -1                     # Brauen: innen tiefer = böse
+                linie(d, k, [(ex - 16, ey - 8), (ex + 16, ey - 8)], 4.5)
+        innen = 1 if i == 0 else -1
         y0 = ey - 44 - hb
-        linie(d, k, [(ex - 20, y0 - innen * nb * 0.5), (ex + 20, y0 + innen * nb * 0.5)], 7)
+        linie(d, k, [(ex - 18, y0 + 6 - innen * nb * 0.6), (ex, y0 - 4), (ex + 18, y0 + 6 + innen * nb * 0.6)], 4.5)
         if z.get("mimik") == "weinen":
-            poly(d, k, [(ex - 9, ey + 22), (ex + 9, ey + 22), (ex + 11, ey + 96), (ex - 11, ey + 96)], (120, 190, 255),
+            poly(d, k, [(ex - 8, ey + 26), (ex + 8, ey + 26), (ex + 10, ey + 104), (ex - 10, ey + 104)], (130, 196, 255),
                  (70, 130, 210), 2)
-    mx, my = fx + r * 2, hy + 50
+    mx, my = fx + r * 2, hy + 54
     mund = z.get("mund") or ruhe_mund
-    rot = (150, 40, 50)
+    dunkel, zunge, weiss = (70, 20, 28), (236, 112, 128), (255, 255, 255)
     if mund == "neutral":
-        linie(d, k, [(mx - 16, my), (mx + 16, my)], 5)
+        linie(d, k, [(mx - 16, my), (mx + 16, my)], 4.5)
     elif mund == "laecheln":
-        bogen(d, k, mx, my - 10, 26, 16, 20, 160, 5)
+        bogen(d, k, mx, my - 12, 30, 18, 15, 165, 4.5)
     elif mund == "frown":
-        bogen(d, k, mx, my + 12, 24, 14, 200, 340, 5)
+        bogen(d, k, mx, my + 14, 24, 14, 200, 340, 4.5)
     elif mund == "schief":
-        linie(d, k, [(mx - 18, my + 4), (mx + 18, my - 6)], 5)
+        linie(d, k, [(mx - 20, my + 4), (mx, my + 2), (mx + 20, my - 8)], 4.5)
     elif mund == "o":
-        ell(d, k, mx, my + 2, 12, 16, rot, K, 4)
-    elif mund == "auf":
-        ell(d, k, mx, my + 4, 24, 22, rot, K, 4)
-        poly(d, k, [(mx - 16, my - 12), (mx + 16, my - 12), (mx + 14, my - 4), (mx - 14, my - 4)], (255, 255, 255), None)
-        ell(d, k, mx, my + 16, 12, 7, (236, 110, 120), None)
-    elif mund == "breit":
-        poly(d, k, [(mx - 32, my - 10), (mx + 32, my - 10), (mx + 20, my + 20), (mx, my + 26), (mx - 20, my + 20)],
-             rot, K, 4)
-        poly(d, k, [(mx - 26, my - 8), (mx + 26, my - 8), (mx + 23, my), (mx - 23, my)], (255, 255, 255), None)
+        ell(d, k, mx, my + 2, 13, 17, dunkel, K, 4)
+    elif mund == "auf":                                      # weit offen: Zähne oben, Zunge unten
+        poly(d, k, [(mx - 30, my - 16), (mx + 30, my - 20), (mx + 34, my + 22), (mx + 12, my + 34), (mx - 22, my + 30),
+                    (mx - 34, my + 8)], dunkel, K, 4)
+        poly(d, k, [(mx - 26, my - 13), (mx + 27, my - 17), (mx + 28, my - 6), (mx - 28, my - 3)], weiss, None)
+        ell(d, k, mx + 4, my + 20, 16, 9, zunge, None)
+    elif mund == "breit":                                    # lachend offen
+        poly(d, k, [(mx - 40, my - 14), (mx + 40, my - 18), (mx + 30, my + 16), (mx + 4, my + 30), (mx - 26, my + 20)],
+             dunkel, K, 4)
+        poly(d, k, [(mx - 35, my - 11), (mx + 36, my - 15), (mx + 33, my - 4), (mx - 32, my - 1)], weiss, None)
+        ell(d, k, mx + 4, my + 16, 18, 9, zunge, None)
     elif mund == "zaehne":
-        poly(d, k, [(mx - 28, my - 10), (mx + 28, my - 10), (mx + 26, my + 12), (mx - 26, my + 12)], (255, 255, 255), K, 4)
-        linie(d, k, [(mx - 26, my + 1), (mx + 26, my + 1)], 3)
+        poly(d, k, [(mx - 30, my - 10), (mx + 30, my - 12), (mx + 28, my + 12), (mx - 28, my + 12)], weiss, K, 4)
+        linie(d, k, [(mx - 28, my + 1), (mx + 28, my)], 3)
 
 
 def mische(a, b, t):
@@ -253,7 +284,8 @@ def pose_zeit(liste, rel, takt=0.7):
     b = POSEN[liste[i % len(liste)]]
     t = (rel - i * takt) / 0.2
     name = liste[i % len(liste)]
-    return mische(a[0] + a[1], b[0] + b[1], t), name in ("geste", "beide", "abwehr", "jubel", "hoch")
+    art = "zeigen" if name == "zeigen" else ("offen" if name in ("geste", "beide", "abwehr", "jubel", "hoch", "tisch") else "faust")
+    return mische(a[0] + a[1], b[0] + b[1], t), art
 
 
 def mund_form(zl, rel, k):
@@ -304,7 +336,7 @@ def frame(cfg, zeilen, zeit, kf, blinz):
         if spricht and 0 <= rel < dauer:
             i = int(rel * SR)
             nick = min(1.0, float(np.sqrt(np.mean(akt["ton"][i:i + SR // FPS] ** 2) + 1e-9)) * 6)
-        zust[name] = dict(x=-SITZ_X if name == links else SITZ_X, r=r, pose=pose, offen=offen,
+        zust[name] = dict(x=-SITZ_X if name == links else SITZ_X, r=r, pose=pose, hand=offen,
                           mimik=z.get("m", "neutral") if spricht else z.get("hm", "neutral"),
                           mund=mund_form(akt, rel, kf) if spricht else None,
                           blinzeln=(kf + (7 if spricht else 0)) in blinz, nick=nick)
@@ -340,12 +372,12 @@ def frame(cfg, zeilen, zeit, kf, blinz):
             zust[name]["gang"] = t1 if weg > 0 else None
             zust[name]["r"] = -1
     if einst == "tuer":                                       # Totale mit Tür: Rausgehen und Reinkommen
-        k = Kamera(0.95, 210, -470, 1060)
+        k = Kamera(0.98, 210, -470, 1180)
     elif einst == "weit":
-        k = Kamera(1.36, 0, -470, 1050)
+        k = Kamera(1.3, 0, -470, 1180)
     else:
         r = 1 if ziel == links else -1
-        k = Kamera(1.95 + 0.04 * math.sin(kf * 0.02), (-SITZ_X if ziel == links else SITZ_X) + r * 118, -520, 905)
+        k = Kamera(1.85 + 0.03 * math.sin(kf * 0.02), (-SITZ_X if ziel == links else SITZ_X) + r * 70, -470, 1050)
     img = Image.new("RGB", (W * SS, H * SS), (247, 243, 232))
     d = ImageDraw.Draw(img)
     raum(d, k)
@@ -354,10 +386,10 @@ def frame(cfg, zeilen, zeit, kf, blinz):
             stuhl(d, k, -SITZ_X if name == links else SITZ_X, 1 if name == links else -1)
     if rechts is None or rechts not in zust or zust[rechts].get("steh", 0) >= 1:
         stuhl(d, k, SITZ_X, -1)
+    tisch(d, k)
     for name in (links, rechts):
         if name in zust:
             figur(d, k, cfg["figuren"][name]["aussehen_t"], zust[name])
-    tisch(d, k)
     img = img.resize((W, H), Image.LANCZOS)
     fc.text_oben(img, cfg["hook"], y=210)
     sd.untertitel(img, sd.haeppchen(akt, rel))

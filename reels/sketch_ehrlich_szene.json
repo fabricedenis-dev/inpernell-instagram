@@ -8,41 +8,43 @@
    "stimme": "zKHQdbB8oaQ7roNTiDTK",
    "aussehen": {
     "haut": [
-     244,
+     255,
      220,
-     196
+     190
     ],
     "haar": "lang",
     "haar_farbe": [
-     200,
-     150,
-     70
+     226,
+     180,
+     90
     ],
     "farbe": [
-     200,
-     70,
+     40,
+     60,
      110
-    ]
+    ],
+    "sakko": true,
+    "krawatte": null
    }
   },
   "bewerber": {
    "stimme": "JNpQqni9iUx1Jxy9h0P1",
    "aussehen": {
     "haut": [
-     240,
-     214,
-     184
+     255,
+     220,
+     190
     ],
     "haar": "kurz",
     "haar_farbe": [
-     120,
-     78,
+     110,
+     72,
      40
     ],
     "farbe": [
-     60,
+     70,
      160,
-     90
+     96
     ],
     "hoodie": true
    }
@@ -51,9 +53,9 @@
    "stimme": "aTTiK3YzK3dXETpuDE2h",
    "aussehen": {
     "haut": [
-     236,
-     222,
-     206
+     255,
+     220,
+     190
     ],
     "haar": "kurz",
     "haar_farbe": [
@@ -62,14 +64,9 @@
      44
     ],
     "farbe": [
-     60,
-     110,
-     200
-    ],
-    "krawatte": [
-     30,
-     40,
-     90
+     205,
+     205,
+     210
     ]
    }
   }
