@@ -324,10 +324,10 @@ def frame(cfg, zeilen, zeit, kf, blinz):
                 zust[wer]["r"] = 1
                 zust[wer]["gang"] = t1
                 zust[wer]["x"] = SITZ_X + (t1 - 0.35) * 300
-                if zust[wer]["x"] > 800:                          # durch die Tür verschwunden
-                    del zust[wer]
                 zust[wer]["pose"] = POSEN["ruhe"][0] + POSEN["ruhe"][1]
                 zust[wer]["mimik"] = "selig"
+                if zust[wer]["x"] > 800:                          # durch die Tür verschwunden
+                    del zust[wer]
     if z.get("eintritt"):                                     # neue Figur kommt vor dem Satz herein und setzt sich
         name = z["eintritt"]
         vor = z.get("vor", 0.12)
