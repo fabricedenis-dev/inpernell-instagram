@@ -235,6 +235,9 @@ def main(pfad, ziel):
             if akt is zeilen[0]:
                 titel(img, cfg["titel"])
             wort_untertitel(img, akt, rel)
+            x0, y0 = rd.LOGO_XY                       # Logo ist weiß: auf weißem Grund ein Navy-Feld darunter
+            ImageDraw.Draw(img).rounded_rectangle([x0 - 18, y0 - 14, x0 + rd.LOGO_BREITE + 18, y0 + 76], radius=16,
+                                                  fill=NAVY)
             rd.logo_marke(img)
             f = img.convert("RGB")
         p.stdin.write(f.tobytes())
