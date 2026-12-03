@@ -36,7 +36,9 @@ class Sketch:
     def __init__(self, pfad):
         self.cfg = json.load(open(pfad, encoding="utf-8"))
         c = self.cfg
-        self.figuren = {k: {**getattr(sm, v["typ"]), **v.get("extra", {})} for k, v in c["figuren"].items()}
+        self.figuren = {k: {**getattr(sm, v["typ"]),
+                            **{a: tuple(b) if a in ("farbe", "haut", "haar_farbe") else b
+                               for a, b in v.get("extra", {}).items()}} for k, v in c["figuren"].items()}
         self.stimmen = {k: v["stimme"] for k, v in c["figuren"].items()}
         self.links = c["links"]
         bg = Image.open(os.path.join(HIER, c["hintergrund"])).convert("RGB")
