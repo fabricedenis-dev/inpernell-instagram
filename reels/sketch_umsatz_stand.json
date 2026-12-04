@@ -1,0 +1,358 @@
+{
+ "hook": "Personalvermittler, wenn sie checken, was Umsatz wirklich ist",
+ "musik": "assets/musik/monkeys_spinning_monkeys_kevin_macleod.mp3",
+ "figuren": {
+  "angeber": {
+   "stimme": "JNpQqni9iUx1Jxy9h0P1",
+   "hintergrund": "assets/sketche/bg_fenster.png",
+   "blick": 1,
+   "aussehen": {
+    "haut": [
+     214,
+     192,
+     160
+    ],
+    "haar": [
+     126,
+     78,
+     44
+    ],
+    "farbe": [
+     52,
+     170,
+     96
+    ]
+   }
+  },
+  "kumpel": {
+   "stimme": "aTTiK3YzK3dXETpuDE2h",
+   "hintergrund": "assets/sketche/bg_glas.png",
+   "blick": -1,
+   "aussehen": {
+    "haut": [
+     214,
+     192,
+     160
+    ],
+    "farbe": [
+     168,
+     168,
+     172
+    ],
+    "weste": [
+     200,
+     86,
+     30
+    ]
+   }
+  }
+ },
+ "dialog": [
+  {
+   "wer": "angeber",
+   "sprich": "[bragging] Ich hab letzten Monat fünfzigtausend Euro verdient.",
+   "p": [
+    "brust",
+    "ruhe"
+   ],
+   "m": "grinsen",
+   "text": "Ich hab letzten Monat 50.000 Euro verdient."
+  },
+  {
+   "wer": "kumpel",
+   "sprich": "[impressed] So viel hab ich manchmal nicht mal im Jahr.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "staunen"
+  },
+  {
+   "wer": "angeber",
+   "sprich": "[smug] Tja. Im Business bin ich wie ein Gepäckträger.",
+   "p": [
+    "schulter",
+    "ruhe"
+   ],
+   "m": "grinsen"
+  },
+  {
+   "wer": "angeber",
+   "sprich": "[smug] Ich hab's einfach drauf.",
+   "p": [
+    "brust"
+   ],
+   "m": "grinsen",
+   "nah": true
+  },
+  {
+   "wer": "kumpel",
+   "sprich": "[curious] Aber wie verdient man mit Personalvermittlung fünfzigtausend Euro im Monat?",
+   "p": [
+    "eine",
+    "ruhe"
+   ],
+   "m": "ernst",
+   "text": "Aber wie verdient man mit Personalvermittlung 50.000 Euro im Monat?"
+  },
+  {
+   "wer": "angeber",
+   "sprich": "[casual] Na, Leute vermitteln.",
+   "p": [
+    "schulter"
+   ],
+   "m": "neutral"
+  },
+  {
+   "wer": "kumpel",
+   "sprich": "[curious] Wie viele hast du denn vermittelt?",
+   "p": [
+    "ruhe"
+   ],
+   "m": "ernst"
+  },
+  {
+   "wer": "angeber",
+   "sprich": "[casual] Genau zwei.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "neutral",
+   "text": "Genau 2."
+  },
+  {
+   "wer": "kumpel",
+   "sprich": "[impressed] Vorstände, oder was?",
+   "p": [
+    "eine"
+   ],
+   "m": "staunen"
+  },
+  {
+   "wer": "angeber",
+   "sprich": "[casual] Nee. Einen Elektriker und eine Buchhalterin.",
+   "p": [
+    "schulter",
+    "ruhe"
+   ],
+   "m": "neutral"
+  },
+  {
+   "wer": "kumpel",
+   "sprich": "[confused] Hä? Wie bitte?",
+   "p": [
+    "ruhe"
+   ],
+   "m": "skeptisch",
+   "nah": true
+  },
+  {
+   "wer": "angeber",
+   "sprich": "[casual] Einen für dreißig, eine für zwanzig.",
+   "p": [
+    "eine",
+    "ruhe"
+   ],
+   "m": "neutral",
+   "text": "Einen für 30, eine für 20."
+  },
+  {
+   "wer": "kumpel",
+   "sprich": "[realizing] Ah, okay. Also hast du fünfzigtausend umgesetzt.",
+   "p": [
+    "zeigen",
+    "ruhe"
+   ],
+   "m": "ernst",
+   "text": "Ah, okay. Also hast du 50.000 umgesetzt."
+  },
+  {
+   "wer": "angeber",
+   "sprich": "[annoyed] Ich setz doch nichts um. Wofür hab ich den Basti?",
+   "p": [
+    "schulter",
+    "huefte"
+   ],
+   "m": "wut"
+  },
+  {
+   "wer": "kumpel",
+   "sprich": "[confused] Wer ist Basti?",
+   "p": [
+    "ruhe"
+   ],
+   "m": "skeptisch"
+  },
+  {
+   "wer": "angeber",
+   "sprich": "[casual] Mein Mitarbeiter.",
+   "p": [
+    "brust"
+   ],
+   "m": "neutral"
+  },
+  {
+   "wer": "kumpel",
+   "sprich": "[surprised] Du hast einen Mitarbeiter?",
+   "p": [
+    "eine"
+   ],
+   "m": "staunen"
+  },
+  {
+   "wer": "angeber",
+   "sprich": "[bragging] Na klar. Ich verdiene fünfzigtausend Euro im Monat. Wann soll ich das ausgeben, wenn ich die ganze Zeit arbeite?",
+   "p": [
+    "brust",
+    "schulter",
+    "ruhe",
+    "eine"
+   ],
+   "m": "grinsen",
+   "text": "Na klar. Ich verdiene 50.000 Euro im Monat. Wann soll ich das ausgeben, wenn ich die ganze Zeit arbeite?"
+  },
+  {
+   "wer": "kumpel",
+   "sprich": "[firm] Aber Umsatz ist doch nicht Gewinn.",
+   "p": [
+    "zeigen",
+    "ruhe"
+   ],
+   "m": "wut"
+  },
+  {
+   "wer": "angeber",
+   "sprich": "[smug] Weißt du, wer das anders sieht?",
+   "p": [
+    "kopf"
+   ],
+   "m": "grinsen"
+  },
+  {
+   "wer": "kumpel",
+   "sprich": "[flat] Na, wer denn?",
+   "p": [
+    "ruhe"
+   ],
+   "m": "genervt"
+  },
+  {
+   "wer": "angeber",
+   "sprich": "[smug] Die fünfzigtausend Euro auf meinem Konto. Und dieses Gewinnergrinsen.",
+   "p": [
+    "brust",
+    "ruhe"
+   ],
+   "m": "grinsen",
+   "nah": true,
+   "text": "Die 50.000 Euro auf meinem Konto. Und dieses Gewinnergrinsen."
+  },
+  {
+   "wer": "kumpel",
+   "sprich": "[explaining] Aber du musst doch den Basti bezahlen, das Büro, die Stellenanzeigen, die ganzen anderen Kosten und die Steuern.",
+   "p": [
+    "eine",
+    "schulter",
+    "zeigen",
+    "eine"
+   ],
+   "m": "ernst"
+  },
+  {
+   "wer": "angeber",
+   "sprich": "[unsure] Hm. Okay.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "traurig"
+  },
+  {
+   "wer": "kumpel",
+   "sprich": "[explaining] Umsatz ist so aussagekräftig wie ein Vielleicht, wenn du sie fragst, ob sie mit dir ein Eis essen geht.",
+   "p": [
+    "eine",
+    "ruhe",
+    "schulter"
+   ],
+   "m": "ernst"
+  },
+  {
+   "wer": "angeber",
+   "sprich": "[hopeful] Vielleicht ist ein Ja!",
+   "p": [
+    "zeigen"
+   ],
+   "m": "froh"
+  },
+  {
+   "wer": "kumpel",
+   "sprich": "[flat] Vielleicht ist eher ein Nein.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "genervt"
+  },
+  {
+   "wer": "angeber",
+   "sprich": "[defensive] Vielleicht bist du ja einfach neidisch auf meine fünfzigtausend Euro.",
+   "p": [
+    "huefte",
+    "zeigen"
+   ],
+   "m": "wut",
+   "text": "Vielleicht bist du ja einfach neidisch auf meine 50.000 Euro."
+  },
+  {
+   "wer": "kumpel",
+   "sprich": "[firm] Du hast keine fünfzigtausend Euro. Du hast vielleicht drei.",
+   "p": [
+    "zeigen",
+    "ruhe"
+   ],
+   "m": "wut",
+   "text": "Du hast keine 50.000 Euro. Du hast vielleicht 3."
+  },
+  {
+   "wer": "angeber",
+   "sprich": "[hopeful] Drei sind doch auch voll gut.",
+   "p": [
+    "schulter"
+   ],
+   "m": "froh",
+   "text": "3 sind doch auch voll gut."
+  },
+  {
+   "wer": "kumpel",
+   "sprich": "[flat] Wenn du die Krankenkasse schon bezahlt hast, ja.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "genervt"
+  },
+  {
+   "wer": "angeber",
+   "sprich": "[worried] Okay. Und was bleibt mir danach noch?",
+   "p": [
+    "schulter"
+   ],
+   "m": "traurig"
+  },
+  {
+   "wer": "kumpel",
+   "sprich": "[deadpan] Mit Glück reicht es für einen neuen Gepäckträger.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "genervt",
+   "badumtss": 0.3,
+   "nach": 0.8,
+   "nah": true
+  }
+ ],
+ "ausklang": 0.4,
+ "abspann": [
+  "Umsatz ist nicht Gewinn.",
+  "Aber ein guter Job ist ein Gewinn.",
+  "Top Jobs aus der Region."
+ ],
+ "abspann_dauer": 3.0
+}
