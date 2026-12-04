@@ -1,0 +1,444 @@
+{
+ "hook": "Wenn du im Vorstellungsgespräch ehrlich antwortest",
+ "musik": "assets/musik/monkeys_spinning_monkeys_kevin_macleod.mp3",
+ "links": "personalerin",
+ "rechts": "bewerber",
+ "figuren": {
+  "personalerin": {
+   "stimme": "zKHQdbB8oaQ7roNTiDTK",
+   "aussehen": {
+    "haut": [
+     255,
+     220,
+     190
+    ],
+    "haar": "lang",
+    "haar_farbe": [
+     226,
+     180,
+     90
+    ],
+    "farbe": [
+     40,
+     60,
+     110
+    ],
+    "sakko": true,
+    "krawatte": null
+   }
+  },
+  "bewerber": {
+   "stimme": "JNpQqni9iUx1Jxy9h0P1",
+   "aussehen": {
+    "haut": [
+     255,
+     220,
+     190
+    ],
+    "haar": "kurz",
+    "haar_farbe": [
+     110,
+     72,
+     40
+    ],
+    "farbe": [
+     70,
+     160,
+     96
+    ],
+    "hoodie": true
+   }
+  },
+  "zweiter": {
+   "stimme": "aTTiK3YzK3dXETpuDE2h",
+   "aussehen": {
+    "haut": [
+     255,
+     220,
+     190
+    ],
+    "haar": "kurz",
+    "haar_farbe": [
+     40,
+     40,
+     44
+    ],
+    "farbe": [
+     205,
+     205,
+     210
+    ]
+   }
+  }
+ },
+ "dialog": [
+  {
+   "wer": "personalerin",
+   "sprich": "[friendly] Und warum hast du dich bei uns beworben?",
+   "p": [
+    "tisch",
+    "geste"
+   ],
+   "m": "froh",
+   "hp": [
+    "ruhe"
+   ],
+   "hm": "neutral",
+   "einst": "weit"
+  },
+  {
+   "wer": "bewerber",
+   "sprich": "[unsure] Weil ich um die Ecke wohne?",
+   "p": [
+    "ruhe",
+    "geste"
+   ],
+   "m": "froh",
+   "hp": [
+    "tisch"
+   ],
+   "hm": "froh"
+  },
+  {
+   "wer": "personalerin",
+   "sprich": "[laughing] Sehr witzig. Aber jetzt mal im Ernst.",
+   "p": [
+    "geste",
+    "tisch"
+   ],
+   "m": "froh",
+   "hp": [
+    "ruhe"
+   ],
+   "hm": "froh"
+  },
+  {
+   "wer": "bewerber",
+   "sprich": "[serious] Du willst eine ernste Antwort?",
+   "p": [
+    "ruhe",
+    "verschraenkt"
+   ],
+   "m": "skeptisch",
+   "hp": [
+    "tisch"
+   ],
+   "hm": "froh"
+  },
+  {
+   "wer": "personalerin",
+   "sprich": "[friendly] Ja, bitte. Ganz ernst.",
+   "p": [
+    "tisch"
+   ],
+   "m": "froh",
+   "hp": [
+    "verschraenkt"
+   ],
+   "hm": "skeptisch"
+  },
+  {
+   "wer": "bewerber",
+   "sprich": "[intense] Warst du mal draußen? In der echten Welt, außerhalb von diesem Büro?",
+   "p": [
+    "zeigen",
+    "geste",
+    "beide"
+   ],
+   "m": "wut",
+   "hp": [
+    "tisch"
+   ],
+   "hm": "staunen"
+  },
+  {
+   "wer": "bewerber",
+   "sprich": "[ranting] Wir leben nicht im Paradies, wo alle friedlich tanzen, nackt rumlaufen und Obst vom Baum naschen.",
+   "p": [
+    "beide",
+    "hoch",
+    "geste",
+    "abwehr"
+   ],
+   "m": "wut",
+   "hp": [
+    "tisch"
+   ],
+   "hm": "staunen"
+  },
+  {
+   "wer": "bewerber",
+   "sprich": "[calmer] Fänd ich auch schöner. Wer nicht.",
+   "p": [
+    "ruhe",
+    "geste"
+   ],
+   "m": "genervt",
+   "hp": [
+    "tisch"
+   ],
+   "hm": "neutral"
+  },
+  {
+   "wer": "bewerber",
+   "sprich": "[ranting] Aber so läuft das nicht, mein Freund. Da draußen kostet alles Geld.",
+   "p": [
+    "zeigen",
+    "beide",
+    "geste"
+   ],
+   "m": "wut",
+   "hp": [
+    "tisch"
+   ],
+   "hm": "staunen"
+  },
+  {
+   "wer": "bewerber",
+   "sprich": "[ranting] Ein Dach über dem Kopf kostet Geld. Essen kostet Geld. Spotify Premium.",
+   "p": [
+    "geste",
+    "beide",
+    "zeigen",
+    "hoch"
+   ],
+   "m": "wut",
+   "hp": [
+    "tisch"
+   ],
+   "hm": "staunen"
+  },
+  {
+   "wer": "bewerber",
+   "sprich": "[curious] Hast du Spotify Premium?",
+   "p": [
+    "zeigen"
+   ],
+   "m": "neutral",
+   "hp": [
+    "tisch"
+   ],
+   "hm": "staunen"
+  },
+  {
+   "wer": "personalerin",
+   "sprich": "[quietly] Ja.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "staunen",
+   "hp": [
+    "zeigen"
+   ],
+   "hm": "neutral"
+  },
+  {
+   "wer": "bewerber",
+   "sprich": "[outraged] Sogar Seife kostet Geld! Entschuldigung, dass ich Hände habe, die ich waschen muss.",
+   "p": [
+    "hoch",
+    "beide",
+    "abwehr",
+    "geste"
+   ],
+   "m": "wut",
+   "hp": [
+    "ruhe"
+   ],
+   "hm": "staunen"
+  },
+  {
+   "wer": "bewerber",
+   "sprich": "[desperate] Sachen kosten Geld, und ich brauche Sachen. Mehr weiß ich nicht.",
+   "p": [
+    "beide",
+    "kopf",
+    "geste"
+   ],
+   "m": "traurig",
+   "hp": [
+    "ruhe"
+   ],
+   "hm": "traurig"
+  },
+  {
+   "wer": "bewerber",
+   "sprich": "[ranting] Ich hab nicht darum gebeten zu existieren. Aber jetzt bin ich hier und muss mitspielen.",
+   "p": [
+    "abwehr",
+    "geste",
+    "beide",
+    "ruhe"
+   ],
+   "m": "wut",
+   "hp": [
+    "ruhe"
+   ],
+   "hm": "traurig"
+  },
+  {
+   "wer": "personalerin",
+   "sprich": "[moved] Man könnte ja auch einfach aussteigen.",
+   "p": [
+    "geste",
+    "ruhe"
+   ],
+   "m": "traurig",
+   "hp": [
+    "ruhe"
+   ],
+   "hm": "traurig"
+  },
+  {
+   "wer": "bewerber",
+   "sprich": "[dreamy] Hab ich so oft überlegt. Alles hinschmeißen. Einfach nur Gitarre spielen.",
+   "p": [
+    "kopf",
+    "geste",
+    "ruhe"
+   ],
+   "m": "selig",
+   "hp": [
+    "ruhe"
+   ],
+   "hm": "traurig"
+  },
+  {
+   "wer": "personalerin",
+   "sprich": "[dreamy] Das wäre mein Traum.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "weinen",
+   "hp": [
+    "ruhe"
+   ],
+   "hm": "selig"
+  },
+  {
+   "wer": "bewerber",
+   "sprich": "[sad] Aber es ist so verdammt schwer. Wir brauchen Geld, weil wir Sachen brauchen.",
+   "p": [
+    "beide",
+    "ruhe",
+    "geste"
+   ],
+   "m": "traurig",
+   "hp": [
+    "ruhe"
+   ],
+   "hm": "weinen"
+  },
+  {
+   "wer": "personalerin",
+   "sprich": "[whispers] Wir brauchen Sachen.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "weinen",
+   "hp": [
+    "ruhe"
+   ],
+   "hm": "traurig"
+  },
+  {
+   "wer": "bewerber",
+   "sprich": "[hopeful] Du verstehst mich. Also, hab ich den Job?",
+   "p": [
+    "geste",
+    "tisch"
+   ],
+   "m": "froh",
+   "hp": [
+    "ruhe"
+   ],
+   "hm": "weinen",
+   "nach": 1.1,
+   "grillen_nach": 1.1
+  },
+  {
+   "wer": "personalerin",
+   "sprich": "[emotional] Fang hier nicht an. Du bist ein Adler. Also flieg auch wie einer.",
+   "p": [
+    "zeigen",
+    "hoch",
+    "zeigen"
+   ],
+   "m": "weinen",
+   "hp": [
+    "ruhe"
+   ],
+   "hm": "staunen",
+   "steht": true
+  },
+  {
+   "wer": "bewerber",
+   "sprich": "[touched] Okay. Danke.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "selig",
+   "hp": [
+    "ruhe"
+   ],
+   "hm": "weinen",
+   "abgang": true,
+   "nach": 2.4
+  },
+  {
+   "wer": "personalerin",
+   "sprich": "[composed] Der nächste Bewerber, bitte.",
+   "p": [
+    "geste",
+    "tisch"
+   ],
+   "m": "neutral",
+   "hp": [
+    "ruhe"
+   ],
+   "hm": "neutral",
+   "rechts": null,
+   "einst": "weit"
+  },
+  {
+   "wer": "zweiter",
+   "sprich": "[eager] Hallo! Also, ich liebe es, mich neuen Herausforderungen zu stellen.",
+   "p": [
+    "geste",
+    "beide",
+    "tisch"
+   ],
+   "m": "froh",
+   "hp": [
+    "verschraenkt"
+   ],
+   "hm": "skeptisch",
+   "rechts": "zweiter",
+   "eintritt": "zweiter",
+   "vor": 2.0
+  },
+  {
+   "wer": "personalerin",
+   "sprich": "[suspicious] Wohnst du hier in der Nähe?",
+   "p": [
+    "verschraenkt",
+    "zeigen"
+   ],
+   "m": "skeptisch",
+   "hp": [
+    "ruhe"
+   ],
+   "hm": "staunen",
+   "rechts": "zweiter",
+   "badumtss": 0.3,
+   "nach": 0.8
+  }
+ ],
+ "ausklang": 0.6,
+ "abspann": [
+  "Sachen kosten Geld.",
+  "Wir finden den Job dazu.",
+  "Top Jobs aus der Region."
+ ],
+ "abspann_dauer": 3.0
+}

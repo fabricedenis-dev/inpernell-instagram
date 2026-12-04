@@ -23,26 +23,28 @@ from PIL import Image, ImageDraw
 HIER = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HIER)
 
-START = date(2026, 11, 23)
-TAGE = 30
+START = date(2026, 12, 1)
+TAGE = 31
 GRUND_TAGS = ["#jobtok", "#jobsuche", "#schwarzwald"]
 
 # (Datum, Uhrzeit, Art, Bezug). Art: game | reel | sketch | job | folgt
+# Neue Dialog-Sketche zuerst; Videos aus dem alten Plan (bis 30.11.) ab Mitte Dezember.
 PLAN = [
-    ("2026-11-23", "18:00", "game", "2026-11-19-game-release"),
-    ("2026-11-25", "18:00", "sketch", "2026-11-25-sketch-genz-wlan"),
-    ("2026-11-27", "17:00", "job", "2833534"),
-    ("2026-11-29", "18:00", "reel", "2026-11-22-mythos-arbeitsrecht-1"),
-    ("2026-11-30", "18:00", "reel", "2026-11-24-zeitarbeit-direktvermittlung"),
+    ("2026-12-01", "18:00", "sketch", "2026-11-28-sketch-gleitzeit"),
     ("2026-12-02", "18:00", "sketch", "2026-12-02-sketch-funkloch"),
+    ("2026-12-03", "18:00", "reel", "2026-11-26-lebenslauf-1"),
     ("2026-12-04", "17:00", "job", "2771089"),
-    ("2026-12-06", "18:00", "reel", "2026-11-26-lebenslauf-1"),
-    ("2026-12-07", "18:00", "sketch", "2026-11-28-sketch-gleitzeit"),
-    ("2026-12-09", "18:00", "sketch", "2026-12-09-sketch-bewerbung-schoenschreiben"),
-    ("2026-12-11", "17:00", "reel", "2026-11-29-medizintechnik-tuttlingen"),
-    ("2026-12-13", "18:00", "sketch", "2026-12-05-sketch-arbeitszeugnis"),
-    ("2026-12-16", "18:00", "folgt", "Neues Reel aus der Wochenplanung"),
-    ("2026-12-18", "17:00", "folgt", "Job der Woche (Stelle wird kurz vorher gewählt)"),
+    ("2026-12-05", "18:00", "sketch", "2026-12-23-sketch-arbeitszeugnis"),
+    ("2026-12-06", "18:00", "reel", "2026-11-29-medizintechnik-tuttlingen"),
+    ("2026-12-08", "18:00", "sketch", "2026-12-09-sketch-bewerbung-schoenschreiben"),
+    ("2026-12-10", "18:00", "sketch", "2026-12-12-sketch-stellenanzeige"),
+    ("2026-12-12", "18:00", "sketch", "2026-12-16-sketch-opa"),
+    ("2026-12-14", "18:00", "sketch", "2026-12-19-sketch-rollentausch"),
+    ("2026-12-16", "18:00", "reel", "2026-11-22-mythos-arbeitsrecht-1"),
+    ("2026-12-18", "18:00", "sketch", "2026-11-25-sketch-genz-wlan"),
+    ("2026-12-20", "18:00", "reel", "2026-11-24-zeitarbeit-direktvermittlung"),
+    ("2026-12-22", "18:00", "game", "2026-11-19-game-release"),
+    ("2026-12-27", "18:00", "folgt", "Neue Sketche aus der Wochenplanung"),
 ]
 
 JOB_TEXTE = {
@@ -200,7 +202,12 @@ def main():
         else:   # job
             import agent
             import topjob_video as tv
-            s = next(x for x in agent.stellen_laden() if str(x["id"]) == ref)
+            s = next((x for x in agent.stellen_laden() if str(x["id"]) == ref), None)
+            if s is None or ref not in JOB_TEXTE:          # Stelle inzwischen besetzt: Termin offen lassen
+                print(f"{name}: Stelle {ref} nicht mehr online, übersprungen")
+                e.update(art="folgt", titel="Job der Woche (Stelle wird kurz vorher gewählt)")
+                eintraege.append(e)
+                continue
             tv.erzeuge(s, video, JOB_TEXTE[ref])
             subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", "2.5", "-i", video, "-frames:v", "1", "-q:v", "2",
                             bild], check=True)

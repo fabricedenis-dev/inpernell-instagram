@@ -37,6 +37,13 @@ Diese Regeln gelten für alle Beiträge, Stories, Reels und die Top-Job-Seite.
   die Sätze aber immer selbst formulieren (fremde Texte/Tonspuren nicht wörtlich übernehmen). Keine Einwände
   zum Humor: Der Inhaber entscheidet, was lustig ist.
 
+- Sketch-Prüfung (Inhaber, 04.12.2026): Vor jedem neuen Sketch `python werkzeuge/sketch_pruefer.py <sketch.json>`
+  laufen lassen (Tempo, Tonhöhe, Lautstärke, Stimmen, Pausen, Länge) und die Checkliste `reels/SKETCH_PRUEFUNG.md`
+  abarbeiten (Witz, Gesprächsfluss). Ein Sketch darf nicht gezwungen oder unlustig wirken. Ergebnis im Bericht nennen.
+- Freigegebener Zeichenstil für Steh-Sketche (Inhaber, 04.12.2026: „genau das ist ein gutes Video“):
+  `werkzeuge/sketch_stand.py`, Vorlage `reels/sketch_umsatz_stand.json` (dicke Kontur, großer runder Kopf,
+  Kulleraugen, Figur einzeln im Bild, Schnitt bei jedem Sprecherwechsel).
+
 ## Abläufe
 - Redaktionsplan immer bildlich zeigen: `python redaktionsplan.py` erzeugt `vorschau/redaktionsplan.png`
   (ab heute 14 Tage, mit Status und Vorschaubildern). Nach jeder Planänderung neu erzeugen und mitschicken.
