@@ -1,0 +1,329 @@
+{
+ "hook": "Leute, die seit 5 Minuten selbstständig sind",
+ "musik": "assets/musik/quirky_dog_kevin_macleod.mp3",
+ "figuren": {
+  "karsten": {
+   "stimme": "JNpQqni9iUx1Jxy9h0P1",
+   "hintergrund": "assets/sketche/szene_restaurant_a.png",
+   "vordergrund": "assets/sketche/szene_restaurant_vorn.png",
+   "blick": 1,
+   "aussehen": {
+    "haut": [
+     214,
+     192,
+     160
+    ],
+    "haar": [
+     126,
+     78,
+     44
+    ],
+    "farbe": [
+     52,
+     170,
+     96
+    ]
+   }
+  },
+  "kumpel": {
+   "stimme": "aTTiK3YzK3dXETpuDE2h",
+   "hintergrund": "assets/sketche/szene_restaurant_b.png",
+   "vordergrund": "assets/sketche/szene_restaurant_vorn.png",
+   "blick": -1,
+   "aussehen": {
+    "haut": [
+     214,
+     192,
+     160
+    ],
+    "farbe": [
+     168,
+     168,
+     172
+    ],
+    "weste": [
+     200,
+     86,
+     30
+    ]
+   }
+  }
+ },
+ "dialog": [
+  {
+   "wer": "karsten",
+   "sprich": "[casual] Kann ich bitte einen Bewirtungsbeleg haben?",
+   "p": [
+    "zeigen",
+    "ruhe"
+   ],
+   "m": "neutral"
+  },
+  {
+   "wer": "kumpel",
+   "sprich": "[confused] Was ist das denn?",
+   "p": [
+    "ruhe"
+   ],
+   "m": "skeptisch"
+  },
+  {
+   "wer": "karsten",
+   "sprich": "[casual] Den brauche ich, um das Essen abzusetzen.",
+   "p": [
+    "brust"
+   ],
+   "m": "neutral"
+  },
+  {
+   "wer": "kumpel",
+   "sprich": "[confused] Wie bitte? Was?",
+   "p": [
+    "schulter"
+   ],
+   "m": "staunen"
+  },
+  {
+   "wer": "karsten",
+   "sprich": "[generous] Keine Sorge. Du bist eingeladen.",
+   "p": [
+    "eine"
+   ],
+   "m": "grinsen"
+  },
+  {
+   "wer": "kumpel",
+   "sprich": "[happy] Oh, danke schön!",
+   "p": [
+    "ruhe"
+   ],
+   "m": "froh"
+  },
+  {
+   "wer": "karsten",
+   "sprich": "[smug] Bedank dich nicht. Für mich ist das umsonst.",
+   "p": [
+    "brust"
+   ],
+   "m": "grinsen",
+   "nah": true
+  },
+  {
+   "wer": "kumpel",
+   "sprich": "[curious] Wieso? Kennst du den Wirt?",
+   "p": [
+    "eine"
+   ],
+   "m": "skeptisch"
+  },
+  {
+   "wer": "karsten",
+   "sprich": "[proud] Nee. Ich bin jetzt selbstständig.",
+   "p": [
+    "brust",
+    "ruhe"
+   ],
+   "m": "grinsen"
+  },
+  {
+   "wer": "kumpel",
+   "sprich": "[impressed] Ach krass. Und wie ist das so?",
+   "p": [
+    "ruhe"
+   ],
+   "m": "staunen"
+  },
+  {
+   "wer": "karsten",
+   "sprich": "[wise] Hat Vorteile und Nachteile.",
+   "p": [
+    "schulter"
+   ],
+   "m": "ernst"
+  },
+  {
+   "wer": "kumpel",
+   "sprich": "[curious] Welche denn so?",
+   "p": [
+    "ruhe"
+   ],
+   "m": "neutral"
+  },
+  {
+   "wer": "karsten",
+   "sprich": "[wise] Einerseits hast du keinen Chef und teilst dir die Zeit frei ein.",
+   "p": [
+    "eine",
+    "ruhe"
+   ],
+   "m": "ernst"
+  },
+  {
+   "wer": "kumpel",
+   "sprich": "[curious] Und andererseits?",
+   "p": [
+    "ruhe"
+   ],
+   "m": "neutral"
+  },
+  {
+   "wer": "karsten",
+   "sprich": "[smug] Andererseits weißt du gar nicht, wohin mit dem ganzen Geld.",
+   "p": [
+    "schulter",
+    "brust"
+   ],
+   "m": "grinsen",
+   "nah": true
+  },
+  {
+   "wer": "kumpel",
+   "sprich": "[confused] Wie meinst du das?",
+   "p": [
+    "ruhe"
+   ],
+   "m": "skeptisch"
+  },
+  {
+   "wer": "karsten",
+   "sprich": "[bragging] Ich kriege jetzt doppelt so viel überwiesen wie vorher.",
+   "p": [
+    "brust"
+   ],
+   "m": "grinsen"
+  },
+  {
+   "wer": "kumpel",
+   "sprich": "[explaining] Ja, logisch. Weil davon ja noch alles abgeht.",
+   "p": [
+    "eine",
+    "schulter"
+   ],
+   "m": "ernst"
+  },
+  {
+   "wer": "karsten",
+   "sprich": "[wise] Aber eins musst du wissen: Ganz frei bist du nie. Echte Freiheit gibt es nur in der Sauna.",
+   "p": [
+    "zeigen",
+    "kopf",
+    "ruhe"
+   ],
+   "m": "ernst",
+   "nah": true
+  },
+  {
+   "wer": "karsten",
+   "sprich": "[annoyed] Heute hat mich der Paketbote aus dem Schlaf gerissen. Mit meinem neuen 3D-Drucker.",
+   "p": [
+    "huefte",
+    "schulter"
+   ],
+   "m": "wut"
+  },
+  {
+   "wer": "kumpel",
+   "sprich": "[curious] Wie früh sind die denn unterwegs?",
+   "p": [
+    "ruhe"
+   ],
+   "m": "staunen"
+  },
+  {
+   "wer": "karsten",
+   "sprich": "[casual] Ich glaube, schon ab zehn.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "neutral",
+   "text": "Ich glaube, schon ab 10."
+  },
+  {
+   "wer": "kumpel",
+   "sprich": "[curious] Und wofür brauchst du einen 3D-Drucker?",
+   "p": [
+    "eine"
+   ],
+   "m": "skeptisch"
+  },
+  {
+   "wer": "karsten",
+   "sprich": "[casual] Überhaupt nicht.",
+   "p": [
+    "schulter"
+   ],
+   "m": "neutral"
+  },
+  {
+   "wer": "kumpel",
+   "sprich": "[confused] Warum kaufst du ihn dann?",
+   "p": [
+    "schulter"
+   ],
+   "m": "staunen"
+  },
+  {
+   "wer": "karsten",
+   "sprich": "[smug] Weil er umsonst ist. Kann ich doch absetzen.",
+   "p": [
+    "brust"
+   ],
+   "m": "grinsen",
+   "nah": true
+  },
+  {
+   "wer": "kumpel",
+   "sprich": "[serious] Karsten, ich gebe dir denselben Tipp wie dem Kapitän der Titanic: Steuern nicht vergessen.",
+   "p": [
+    "zeigen",
+    "ruhe"
+   ],
+   "m": "ernst"
+  },
+  {
+   "wer": "karsten",
+   "sprich": "[defiant] Nee. Steuern lasse ich mich nie wieder. Ich bin jetzt mein eigener Boss.",
+   "p": [
+    "huefte",
+    "brust"
+   ],
+   "m": "wut"
+  },
+  {
+   "wer": "kumpel",
+   "sprich": "[tired] Karsten, bitte.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "genervt"
+  },
+  {
+   "wer": "karsten",
+   "sprich": "[proud] Selbst und ständig.",
+   "p": [
+    "brust"
+   ],
+   "m": "grinsen",
+   "nah": true
+  },
+  {
+   "wer": "kumpel",
+   "sprich": "[deadpan] Ja. Wie ein Zwölfjähriger mit Internet-Flatrate.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "genervt",
+   "text": "Ja. Wie ein 12-Jähriger mit Internet-Flatrate.",
+   "badumtss": 0.3,
+   "nach": 0.8,
+   "nah": true
+  }
+ ],
+ "ausklang": 0.4,
+ "abspann": [
+  "Lieber fest angestellt?",
+  "Wir finden den Job dazu.",
+  "Top Jobs aus der Region."
+ ],
+ "abspann_dauer": 3.0
+}

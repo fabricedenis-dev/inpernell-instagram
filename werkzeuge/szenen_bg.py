@@ -107,5 +107,42 @@ def hr_buero():
     speichern(vg, "szene_hr_b_vorn")
 
 
+def restaurant():
+    import sys
+    sys.path.insert(0, HIER)
+    from bild import font
+    for name, seite in (("szene_restaurant_a", 0), ("szene_restaurant_b", 1)):
+        img, d = _d((250, 232, 204))
+        r(d, -10, 1180, W + 10, 1500, (176, 96, 70), None)                 # Wandvertäfelung
+        d.line([(-10 * S, 1180 * S), ((W + 10) * S, 1180 * S)], fill=K, width=6 * S)
+        boden(d)
+        lampe(d, 260 if seite == 0 else 820)
+        lampe(d, 760 if seite == 0 else 300)
+        if seite == 0:
+            fenster(d, 90, 600, 520, 1120)
+            r(d, 660, 640, 1000, 1010, (50, 60, 56), K, 8, 8)             # Tafel
+            f = font("h800", 46 * S)
+            d.text((830 * S, 720 * S), "TAGESKARTE", font=f, fill=(250, 250, 240), anchor="mm")
+            for i, w_ in enumerate((220, 180, 240)):
+                d.line([((830 - w_ / 2) * S, (800 + i * 60) * S), ((830 + w_ / 2) * S, (800 + i * 60) * S)],
+                       fill=(230, 230, 220), width=6 * S)
+        else:
+            regal(d, 80, 620, 420, 1180)
+            r(d, 620, 660, 980, 1080, (250, 250, 250), K, 8)                # Bild
+            d.ellipse([720 * S, 760 * S, 880 * S, 920 * S], fill=(240, 180, 90), outline=K, width=5 * S)
+            r(d, 640, 980, 960, 1060, (120, 170, 110), None)
+        speichern(img, name)
+    vg = Image.new("RGBA", (W * S, H * S), (0, 0, 0, 0))
+    dv = ImageDraw.Draw(vg)
+    r(dv, -20, 1560, W + 20, H + 20, (250, 250, 250), K, 6)                 # Tischdecke
+    for x in range(0, W, 120):
+        r(dv, x, 1566, x + 60, H + 20, (226, 80, 70), None)
+    dv.ellipse([380 * S, 1500 * S, 700 * S, 1640 * S], fill=(255, 255, 255), outline=K, width=6 * S)   # Teller
+    dv.ellipse([450 * S, 1520 * S, 630 * S, 1610 * S], fill=(236, 190, 110), outline=K, width=5 * S)
+    r(dv, 820, 1430, 900, 1600, (200, 230, 245), K, 6, 10)                  # Glas
+    speichern(vg, "szene_restaurant_vorn")
+
+
 if __name__ == "__main__":
     hr_buero()
+    restaurant()
