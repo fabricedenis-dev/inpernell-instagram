@@ -54,6 +54,9 @@ Diese Regeln gelten für alle Beiträge, Stories, Reels und die Top-Job-Seite.
   Sätzen und Wortwitzen, bei denen man lacht (Vorbilder: `reels/sketch_umsatz_stand.json`,
   `reels/sketch_selbststaendig_stand.json`, Figuren Karsten und sein Kumpel). Nicht nachstellen: sachliche
   „Gerechtigkeits“-Dialoge ohne Lacher (Gehalt verhandeln, Überstunden, Beförderung) – die fand der Inhaber langweilig.
+- Themen (Inhaber, 04.12.2026): Sketche müssen nicht von Arbeit handeln. Witze aus dem Privatleben und anderen
+  Themen sind ausdrücklich erwünscht, solange die Vorlage wirklich lustig ist. Der Bezug zu Inpernell steht dann
+  nur im Abspann und im Bildtext.
 - Abwechslung (Inhaber, 04.12.2026): Jeder Sketch bekommt einen eigenen, hellen, zur Szene passenden Hintergrund
   (`werkzeuge/szenen_bg.py` oder lokale Bild-KI) und eine andere Musik aus `assets/musik/` (alle CC BY 4.0,
   Namensnennung im Bildtext). Nicht zweimal hintereinander dieselbe Musik oder denselben Hintergrund.

@@ -1,0 +1,279 @@
+{
+ "hook": "Privat wartet nicht",
+ "musik": "assets/musik/scheming_weasel_faster_kevin_macleod.mp3",
+ "figuren": {
+  "karsten": {
+   "stimme": "JNpQqni9iUx1Jxy9h0P1",
+   "hintergrund": "assets/sketche/szene_praxis_a.png",
+   "blick": 1,
+   "aussehen": {
+    "haut": [
+     214,
+     192,
+     160
+    ],
+    "haar": [
+     126,
+     78,
+     44
+    ],
+    "farbe": [
+     52,
+     170,
+     96
+    ]
+   }
+  },
+  "helferin": {
+   "stimme": "zKHQdbB8oaQ7roNTiDTK",
+   "hintergrund": "assets/sketche/szene_praxis_b.png",
+   "vordergrund": "assets/sketche/szene_praxis_b_vorn.png",
+   "blick": -1,
+   "aussehen": {
+    "haut": [
+     214,
+     192,
+     160
+    ],
+    "haar": [
+     150,
+     84,
+     40
+    ],
+    "dutt": true,
+    "farbe": [
+     250,
+     250,
+     250
+    ]
+   }
+  }
+ },
+ "dialog": [
+  {
+   "wer": "karsten",
+   "sprich": "[worried] Entschuldigung, ich hab so ein Rasseln in der Lunge, wenn ich huste.",
+   "p": [
+    "brust",
+    "ruhe"
+   ],
+   "m": "traurig"
+  },
+  {
+   "wer": "helferin",
+   "sprich": "[friendly] Das schauen wir uns gleich an. Nimm bitte so lange im Wartezimmer Platz.",
+   "p": [
+    "zeigen",
+    "ruhe"
+   ],
+   "m": "froh"
+  },
+  {
+   "wer": "karsten",
+   "sprich": "[impatient] Nee, hör mal. Ich bin zum Grillen eingeladen und hab die Gasflaschen im Auto.",
+   "p": [
+    "schulter",
+    "zeigen"
+   ],
+   "m": "ernst"
+  },
+  {
+   "wer": "helferin",
+   "sprich": "[patient] Du musst dich trotzdem leider gedulden.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "neutral"
+  },
+  {
+   "wer": "karsten",
+   "sprich": "[outraged] Aber die können ohne mich nicht anfangen!",
+   "p": [
+    "schulter"
+   ],
+   "m": "wut"
+  },
+  {
+   "wer": "helferin",
+   "sprich": "[flat] Das tut mir wahnsinnig leid.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "genervt"
+  },
+  {
+   "wer": "karsten",
+   "sprich": "[smug] Ich glaube, du verstehst nicht. Ich bin Privatpatient.",
+   "p": [
+    "brust"
+   ],
+   "m": "grinsen",
+   "nah": true
+  },
+  {
+   "wer": "helferin",
+   "sprich": "[flat] Das ist ganz toll. Aber dem Patienten vor dir wurde das Bein abgerissen.",
+   "p": [
+    "eine",
+    "ruhe"
+   ],
+   "m": "ernst"
+  },
+  {
+   "wer": "karsten",
+   "sprich": "[casual] Ja, und weiter?",
+   "p": [
+    "schulter"
+   ],
+   "m": "neutral"
+  },
+  {
+   "wer": "helferin",
+   "sprich": "[firm] Sein Bein wurde abgerissen.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "wut"
+  },
+  {
+   "wer": "karsten",
+   "sprich": "[casual] Na, dann läuft er ja nicht weg.",
+   "p": [
+    "schulter"
+   ],
+   "m": "grinsen",
+   "nah": true
+  },
+  {
+   "wer": "helferin",
+   "sprich": "[firm] Nein. Aber er verblutet, wenn wir nichts machen.",
+   "p": [
+    "zeigen"
+   ],
+   "m": "wut"
+  },
+  {
+   "wer": "karsten",
+   "sprich": "[proud] Weißt du, wer sich ein Bein ausgerissen hat? Ich. Jeden Tag auf der Arbeit. Damit ich nicht warten muss, wenn meine Lunge rasselt.",
+   "p": [
+    "kopf",
+    "brust",
+    "huefte",
+    "brust"
+   ],
+   "m": "wut"
+  },
+  {
+   "wer": "helferin",
+   "sprich": "[tired] Geh jetzt bitte ins Wartezimmer.",
+   "p": [
+    "zeigen"
+   ],
+   "m": "genervt"
+  },
+  {
+   "wer": "karsten",
+   "sprich": "[defiant] Nein. Wartezimmer sind wie Bushaltestellen. Und bevor ich auf einen Bus warte, hacke ich mir lieber selbst ein Bein ab.",
+   "p": [
+    "huefte",
+    "schulter",
+    "zeigen"
+   ],
+   "m": "wut",
+   "nah": true
+  },
+  {
+   "wer": "helferin",
+   "sprich": "[tired] Dann mach das. Aber lass mich jetzt bitte meine Arbeit machen.",
+   "p": [
+    "schulter",
+    "ruhe"
+   ],
+   "m": "genervt"
+  },
+  {
+   "wer": "karsten",
+   "sprich": "[firm] Okay. Ich will mit dem Arzt sprechen.",
+   "p": [
+    "zeigen"
+   ],
+   "m": "ernst"
+  },
+  {
+   "wer": "helferin",
+   "sprich": "[flat] Der geht leider nicht.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "neutral"
+  },
+  {
+   "wer": "karsten",
+   "sprich": "[correcting] Es heißt: Das geht leider nicht.",
+   "p": [
+    "zeigen"
+   ],
+   "m": "grinsen"
+  },
+  {
+   "wer": "helferin",
+   "sprich": "[flat] Nein. Der geht leider nicht.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "genervt",
+   "nah": true
+  },
+  {
+   "wer": "karsten",
+   "sprich": "[confused] Und warum nicht?",
+   "p": [
+    "schulter"
+   ],
+   "m": "skeptisch"
+  },
+  {
+   "wer": "helferin",
+   "sprich": "[flat] Weil ihm das Bein abgerissen wurde.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "ernst"
+  },
+  {
+   "wer": "karsten",
+   "sprich": "[shocked] Wie ist das denn passiert?",
+   "p": [
+    "schulter"
+   ],
+   "m": "staunen"
+  },
+  {
+   "wer": "helferin",
+   "sprich": "[flat] Auf dem Parkdeck ist irgendein Kofferraum explodiert.",
+   "p": [
+    "eine"
+   ],
+   "m": "ernst"
+  },
+  {
+   "wer": "karsten",
+   "sprich": "[casual] Verstehe. Also, was meinst du? Zehn, fünfzehn Minuten?",
+   "p": [
+    "schulter"
+   ],
+   "m": "neutral",
+   "text": "Verstehe. Also, was meinst du? 10, 15 Minuten?",
+   "badumtss": 0.3,
+   "nach": 0.8,
+   "nah": true
+  }
+ ],
+ "ausklang": 0.4,
+ "abspann": [
+  "Bei uns wartest du nicht lange",
+  "auf den passenden Job.",
+  "Top Jobs aus der Region."
+ ],
+ "abspann_dauer": 3.0
+}

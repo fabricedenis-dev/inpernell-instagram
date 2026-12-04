@@ -143,6 +143,43 @@ def restaurant():
     speichern(vg, "szene_restaurant_vorn")
 
 
+def praxis():
+    import sys
+    sys.path.insert(0, HIER)
+    from bild import font
+    f = font("h800", 74 * S)
+    # Patient: Wartebereich mit Stühlen, Pflanze, Schild
+    img, d = _d((232, 244, 246))
+    boden(d)
+    lampe(d, 200)
+    r(d, 90, 640, 470, 900, (255, 255, 255), K, 8, 10)
+    d.text((280 * S, 770 * S), "WARTEZIMMER", font=font("h800", 44 * S), fill=K, anchor="mm")
+    d.polygon([(420 * S, 940 * S), (470 * S, 970 * S), (420 * S, 1000 * S)], fill=K)
+    for x in (640, 860):                                                    # Stühle
+        r(d, x, 1150, x + 170, 1330, (90, 160, 200), K, 6, 14)
+        r(d, x - 10, 1330, x + 180, 1390, (70, 140, 184), K, 6, 10)
+        r(d, x + 10, 1390, x + 30, 1500, (120, 120, 126), K, 4)
+        r(d, x + 140, 1390, x + 160, 1500, (120, 120, 126), K, 4)
+    speichern(img, "szene_praxis_a")
+    # Empfang: Kreuz, Regal mit Akten; Tresen als Vordergrund
+    img, d = _d((232, 244, 246))
+    boden(d)
+    lampe(d, 880)
+    r(d, 130, 640, 370, 880, (255, 255, 255), K, 8, 16)
+    r(d, 220, 680, 280, 840, (226, 60, 60), None)
+    r(d, 170, 730, 330, 790, (226, 60, 60), None)
+    regal(d, 660, 760, 1020, 1500)
+    speichern(img, "szene_praxis_b")
+    vg = Image.new("RGBA", (W * S, H * S), (0, 0, 0, 0))
+    dv = ImageDraw.Draw(vg)
+    r(dv, 60, 1400, 1020, H + 20, (250, 250, 250))
+    r(dv, 40, 1354, 1040, 1400, (120, 190, 220))
+    dv.text((540 * S, 1560 * S), "ANMELDUNG", font=f, fill=(60, 120, 160), anchor="mm")
+    r(dv, 150, 1230, 340, 1340, (60, 64, 76), K, 6, 8)
+    speichern(vg, "szene_praxis_b_vorn")
+
+
 if __name__ == "__main__":
+    praxis()
     hr_buero()
     restaurant()
