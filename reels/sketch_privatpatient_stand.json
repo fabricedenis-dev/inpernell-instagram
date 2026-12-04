@@ -61,7 +61,7 @@
   },
   {
    "wer": "helferin",
-   "sprich": "[friendly] Das schauen wir uns gleich an. Nimm bitte so lange im Wartezimmer Platz.",
+   "sprich": "[friendly] Das schauen wir uns gleich an. Setz dich bitte so lange ins Wartezimmer.",
    "p": [
     "zeigen",
     "ruhe"
@@ -154,10 +154,17 @@
   },
   {
    "wer": "karsten",
-   "sprich": "[proud] Weißt du, wer sich ein Bein ausgerissen hat? Ich. Jeden Tag auf der Arbeit. Damit ich nicht warten muss, wenn meine Lunge rasselt.",
+   "sprich": "[proud] Weißt du, wer sich ein Bein ausgerissen hat? Ich. Jeden Tag auf der Arbeit.",
    "p": [
     "kopf",
-    "brust",
+    "brust"
+   ],
+   "m": "wut"
+  },
+  {
+   "wer": "karsten",
+   "sprich": "[proud] Damit ich nicht warten muss, wenn meine Lunge rasselt.",
+   "p": [
     "huefte",
     "brust"
    ],
