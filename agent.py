@@ -203,9 +203,25 @@ def kurzpunkt(s, n=60):
     Erlaubt ist nur der ganze Punkt (wenn er kurz genug ist) oder seine Überschrift vor dem Doppelpunkt
     (z. B. "Fundierte ERP-Erfahrung: Mehrjährige Praxis …" -> "Fundierte ERP-Erfahrung"). Nie abschneiden."""
     s = vollpunkt(s)
-    if ":" in s and 10 <= len(s.split(":")[0].strip()) <= n:
-        return s.split(":")[0].strip()
+    if ":" in s:
+        kopf, rest = (t.strip() for t in s.split(":", 1))
+        if FLOSKEL.fullmatch(kopf):                       # "Von Vorteil: …" ist keine Überschrift, sondern ein Zusatz
+            rest = rest[:1].upper() + rest[1:]
+            return rest if 10 <= len(rest) <= n else None
+        if 10 <= len(kopf) <= n:
+            return kopf
     return s if len(s) <= n else None
+
+
+# Einleitungen vor dem Doppelpunkt, die für sich allein nichts aussagen
+FLOSKEL = re.compile(r"(von vorteil|vorteilhaft|wünschenswert|idealerweise|ideal|optional|plus|pluspunkt|nice to have|"
+                     r"gerne gesehen|gern gesehen|zusätzlich|außerdem|voraussetzung|erforderlich|zwingend|wichtig|"
+                     r"hinweis|bonus|darüber hinaus|ebenfalls)", re.I)
+
+
+def ist_zusatz(p):
+    """Kann-Anforderung („Von Vorteil: …“) – kommt aufs Titelbild erst nach den Muss-Punkten."""
+    return ":" in p and bool(FLOSKEL.fullmatch(p.split(":", 1)[0].strip()))
 
 
 SIE_FORM = re.compile(r"\b(Sie|Ihnen|Ihre?[mnrs]?)\b")   # Sätze in Sie-Form (passen nicht zur Du-Ansprache)
@@ -215,7 +231,11 @@ def highlights(aufgaben, anforderungen):
     """Bis zu drei kurze, vollständige Punkte fürs Titelbild; Aufgaben bevorzugt, Sie-Sätze meiden."""
     beste = ([], "Das erwartet dich")
     for liste, titel in ((aufgaben, "Das erwartet dich"), (anforderungen, "Das bringst du mit")):
-        gut = [k for k in (kurzpunkt(p) for p in liste if not SIE_FORM.search(p)) if k]
+        quelle = sorted((p for p in liste if not SIE_FORM.search(p)), key=ist_zusatz)   # Muss-Punkte zuerst
+        gut = []
+        for k in (kurzpunkt(p) for p in quelle):
+            if k and k.lower() not in (g.lower() for g in gut):          # nie zweimal derselbe Punkt
+                gut.append(k)
         if len(gut) >= 3:
             return gut[:3], titel
         if len(gut) > len(beste[0]):

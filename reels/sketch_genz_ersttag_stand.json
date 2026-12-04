@@ -1,0 +1,245 @@
+{
+ "hook": "Gen Z am ersten Arbeitstag",
+ "musik": "assets/musik/monkeys_spinning_monkeys_kevin_macleod.mp3",
+ "figuren": {
+  "chef": {
+   "stimme": "gGjaVIGkCSfKUIBYtNT2",
+   "hintergrund": "assets/sketche/bg_glas.png",
+   "blick": -1,
+   "aussehen": {
+    "haut": [
+     214,
+     192,
+     160
+    ],
+    "haar": [
+     176,
+     176,
+     182
+    ],
+    "farbe": [
+     168,
+     168,
+     172
+    ],
+    "weste": [
+     40,
+     70,
+     150
+    ]
+   }
+  },
+  "genz": {
+   "stimme": "JNpQqni9iUx1Jxy9h0P1",
+   "hintergrund": "assets/sketche/bg_fenster.png",
+   "blick": 1,
+   "aussehen": {
+    "haut": [
+     214,
+     192,
+     160
+    ],
+    "haar": [
+     226,
+     96,
+     160
+    ],
+    "farbe": [
+     120,
+     90,
+     200
+    ]
+   }
+  }
+ },
+ "dialog": [
+  {
+   "wer": "chef",
+   "sprich": "[firm] Arbeitsbeginn ist um acht Uhr.",
+   "p": [
+    "zeigen",
+    "ruhe"
+   ],
+   "m": "ernst",
+   "text": "Arbeitsbeginn ist um 8 Uhr."
+  },
+  {
+   "wer": "genz",
+   "sprich": "[confused] Wie, morgens?",
+   "p": [
+    "ruhe"
+   ],
+   "m": "staunen"
+  },
+  {
+   "wer": "chef",
+   "sprich": "[annoyed] Ja, morgens.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "genervt"
+  },
+  {
+   "wer": "genz",
+   "sprich": "[worried] Und das jeden Tag?",
+   "p": [
+    "eine"
+   ],
+   "m": "staunen"
+  },
+  {
+   "wer": "chef",
+   "sprich": "[firm] Montag bis Freitag.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "ernst"
+  },
+  {
+   "wer": "genz",
+   "sprich": "[shocked] Fünf Tage am Stück? Und wann lebe ich?",
+   "p": [
+    "schulter"
+   ],
+   "m": "staunen",
+   "text": "5 Tage am Stück? Und wann lebe ich?",
+   "nah": true
+  },
+  {
+   "wer": "chef",
+   "sprich": "[flat] Am Wochenende.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "genervt"
+  },
+  {
+   "wer": "genz",
+   "sprich": "[deadpan] Da erhole ich mich von euch.",
+   "p": [
+    "brust"
+   ],
+   "m": "genervt"
+  },
+  {
+   "wer": "chef",
+   "sprich": "[proud] Zu meiner Zeit haben wir sechs Tage gearbeitet.",
+   "p": [
+    "brust",
+    "ruhe"
+   ],
+   "m": "ernst",
+   "text": "Zu meiner Zeit haben wir 6 Tage gearbeitet."
+  },
+  {
+   "wer": "genz",
+   "sprich": "[curious] Und, hat es sich gelohnt?",
+   "p": [
+    "eine"
+   ],
+   "m": "skeptisch"
+  },
+  {
+   "wer": "chef",
+   "sprich": "[smug] Ich hab ein Haus.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "grinsen",
+   "nah": true
+  },
+  {
+   "wer": "genz",
+   "sprich": "[hurt] Okay. Das war gemein.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "traurig"
+  },
+  {
+   "wer": "chef",
+   "sprich": "[friendly] Dafür kriegst du dreißig Tage Urlaub.",
+   "p": [
+    "eine",
+    "ruhe"
+   ],
+   "m": "froh",
+   "text": "Dafür kriegst du 30 Tage Urlaub."
+  },
+  {
+   "wer": "genz",
+   "sprich": "[hopeful] Alle am Stück?",
+   "p": [
+    "schulter"
+   ],
+   "m": "froh"
+  },
+  {
+   "wer": "chef",
+   "sprich": "[annoyed] Nein, natürlich nicht!",
+   "p": [
+    "huefte"
+   ],
+   "m": "wut"
+  },
+  {
+   "wer": "genz",
+   "sprich": "[casual] Gut. Dann fang ich am Dienstag an.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "neutral"
+  },
+  {
+   "wer": "chef",
+   "sprich": "[confused] Warum erst am Dienstag?",
+   "p": [
+    "eine"
+   ],
+   "m": "skeptisch"
+  },
+  {
+   "wer": "genz",
+   "sprich": "[casual] Montag ist mein Tag für mentale Gesundheit.",
+   "p": [
+    "brust"
+   ],
+   "m": "neutral"
+  },
+  {
+   "wer": "chef",
+   "sprich": "[firm] Den gibt es hier nicht.",
+   "p": [
+    "zeigen"
+   ],
+   "m": "wut"
+  },
+  {
+   "wer": "genz",
+   "sprich": "[deadpan] Doch. Der heißt bei euch nur krank.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "genervt",
+   "nah": true
+  },
+  {
+   "wer": "chef",
+   "sprich": "[tired] Ich vermisse die Praktikanten, die noch Angst hatten.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "traurig",
+   "badumtss": 0.3,
+   "nach": 0.8,
+   "nah": true
+  }
+ ],
+ "ausklang": 0.4,
+ "abspann": [
+  "Jede Generation tickt anders.",
+  "Wir finden den Job, der passt.",
+  "Top Jobs aus der Region."
+ ],
+ "abspann_dauer": 3.0
+}

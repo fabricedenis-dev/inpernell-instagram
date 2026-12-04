@@ -104,10 +104,12 @@ def figur(d, f, z):
     arm(d, CX - r * (bw - 4), t0 + 70, -r, wo2, wu2, z.get("offen2", False))
     arm(d, CX + r * (bw - 4), t0 + 70, r, wo1, wu1, z.get("offen", False))
     # Kopf
+    if f.get("dutt"):                                       # Haarknoten oben
+        ell(d, CX - r * 40, cy - R - 30, 74, 66, f.get("haar", (120, 100, 90)), K, 12)
     if f.get("haar"):                                   # Haarkappe: brauner Kopf, Gesicht als helle Fläche darin
         hf = f["haar"]
         ell(d, CX, cy, R, R, hf, None)
-        for a_, l in ((286, 46), (300, 62), (314, 44)):                      # Strähnen oben
+        for a_, l in (() if f.get("dutt") else ((286, 46), (300, 62), (314, 44))):                      # Strähnen oben
             w = math.radians(a_ if r > 0 else 540 - a_)
             poly(d, [(CX + (R - 24) * math.cos(w - 0.08), cy + (R - 24) * math.sin(w - 0.08)),
                      (CX + (R + l) * math.cos(w + r * 0.06), cy + (R + l) * math.sin(w + r * 0.06)),
@@ -173,7 +175,7 @@ def hintergrund(pfad, zoom, dx):
         if len(_BG) > 80:
             _BG.clear()
         im = Image.open(os.path.join(HIER, pfad)).convert("RGB")
-        im = im.crop((0, int(im.height * 0.03), im.width, im.height)).resize((int(W * zoom), int(H * zoom)), Image.LANCZOS)
+        im = im.crop((0, int(im.height * (0.0 if "szene_" in pfad else 0.03)), im.width, im.height)).resize((int(W * zoom), int(H * zoom)), Image.LANCZOS)
         x0 = (im.width - W) // 2 + int(dx)
         y0 = (im.height - H) // 2
         _BG[key] = im.crop((x0, y0, x0 + W, y0 + H))
@@ -203,7 +205,7 @@ def frame(cfg, zeilen, zeit, kf, blinz):
     wer = z["wer"]
     fig = cfg["figuren"][wer]
     nah = 1.22 if z.get("nah") else 1.0
-    img = hintergrund(fig["hintergrund"], 1.06 + 0.02 * min(1.0, max(0.0, rel) / 4), 0)
+    img = hintergrund(fig["hintergrund"], 1.0 if fig.get("vordergrund") else 1.06 + 0.02 * min(1.0, max(0.0, rel) / 4), 0)
     pose, art = sz.pose_zeit(z.get("p", ["ruhe"]), rel, z.get("takt", 1.1)) if False else (None, None)
     liste = z.get("p", ["ruhe"])
     takt = z.get("takt", 1.2)
@@ -229,6 +231,10 @@ def frame(cfg, zeilen, zeit, kf, blinz):
     ebene = ebene.resize((W, H), Image.LANCZOS)
     img = img.convert("RGBA")
     img.alpha_composite(ebene)
+    if fig.get("vordergrund"):                              # z. B. Tresen vor der Figur
+        if fig["vordergrund"] not in _BG:
+            _BG[fig["vordergrund"]] = Image.open(os.path.join(HIER, fig["vordergrund"])).convert("RGBA")
+        img.alpha_composite(_BG[fig["vordergrund"]])
     img = img.convert("RGB")
     if nah > 1:
         cw, ch = int(W / nah), int(H / nah)

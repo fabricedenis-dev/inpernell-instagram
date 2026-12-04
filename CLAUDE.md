@@ -44,6 +44,23 @@ Diese Regeln gelten für alle Beiträge, Stories, Reels und die Top-Job-Seite.
   `werkzeuge/sketch_stand.py`, Vorlage `reels/sketch_umsatz_stand.json` (dicke Kontur, großer runder Kopf,
   Kulleraugen, Figur einzeln im Bild, Schnitt bei jedem Sprecherwechsel).
 
+- Sketche nachstellen statt erfinden (Inhaber, 04.12.2026: selbst geschriebene Sketche waren „wieder langweilig“):
+  Neue Sketche entstehen aus echten, erfolgreichen Vorlagen. `python werkzeuge/vorbilder_arbeit.py` lädt die
+  beliebtesten Reels der Vorbild-Konten nur zum Ansehen, schreibt sie mit und listet die Arbeitsthemen in
+  `vorbilder_bilder/<konto>/arbeit.md` (nicht im Repository). Ablauf, Rollen und Pointen der Vorlage Zeile für Zeile
+  übernehmen, Sätze umformulieren, Thema bei Bedarf auf Personalvermittlung drehen. Keine frei erfundenen Sketche
+  einplanen, außer der Inhaber wünscht es.
+- Welche Vorlagen funktionieren (Inhaber, 04.12.2026): gut sind Vorlagen mit einer überzeichneten Figur, kurzen
+  Sätzen und Wortwitzen, bei denen man lacht (Vorbilder: `reels/sketch_umsatz_stand.json`,
+  `reels/sketch_selbststaendig_stand.json`, Figuren Karsten und sein Kumpel). Nicht nachstellen: sachliche
+  „Gerechtigkeits“-Dialoge ohne Lacher (Gehalt verhandeln, Überstunden, Beförderung) – die fand der Inhaber langweilig.
+- Themen (Inhaber, 04.12.2026): Sketche müssen nicht von Arbeit handeln. Witze aus dem Privatleben und anderen
+  Themen sind ausdrücklich erwünscht, solange die Vorlage wirklich lustig ist. Der Bezug zu Inpernell steht dann
+  nur im Abspann und im Bildtext.
+- Abwechslung (Inhaber, 04.12.2026): Jeder Sketch bekommt einen eigenen, hellen, zur Szene passenden Hintergrund
+  (`werkzeuge/szenen_bg.py` oder lokale Bild-KI) und eine andere Musik aus `assets/musik/` (alle CC BY 4.0,
+  Namensnennung im Bildtext). Nicht zweimal hintereinander dieselbe Musik oder denselben Hintergrund.
+
 ## Abläufe
 - Redaktionsplan immer bildlich zeigen: `python redaktionsplan.py` erzeugt `vorschau/redaktionsplan.png`
   (ab heute 14 Tage, mit Status und Vorschaubildern). Nach jeder Planänderung neu erzeugen und mitschicken.

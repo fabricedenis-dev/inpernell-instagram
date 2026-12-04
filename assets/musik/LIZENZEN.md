@@ -19,3 +19,15 @@ Lizenz jeweils Creative Commons Namensnennung 4.0 (CC BY 4.0), gewerbliche Nutzu
 - sneaky_snitch_kevin_macleod.mp3: „Sneaky Snitch“ (Sketch Runde 6)
 - carefree_kevin_macleod.mp3: „Carefree“ (Sketch Laptop kommt Montag)
 Quelle: https://incompetech.com/music/royalty-free/mp3-royaltyfree/<Titel>.mp3
+
+## Weitere Stücke von Kevin MacLeod (incompetech.com), geladen am 04.12.2026 (Abwechslung bei den Sketchen)
+Lizenz jeweils Creative Commons Namensnennung 4.0 (CC BY 4.0), gewerbliche Nutzung erlaubt, Namensnennung im Bildtext Pflicht:
+- scheming_weasel_faster_kevin_macleod.mp3: „Scheming Weasel (faster)“
+- investigations_kevin_macleod.mp3: „Investigations“
+- hidden_agenda_kevin_macleod.mp3: „Hidden Agenda“
+- quirky_dog_kevin_macleod.mp3: „Quirky Dog“
+- pixel_peeker_polka_faster_kevin_macleod.mp3: „Pixel Peeker Polka (faster)“
+- merry_go_kevin_macleod.mp3: „Merry Go“
+- spazzmatica_polka_kevin_macleod.mp3: „Spazzmatica Polka“
+- wallpaper_kevin_macleod.mp3: „Wallpaper“
+Quelle: https://incompetech.com/music/royalty-free/mp3-royaltyfree/<Titel>.mp3
