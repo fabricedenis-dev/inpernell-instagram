@@ -259,7 +259,7 @@
   },
   {
    "wer": "angeber",
-   "sprich": "[unsure] Hm. Okay.",
+   "sprich": "[unsure] Ach so. Okay.",
    "p": [
     "ruhe"
    ],
@@ -330,7 +330,7 @@
   },
   {
    "wer": "angeber",
-   "sprich": "[worried] Okay. Und was bleibt mir danach noch?",
+   "sprich": "[worried] Okay. Was bleibt mir danach noch übrig?",
    "p": [
     "schulter"
    ],
