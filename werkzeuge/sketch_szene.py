@@ -90,49 +90,82 @@ def bogen(d, k, cx, cy, rx, ry, a0, a1, b=5, f=K):
     linie(d, k, pts, b, f)
 
 
+HINTEN = -190          # Höhe der Linie, an der die Rückwand auf den Boden trifft (Boden läuft nach vorn unten)
+
+
+def _bild(d, k, x, y, w, h, f):
+    poly(d, k, [(x - w / 2, y - h / 2), (x + w / 2, y - h / 2), (x + w / 2, y + h / 2), (x - w / 2, y + h / 2)],
+         (255, 255, 255), (60, 60, 66), 6)
+    poly(d, k, [(x - w / 2 + 16, y + h / 2 - 16), (x - 8, y - 14), (x + 18, y + 16), (x + w / 2 - 34, y - 6),
+                (x + w / 2 - 16, y + h / 2 - 16)], f, None)
+
+
 def raum(d, k):
-    """Fester Raum in Weltkoordinaten: Wand, Boden, Bilder, Uhr, Pflanze, Tür."""
-    poly(d, k, [(-3000, -3000), (3000, -3000), (3000, 0), (-3000, 0)], (247, 243, 232), None)
-    poly(d, k, [(-3000, 0), (3000, 0), (3000, 1500), (-3000, 1500)], (196, 192, 186), None)
-    poly(d, k, [(-3000, -26), (3000, -26), (3000, 0), (-3000, 0)], (226, 220, 206), None)
-    linie(d, k, [(-3000, 0), (3000, 0)], 4, (120, 116, 110))
-    poly(d, k, [(-900, 60), (900, 60), (1100, 420), (-1100, 420)], (214, 206, 196), None)          # Teppich
-    for x, y, w, h, f in ((-150, -1010, 180, 220, (150, 172, 150)), (150, -960, 150, 180, (190, 200, 214))):
-        poly(d, k, [(x - w / 2, y - h / 2), (x + w / 2, y - h / 2), (x + w / 2, y + h / 2), (x - w / 2, y + h / 2)],
-             (255, 255, 255), K, 5)
-        poly(d, k, [(x - w / 2 + 20, y + h / 2 - 20), (x - 10, y - 20), (x + 20, y + 20), (x + w / 2 - 20, y - 10),
-                    (x + w / 2 - 20, y + h / 2 - 20)], f, None)
-    ell(d, k, -620, -1000, 70, 70, (255, 255, 255), K, 6)                                         # Uhr
-    linie(d, k, [(-620, -1000), (-620, -1045)], 5)
-    linie(d, k, [(-620, -1000), (-590, -985)], 5)
-    poly(d, k, [(-790, -150), (-690, -150), (-705, 0), (-775, 0)], (150, 110, 80), K, 5)           # Pflanze
-    for a in (-60, -35, -12, 12, 36, 60):
-        x1, y1 = -740 + 260 * math.sin(math.radians(a)), -150 - 330 * math.cos(math.radians(a))
-        poly(d, k, [(-740, -150), ((-740 + x1) / 2 - 34, (-150 + y1) / 2), (x1, y1),
-                    ((-740 + x1) / 2 + 34, (-150 + y1) / 2)], (96, 150, 84), (50, 96, 50), 4)
-    poly(d, k, [(700, -820), (960, -820), (960, 0), (700, 0)], (150, 150, 146), K, 6)              # Tür
-    ell(d, k, 730, -400, 12, 12, (230, 200, 90), K, 3)
+    """Raum in Schrägansicht: Rückwand, Seitenwand links mit Ecke, Boden mit Teppich, Bilder, Uhr, Pflanze, Tür."""
+    wand, seite, boden = (247, 243, 232), (238, 232, 218), (203, 190, 174)
+    poly(d, k, [(-3000, -3000), (3000, -3000), (3000, HINTEN), (-3000, HINTEN)], wand, None)
+    poly(d, k, [(-3000, HINTEN), (3000, HINTEN), (3000, 1600), (-3000, 1600)], boden, None)
+    # Seitenwand links: Kante läuft von der Raumecke schräg nach vorn
+    ex = -640
+    poly(d, k, [(-3000, -3000), (ex, -3000), (ex, HINTEN), (ex - 900, HINTEN + 620), (-3000, HINTEN + 620)], seite, None)
+    poly(d, k, [(ex - 900, HINTEN + 620), (-3000, HINTEN + 620), (-3000, 1600), (ex - 2000, 1600)], seite, None)
+    linie(d, k, [(ex, -3000), (ex, HINTEN)], 3, (150, 144, 132))
+    # Fußleisten
+    poly(d, k, [(ex, HINTEN - 26), (3000, HINTEN - 26), (3000, HINTEN), (ex, HINTEN)], (70, 70, 76), None)
+    poly(d, k, [(ex, HINTEN - 26), (ex, HINTEN), (ex - 900, HINTEN + 620), (ex - 900, HINTEN + 590)], (58, 58, 64), None)
+    # Teppich als Trapez (liegt auf dem Boden, vorn breiter)
+    poly(d, k, [(-430, HINTEN + 60), (470, HINTEN + 60), (760, 330), (-720, 330)], (222, 218, 212), (168, 160, 150), 3)
+    poly(d, k, [(-380, HINTEN + 84), (424, HINTEN + 84), (676, 296), (-640, 296)], (230, 226, 220), None)
+    _bild(d, k, -250, -1010, 190, 230, (150, 172, 150))
+    _bild(d, k, 60, -960, 150, 180, (190, 200, 214))
+    ell(d, k, 330, -1010, 66, 66, (255, 255, 255), (60, 60, 66), 6)                                # Uhr
+    linie(d, k, [(330, -1010), (330, -1052)], 5)
+    linie(d, k, [(330, -1010), (358, -996)], 5)
+    # Pflanze in der Ecke (steht hinten auf dem Boden)
+    px, py = -520, HINTEN + 40
+    for a in (-66, -40, -16, 10, 34, 58):
+        x1, y1 = px + 300 * math.sin(math.radians(a)), py - 150 - 380 * math.cos(math.radians(a))
+        linie(d, k, [(px, py - 150), (x1, y1)], 3, (60, 100, 56))
+        mx, my = (px + x1) / 2, (py - 150 + y1) / 2
+        poly(d, k, [(mx, my), ((mx + x1) / 2 - 40, (my + y1) / 2 + 10), (x1, y1), ((mx + x1) / 2 + 40, (my + y1) / 2 - 10)],
+             (104, 150, 92), (52, 92, 50), 3)
+    poly(d, k, [(px - 62, py - 170), (px + 62, py - 170), (px + 46, py), (px - 46, py)], (250, 250, 250), (60, 60, 66), 4)
+    # Tür rechts in der Rückwand
+    poly(d, k, [(690, -860), (950, -860), (950, HINTEN), (690, HINTEN)], (232, 228, 220), (60, 60, 66), 6)
+    poly(d, k, [(712, -838), (928, -838), (928, HINTEN), (712, HINTEN)], (214, 210, 202), (120, 116, 110), 3)
+    ell(d, k, 740, -480, 12, 12, (150, 150, 156), (60, 60, 66), 3)
+
+
+TIEFE = 150            # so weit reicht der Tisch nach hinten (Schrägansicht)
 
 
 def tisch(d, k):
-    for x in (-180, 180):
-        poly(d, k, [(x - 16, -318), (x + 16, -318), (x + 16, 0), (x - 16, 0)], (52, 54, 60), K, 3)
-    poly(d, k, [(-222, -330), (222, -330), (222, -306), (-222, -306)], (52, 54, 60), K, 3)
-    poly(d, k, [(-200, -372), (200, -372), (246, -330), (-246, -330)], (226, 192, 146), K, 4)
-    poly(d, k, [(-120, -362), (-30, -362), (-22, -344), (-128, -344)], (255, 255, 255), K, 3)       # Papier
-    linie(d, k, [(-100, -353), (-56, -353)], 4)
-    poly(d, k, [(40, -362), (130, -362), (140, -344), (34, -344)], (52, 54, 62), K, 3)             # Mappe
+    """Holztisch in Schrägansicht: Platte als Trapez, hintere Beine kürzer und weiter innen."""
+    dunkel = (52, 54, 60)
+    hy = -372 - 64                                        # hintere Plattenkante liegt höher
+    for x in (-150, 150):                                 # hintere Beine
+        poly(d, k, [(x - 12, hy + 60), (x + 12, hy + 60), (x + 12, HINTEN + 96), (x - 12, HINTEN + 96)], dunkel, K, 3)
+    poly(d, k, [(-178, hy), (178, hy), (236, -338), (-236, -338)], (228, 196, 150), K, 4)            # Platte
+    poly(d, k, [(-236, -338), (236, -338), (236, -312), (-236, -312)], (198, 164, 120), K, 4)         # Vorderkante
+    poly(d, k, [(-226, -312), (226, -312), (226, -290), (-226, -290)], dunkel, K, 3)                  # Zarge
+    for x in (-208, 208):                                 # vordere Beine
+        poly(d, k, [(x - 15, -290), (x + 15, -290), (x + 15, 44), (x - 15, 44)], dunkel, K, 3)
+    poly(d, k, [(-116, hy + 22), (-36, hy + 22), (-22, -352), (-122, -352)], (255, 255, 255), K, 3)   # Papier
+    linie(d, k, [(-98, -372), (-50, -372)], 5)
+    poly(d, k, [(34, hy + 22), (114, hy + 22), (128, -352), (26, -352)], (54, 56, 64), K, 3)          # Mappe
+    poly(d, k, [(58, hy + 36), (90, hy + 36), (94, -376), (58, -376)], (240, 240, 240), None)
 
 
 def stuhl(d, k, x, r):
-    """Gepolsterter Stuhl mit Rohrgestell; r = Seite, zu der die Figur sitzt (+1 = Tisch rechts)."""
-    rohr = (176, 176, 180)
-    linie(d, k, [(x - r * 118, -236), (x - r * 128, -8), (x + r * 96, -8), (x + r * 112, -246)], 7, rohr)
-    linie(d, k, [(x - r * 70, -236), (x - r * 76, -60), (x + r * 60, -60)], 6, rohr)
-    poly(d, k, [(x - r * 156, -560), (x - r * 120, -590), (x - r * 30, -596), (x - r * 6, -570), (x + r * 8, -300),
-                (x - r * 128, -268)], (136, 136, 142), K, 4)
-    poly(d, k, [(x - r * 146, -292), (x + r * 126, -304), (x + r * 152, -268), (x + r * 140, -238), (x - r * 120, -224),
-                (x - r * 150, -250)], (158, 158, 164), K, 4)
+    """Gepolsterter Stuhl mit Rohrgestell in Schrägansicht; r = Seite, zu der die Figur sitzt (+1 = Tisch rechts)."""
+    rohr = (178, 178, 184)
+    linie(d, k, [(x - r * 96, -250), (x - r * 110, HINTEN + 70), (x + r * 70, HINTEN + 70)], 6, rohr)      # hinteres Gestell
+    poly(d, k, [(x - r * 168, -566), (x - r * 132, -600), (x - r * 40, -610), (x - r * 14, -584), (x + r * 2, -306),
+                (x - r * 140, -272)], (134, 134, 140), K, 4)                                              # Lehne
+    poly(d, k, [(x - r * 150, -266), (x - r * 136, -288), (x - r * 4, -318), (x + r * 2, -306)], (112, 112, 118), None)
+    poly(d, k, [(x - r * 156, -292), (x + r * 120, -310), (x + r * 156, -262), (x + r * 146, -232), (x - r * 132, -212),
+                (x - r * 166, -244)], (160, 160, 166), K, 4)                                              # Sitz
+    linie(d, k, [(x - r * 136, -214), (x - r * 150, 34), (x + r * 112, 34), (x + r * 132, -236)], 7, rohr)    # vorderes Gestell
 
 
 def _hand(d, k, hx, hy, s, wu, art):
