@@ -337,6 +337,11 @@ def bauen(cfg):
     for z in cfg["dialog"]:
         tv.STIMME = cfg["figuren"][z["wer"]]["stimme"]
         ton, _w, zeiten, _q = tv.sprich_abschnitt(z["sprich"], sd.CACHE)
+        laut = ton[np.abs(ton) > 0.01]                          # alle Stimmen gleich laut (Flüstern bleibt leiser)
+        if len(laut):
+            ziel = 0.05 if "[whispers]" in z["sprich"] else 0.11
+            ton = ton * min(6.0, ziel / max(1e-6, float(np.sqrt(np.mean(laut ** 2)))))
+            ton = np.clip(ton, -0.98, 0.98).astype(np.float32)
         t += z.get("vor", 0.12)
         zeilen.append(dict(z=z, ton=ton, zeiten=zeiten, text=z.get("text") or tv.anzeige_text(z["sprich"]), start=t,
                            ende=t + len(ton) / SR))
