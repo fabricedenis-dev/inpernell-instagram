@@ -1,0 +1,224 @@
+{
+ "hook": "Wenn dein Vater dir Bewerbungstipps gibt",
+ "musik": "assets/musik/monkeys_spinning_monkeys_kevin_macleod.mp3",
+ "figuren": {
+  "vater": {
+   "stimme": "gGjaVIGkCSfKUIBYtNT2",
+   "hintergrund": "assets/sketche/bg_glas.png",
+   "blick": -1,
+   "aussehen": {
+    "haut": [
+     214,
+     192,
+     160
+    ],
+    "haar": [
+     176,
+     176,
+     182
+    ],
+    "farbe": [
+     150,
+     60,
+     50
+    ]
+   }
+  },
+  "sohn": {
+   "stimme": "JNpQqni9iUx1Jxy9h0P1",
+   "hintergrund": "assets/sketche/bg_fenster.png",
+   "blick": 1,
+   "aussehen": {
+    "haut": [
+     214,
+     192,
+     160
+    ],
+    "haar": [
+     126,
+     78,
+     44
+    ],
+    "farbe": [
+     52,
+     120,
+     200
+    ]
+   }
+  }
+ },
+ "dialog": [
+  {
+   "wer": "vater",
+   "sprich": "[confident] Geh einfach hin und frag nach dem Chef.",
+   "p": [
+    "zeigen",
+    "ruhe"
+   ],
+   "m": "ernst"
+  },
+  {
+   "wer": "sohn",
+   "sprich": "[tired] Papa, da gibt es nur ein Online-Portal.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "genervt"
+  },
+  {
+   "wer": "vater",
+   "sprich": "[confident] Fester Händedruck. Und in die Augen schauen.",
+   "p": [
+    "brust",
+    "zeigen"
+   ],
+   "m": "ernst"
+  },
+  {
+   "wer": "sohn",
+   "sprich": "[deadpan] Dem Portal?",
+   "p": [
+    "schulter"
+   ],
+   "m": "skeptisch",
+   "nah": true
+  },
+  {
+   "wer": "vater",
+   "sprich": "[proud] Ich hab meinen Job so in zehn Minuten bekommen.",
+   "p": [
+    "brust"
+   ],
+   "m": "grinsen",
+   "text": "Ich hab meinen Job so in 10 Minuten bekommen."
+  },
+  {
+   "wer": "sohn",
+   "sprich": "[flat] Und wann war das?",
+   "p": [
+    "ruhe"
+   ],
+   "m": "genervt"
+  },
+  {
+   "wer": "vater",
+   "sprich": "[proud] Neunzehnhundertsiebenundachtzig.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "froh",
+   "text": "1987."
+  },
+  {
+   "wer": "sohn",
+   "sprich": "[tired] Heute gibt es fünf Gesprächsrunden.",
+   "p": [
+    "eine"
+   ],
+   "m": "traurig",
+   "text": "Heute gibt es 5 Gesprächsrunden."
+  },
+  {
+   "wer": "vater",
+   "sprich": "[shocked] Fünf Runden? Wirst du Astronaut?",
+   "p": [
+    "schulter"
+   ],
+   "m": "staunen",
+   "text": "5 Runden? Wirst du Astronaut?",
+   "nah": true
+  },
+  {
+   "wer": "sohn",
+   "sprich": "[flat] Nein. Sachbearbeiter.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "genervt"
+  },
+  {
+   "wer": "vater",
+   "sprich": "[firm] Dann ruf wenigstens dort an.",
+   "p": [
+    "zeigen"
+   ],
+   "m": "ernst"
+  },
+  {
+   "wer": "sohn",
+   "sprich": "[tired] Die haben keine Nummer. Nur einen Chatbot.",
+   "p": [
+    "schulter",
+    "ruhe"
+   ],
+   "m": "traurig"
+  },
+  {
+   "wer": "vater",
+   "sprich": "[firm] Dann gib dem Chatbot einen festen Händedruck.",
+   "p": [
+    "brust"
+   ],
+   "m": "ernst",
+   "nah": true
+  },
+  {
+   "wer": "sohn",
+   "sprich": "[flat] Sehr hilfreich, Papa.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "genervt"
+  },
+  {
+   "wer": "vater",
+   "sprich": "[firm] Und zieh ein Hemd an.",
+   "p": [
+    "zeigen"
+   ],
+   "m": "ernst"
+  },
+  {
+   "wer": "sohn",
+   "sprich": "[casual] Es ist ein Videocall.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "neutral"
+  },
+  {
+   "wer": "vater",
+   "sprich": "[firm] Dann eben nur oben ein Hemd.",
+   "p": [
+    "eine"
+   ],
+   "m": "ernst"
+  },
+  {
+   "wer": "sohn",
+   "sprich": "[sheepish] Das mach ich tatsächlich so.",
+   "p": [
+    "brust"
+   ],
+   "m": "grinsen"
+  },
+  {
+   "wer": "vater",
+   "sprich": "[smug] Siehst du. Auf deinen Vater kann man hören.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "grinsen",
+   "badumtss": 0.3,
+   "nach": 0.8,
+   "nah": true
+  }
+ ],
+ "ausklang": 0.4,
+ "abspann": [
+  "Bewerben geht heute anders.",
+  "Wir helfen dir dabei.",
+  "Top Jobs aus der Region."
+ ],
+ "abspann_dauer": 3.0
+}

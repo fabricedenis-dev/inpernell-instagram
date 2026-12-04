@@ -1,0 +1,211 @@
+{
+ "hook": "Wenn der Personalvermittler sagt: Ich melde mich",
+ "musik": "assets/musik/monkeys_spinning_monkeys_kevin_macleod.mp3",
+ "figuren": {
+  "vermittler": {
+   "stimme": "aTTiK3YzK3dXETpuDE2h",
+   "hintergrund": "assets/sketche/bg_glas.png",
+   "blick": -1,
+   "aussehen": {
+    "haut": [
+     214,
+     192,
+     160
+    ],
+    "farbe": [
+     168,
+     168,
+     172
+    ],
+    "weste": [
+     200,
+     86,
+     30
+    ]
+   }
+  },
+  "bewerber": {
+   "stimme": "JNpQqni9iUx1Jxy9h0P1",
+   "hintergrund": "assets/sketche/bg_fenster.png",
+   "blick": 1,
+   "aussehen": {
+    "haut": [
+     214,
+     192,
+     160
+    ],
+    "haar": [
+     126,
+     78,
+     44
+    ],
+    "farbe": [
+     52,
+     170,
+     96
+    ]
+   }
+  }
+ },
+ "dialog": [
+  {
+   "wer": "vermittler",
+   "sprich": "[cheerful] Super Gespräch! Ich melde mich bis Freitag.",
+   "p": [
+    "eine",
+    "ruhe"
+   ],
+   "m": "froh"
+  },
+  {
+   "wer": "bewerber",
+   "sprich": "[skeptical] Welcher Freitag?",
+   "p": [
+    "ruhe"
+   ],
+   "m": "skeptisch"
+  },
+  {
+   "wer": "vermittler",
+   "sprich": "[casual] Na, Freitag halt.",
+   "p": [
+    "schulter"
+   ],
+   "m": "neutral"
+  },
+  {
+   "wer": "bewerber",
+   "sprich": "[flat] Dieses Jahr noch?",
+   "p": [
+    "ruhe"
+   ],
+   "m": "genervt",
+   "nah": true
+  },
+  {
+   "wer": "vermittler",
+   "sprich": "[defensive] Ich hab gerade viel zu tun.",
+   "p": [
+    "huefte"
+   ],
+   "m": "ernst"
+  },
+  {
+   "wer": "bewerber",
+   "sprich": "[flat] Letztes Mal hast du auch Freitag gesagt.",
+   "p": [
+    "zeigen",
+    "ruhe"
+   ],
+   "m": "genervt"
+  },
+  {
+   "wer": "vermittler",
+   "sprich": "[casual] Ja, und weiter?",
+   "p": [
+    "schulter"
+   ],
+   "m": "neutral"
+  },
+  {
+   "wer": "bewerber",
+   "sprich": "[deadpan] Das war im März.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "genervt"
+  },
+  {
+   "wer": "vermittler",
+   "sprich": "[defensive] Der Kunde braucht noch etwas Zeit.",
+   "p": [
+    "eine"
+   ],
+   "m": "ernst"
+  },
+  {
+   "wer": "bewerber",
+   "sprich": "[flat] Der Kunde hat die Stelle seit August besetzt.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "skeptisch"
+  },
+  {
+   "wer": "vermittler",
+   "sprich": "[surprised] Woher weißt du das denn?",
+   "p": [
+    "ruhe"
+   ],
+   "m": "staunen",
+   "nah": true
+  },
+  {
+   "wer": "bewerber",
+   "sprich": "[smug] Ich hab mich direkt beworben. Ich hab den Job.",
+   "p": [
+    "brust"
+   ],
+   "m": "grinsen"
+  },
+  {
+   "wer": "vermittler",
+   "sprich": "[hopeful] Glückwunsch! Krieg ich trotzdem meine Provision?",
+   "p": [
+    "schulter"
+   ],
+   "m": "froh"
+  },
+  {
+   "wer": "bewerber",
+   "sprich": "[flat] Nein, kriegst du nicht.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "genervt"
+  },
+  {
+   "wer": "vermittler",
+   "sprich": "[sheepish] Okay. Braucht ihr dort zufällig noch einen Mitarbeiter?",
+   "p": [
+    "eine",
+    "ruhe"
+   ],
+   "m": "traurig"
+  },
+  {
+   "wer": "bewerber",
+   "sprich": "[casual] Ich melde mich.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "neutral"
+  },
+  {
+   "wer": "vermittler",
+   "sprich": "[hopeful] Echt? Wann denn?",
+   "p": [
+    "schulter"
+   ],
+   "m": "froh"
+  },
+  {
+   "wer": "bewerber",
+   "sprich": "[deadpan] Am Freitag.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "grinsen",
+   "badumtss": 0.3,
+   "nach": 0.8,
+   "nah": true
+  }
+ ],
+ "ausklang": 0.4,
+ "abspann": [
+  "Bei uns heißt Freitag: Freitag.",
+  "Wir melden uns wirklich.",
+  "Top Jobs aus der Region."
+ ],
+ "abspann_dauer": 3.0
+}

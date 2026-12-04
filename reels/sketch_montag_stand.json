@@ -1,0 +1,232 @@
+{
+ "hook": "Kollegen am Montag um 8:01 Uhr",
+ "musik": "assets/musik/monkeys_spinning_monkeys_kevin_macleod.mp3",
+ "figuren": {
+  "kollege": {
+   "stimme": "aTTiK3YzK3dXETpuDE2h",
+   "hintergrund": "assets/sketche/bg_fenster.png",
+   "blick": 1,
+   "aussehen": {
+    "haut": [
+     214,
+     192,
+     160
+    ],
+    "haar": [
+     60,
+     50,
+     44
+    ],
+    "farbe": [
+     230,
+     170,
+     40
+    ]
+   }
+  },
+  "kollegin": {
+   "stimme": "zKHQdbB8oaQ7roNTiDTK",
+   "hintergrund": "assets/sketche/bg_glas.png",
+   "blick": -1,
+   "aussehen": {
+    "haut": [
+     214,
+     192,
+     160
+    ],
+    "haar": [
+     150,
+     84,
+     40
+    ],
+    "farbe": [
+     200,
+     70,
+     110
+    ]
+   }
+  }
+ },
+ "dialog": [
+  {
+   "wer": "kollege",
+   "sprich": "[cheerful] Na, wie war dein Wochenende?",
+   "p": [
+    "eine",
+    "ruhe"
+   ],
+   "m": "froh"
+  },
+  {
+   "wer": "kollegin",
+   "sprich": "[flat] Ziemlich kurz.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "genervt"
+  },
+  {
+   "wer": "kollege",
+   "sprich": "[cheerful] Und was hast du gemacht?",
+   "p": [
+    "ruhe"
+   ],
+   "m": "froh"
+  },
+  {
+   "wer": "kollegin",
+   "sprich": "[deadpan] Angst vor Montag gehabt.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "genervt",
+   "nah": true
+  },
+  {
+   "wer": "kollege",
+   "sprich": "[surprised] Schon am Samstag?",
+   "p": [
+    "schulter"
+   ],
+   "m": "staunen"
+  },
+  {
+   "wer": "kollegin",
+   "sprich": "[flat] Ab Freitag, sechzehn Uhr.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "genervt",
+   "text": "Ab Freitag, 16 Uhr."
+  },
+  {
+   "wer": "kollege",
+   "sprich": "[casual] Ich hab immer erst am Sonntag Angst.",
+   "p": [
+    "brust"
+   ],
+   "m": "neutral"
+  },
+  {
+   "wer": "kollegin",
+   "sprich": "[flat] Du Anfänger.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "skeptisch"
+  },
+  {
+   "wer": "kollege",
+   "sprich": "[friendly] Willst du einen Kaffee?",
+   "p": [
+    "eine"
+   ],
+   "m": "froh"
+  },
+  {
+   "wer": "kollegin",
+   "sprich": "[flat] Ich hatte schon vier.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "genervt",
+   "text": "Ich hatte schon 4."
+  },
+  {
+   "wer": "kollege",
+   "sprich": "[shocked] Es ist acht Uhr eins!",
+   "p": [
+    "schulter"
+   ],
+   "m": "staunen",
+   "text": "Es ist 8:01 Uhr!",
+   "nah": true
+  },
+  {
+   "wer": "kollegin",
+   "sprich": "[flat] Ich bin seit fünf Uhr wach.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "genervt",
+   "text": "Ich bin seit 5 Uhr wach."
+  },
+  {
+   "wer": "kollege",
+   "sprich": "[curious] Warum das denn?",
+   "p": [
+    "ruhe"
+   ],
+   "m": "skeptisch"
+  },
+  {
+   "wer": "kollegin",
+   "sprich": "[deadpan] Angst vor Montag.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "genervt"
+  },
+  {
+   "wer": "kollege",
+   "sprich": "[curious] Wann hast du eigentlich Urlaub?",
+   "p": [
+    "eine"
+   ],
+   "m": "neutral"
+  },
+  {
+   "wer": "kollegin",
+   "sprich": "[flat] In dreiundvierzig Tagen.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "traurig",
+   "text": "In 43 Tagen."
+  },
+  {
+   "wer": "kollege",
+   "sprich": "[amused] Du zählst die Tage?",
+   "p": [
+    "zeigen"
+   ],
+   "m": "grinsen"
+  },
+  {
+   "wer": "kollegin",
+   "sprich": "[flat] Die Stunden auch.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "genervt"
+  },
+  {
+   "wer": "kollege",
+   "sprich": "[casual] Übrigens, Meeting in fünf Minuten.",
+   "p": [
+    "zeigen",
+    "ruhe"
+   ],
+   "m": "neutral",
+   "text": "Übrigens, Meeting in 5 Minuten."
+  },
+  {
+   "wer": "kollegin",
+   "sprich": "[deadpan] Dann kündige ich jetzt.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "genervt",
+   "badumtss": 0.3,
+   "nach": 0.8,
+   "nah": true
+  }
+ ],
+ "ausklang": 0.4,
+ "abspann": [
+  "Montag muss nicht wehtun.",
+  "Wir finden den Job, der passt.",
+  "Top Jobs aus der Region."
+ ],
+ "abspann_dauer": 3.0
+}

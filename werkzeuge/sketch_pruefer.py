@@ -90,8 +90,9 @@ def main(pfad):
             a, b = werte[namen[i]], werte[namen[j]]
             if a[0] and b[0] and abs(halbton(a[0], b[0])) < 2.0:
                 warn.append(f"Stimmen {namen[i]} und {namen[j]} klingen fast gleich hoch – schwer zu unterscheiden.")
-            if abs(a[1] - b[1]) > 4.0:
-                warn.append(f"Stimmen {namen[i]} und {namen[j]} sind unterschiedlich laut ({abs(a[1] - b[1]):.1f} dB).")
+            if abs(a[1] - b[1]) > 4.0:      # nur Hinweis: beim Rendern werden alle Stimmen gleich laut gemischt
+                print(f"  Hinweis: Rohaufnahmen von {namen[i]} und {namen[j]} sind unterschiedlich laut "
+                      f"({abs(a[1] - b[1]):.1f} dB) – wird beim Rendern ausgeglichen.")
     # Gesprächsfluss
     folge, laengste = 1, 1
     for a, b in zip(zeilen, zeilen[1:]):
