@@ -1,0 +1,233 @@
+{
+ "hook": "Wenn Bewerber ihr Gehalt so verhandeln wie Unternehmen",
+ "musik": "assets/musik/investigations_kevin_macleod.mp3",
+ "figuren": {
+  "hr": {
+   "stimme": "zKHQdbB8oaQ7roNTiDTK",
+   "hintergrund": "assets/sketche/szene_hr_b.png",
+   "vordergrund": "assets/sketche/szene_hr_b_vorn.png",
+   "blick": 1,
+   "aussehen": {
+    "haut": [
+     214,
+     192,
+     160
+    ],
+    "haar": [
+     120,
+     100,
+     90
+    ],
+    "dutt": true,
+    "farbe": [
+     60,
+     150,
+     150
+    ]
+   }
+  },
+  "kandidat": {
+   "stimme": "JNpQqni9iUx1Jxy9h0P1",
+   "hintergrund": "assets/sketche/szene_hr_a.png",
+   "blick": -1,
+   "aussehen": {
+    "haut": [
+     214,
+     192,
+     160
+    ],
+    "haar": [
+     126,
+     78,
+     44
+    ],
+    "farbe": [
+     150,
+     180,
+     210
+    ]
+   }
+  }
+ },
+ "dialog": [
+  {
+   "wer": "hr",
+   "sprich": "[friendly] Darf ich fragen, welche Gehaltsvorstellung du hast?",
+   "p": [
+    "eine",
+    "ruhe"
+   ],
+   "m": "froh"
+  },
+  {
+   "wer": "kandidat",
+   "sprich": "[confident] Na klar. Meine Gehaltsvorstellung ist wettbewerbsfähig.",
+   "p": [
+    "brust",
+    "ruhe"
+   ],
+   "m": "grinsen"
+  },
+  {
+   "wer": "hr",
+   "sprich": "[patient] Und was heißt das konkret?",
+   "p": [
+    "ruhe"
+   ],
+   "m": "neutral"
+  },
+  {
+   "wer": "kandidat",
+   "sprich": "[confident] Sie orientiert sich am Markt, an meiner Erfahrung und an vergleichbaren Profilen.",
+   "p": [
+    "eine",
+    "schulter",
+    "ruhe"
+   ],
+   "m": "froh"
+  },
+  {
+   "wer": "hr",
+   "sprich": "[patient] Okay. Aber in welchem Bereich bewegen wir uns da genau?",
+   "p": [
+    "eine",
+    "ruhe"
+   ],
+   "m": "ernst"
+  },
+  {
+   "wer": "kandidat",
+   "sprich": "[cheerful] Ach so! Die möchte ich bewusst offenhalten. In eurer Stellenanzeige stand ja auch keine Zahl.",
+   "p": [
+    "schulter",
+    "zeigen",
+    "ruhe"
+   ],
+   "m": "grinsen",
+   "nah": true
+  },
+  {
+   "wer": "hr",
+   "sprich": "[flat] Aha. Verstehe.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "genervt"
+  },
+  {
+   "wer": "hr",
+   "sprich": "[explaining] Nur wissen wir so nicht, ob die Gespräche überhaupt Sinn ergeben. Besser wäre, wir kennen dein Wunschgehalt.",
+   "p": [
+    "eine",
+    "schulter",
+    "zeigen"
+   ],
+   "m": "ernst"
+  },
+  {
+   "wer": "kandidat",
+   "sprich": "[agreeable] Guter Punkt. Ich sage euch natürlich, ob die Stelle zu meiner Vorstellung passt.",
+   "p": [
+    "zeigen",
+    "brust"
+   ],
+   "m": "froh"
+  },
+  {
+   "wer": "kandidat",
+   "sprich": "[casual] Allerdings erst nach allen sechs Gesprächsrunden.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "grinsen",
+   "text": "Allerdings erst nach allen 6 Gesprächsrunden.",
+   "nah": true
+  },
+  {
+   "wer": "hr",
+   "sprich": "[stunned] Aha. Okay.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "staunen"
+  },
+  {
+   "wer": "kandidat",
+   "sprich": "[casual] Bis dahin lege ich mich ungern auf eine Zahl fest.",
+   "p": [
+    "schulter"
+   ],
+   "m": "neutral"
+  },
+  {
+   "wer": "hr",
+   "sprich": "[hopeful] Wäre es nicht einfacher, wenn beide Seiten offen wären?",
+   "p": [
+    "eine",
+    "schulter"
+   ],
+   "m": "ernst"
+  },
+  {
+   "wer": "kandidat",
+   "sprich": "[enthusiastic] Ja, absolut! Was ist denn euer Budget für die Stelle?",
+   "p": [
+    "zeigen",
+    "eine"
+   ],
+   "m": "froh"
+  },
+  {
+   "wer": "hr",
+   "sprich": "[evasive] Na ja. Das kommt aufs Profil an.",
+   "p": [
+    "schulter"
+   ],
+   "m": "skeptisch"
+  },
+  {
+   "wer": "kandidat",
+   "sprich": "[curious] Und woran macht ihr das fest?",
+   "p": [
+    "ruhe"
+   ],
+   "m": "neutral"
+  },
+  {
+   "wer": "hr",
+   "sprich": "[evasive] Erfahrung, Fähigkeiten, Marktwert.",
+   "p": [
+    "eine"
+   ],
+   "m": "ernst"
+  },
+  {
+   "wer": "kandidat",
+   "sprich": "[cheerful] Ach so! Also genau an dem, woran ich auch meine Gehaltsvorstellung festmache.",
+   "p": [
+    "schulter",
+    "brust"
+   ],
+   "m": "grinsen",
+   "nah": true
+  },
+  {
+   "wer": "hr",
+   "sprich": "[defeated] Okay. Kommen wir zur nächsten Frage.",
+   "p": [
+    "ruhe"
+   ],
+   "m": "genervt",
+   "badumtss": 0.3,
+   "nach": 0.8,
+   "nah": true
+  }
+ ],
+ "ausklang": 0.4,
+ "abspann": [
+  "Bei uns steht das Gehalt",
+  "von Anfang an dabei.",
+  "Top Jobs aus der Region."
+ ],
+ "abspann_dauer": 3.0
+}
