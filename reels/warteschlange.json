@@ -605,15 +605,15 @@
   "sketch_quelle": "reels/sketch_funkloch_dialog.json"
  },
  {
-  "id": "2026-12-05-sketch-arbeitszeugnis",
+  "id": "2026-12-05-sketch-umsatz",
   "datum": "2026-12-05",
   "zeit": "11:00",
-  "thema": "Sketch: Wenn der Chef dein Arbeitszeugnis schreibt",
-  "caption": "Wenn der Chef dein Arbeitszeugnis schreibt 📝\n\nEin Zeichentrick-Sketch von Inpernell, deiner Personalvermittlung im Schwarzwald. Direktvermittlung in Festanstellung, für dich kostenlos.\n\nWelche Formulierung aus deinem Arbeitszeugnis hat dich am meisten gewundert?\n\nTop Jobs aus der Region: Link in der Bio.\n\nMusik: Monkeys Spinning Monkeys von Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#arbeitszeugnis #jobwechsel #arbeitsleben #schwarzwald #personalvermittlung",
+  "thema": "Sketch: Personalvermittler, wenn sie checken, was Umsatz wirklich ist",
+  "caption": "Personalvermittler, wenn sie checken, was Umsatz wirklich ist 💸\n\nEin Zeichentrick-Sketch von Inpernell, deiner Personalvermittlung im Schwarzwald. Direktvermittlung in Festanstellung, für dich kostenlos.\n\nWer in deinem Umfeld verwechselt auch gern Umsatz mit Gewinn?\n\nTop Jobs aus der Region: Link in der Bio.\n\nMusik: Monkeys Spinning Monkeys von Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#selbstständig #umsatz #personalvermittlung #arbeitsleben #schwarzwald",
   "freigegeben": true,
-  "fertig_video": "reels/fertig/2026-12-05-sketch-arbeitszeugnis.mp4",
-  "fertig_titelbild": "reels/fertig/2026-12-05-sketch-arbeitszeugnis.jpg",
-  "sketch_quelle": "reels/sketch_zeugnis_dialog.json"
+  "fertig_video": "reels/fertig/2026-12-05-sketch-umsatz.mp4",
+  "fertig_titelbild": "reels/fertig/2026-12-05-sketch-umsatz.jpg",
+  "sketch_quelle": "reels/sketch_umsatz_stand.json"
  },
  {
   "id": "2026-12-09-sketch-bewerbung-schoenschreiben",
@@ -658,5 +658,16 @@
   "fertig_video": "reels/fertig/2026-12-19-sketch-rollentausch.mp4",
   "fertig_titelbild": "reels/fertig/2026-12-19-sketch-rollentausch.jpg",
   "freigegeben": true
+ },
+ {
+  "id": "2026-12-23-sketch-arbeitszeugnis",
+  "datum": "2026-12-23",
+  "zeit": "12:00",
+  "thema": "Sketch: Wenn der Chef dein Arbeitszeugnis schreibt",
+  "caption": "Wenn der Chef dein Arbeitszeugnis schreibt 📝\n\nEin Zeichentrick-Sketch von Inpernell, deiner Personalvermittlung im Schwarzwald. Direktvermittlung in Festanstellung, für dich kostenlos.\n\nWelche Formulierung aus deinem Arbeitszeugnis hat dich am meisten gewundert?\n\nTop Jobs aus der Region: Link in der Bio.\n\nMusik: Monkeys Spinning Monkeys von Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#arbeitszeugnis #jobwechsel #arbeitsleben #schwarzwald #personalvermittlung",
+  "freigegeben": true,
+  "fertig_video": "reels/fertig/2026-12-23-sketch-arbeitszeugnis.mp4",
+  "fertig_titelbild": "reels/fertig/2026-12-23-sketch-arbeitszeugnis.jpg",
+  "sketch_quelle": "reels/sketch_zeugnis_dialog.json"
  }
 ]

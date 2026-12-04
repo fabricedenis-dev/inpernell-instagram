@@ -34,7 +34,7 @@ PLAN = [
     ("2026-12-02", "18:00", "sketch", "2026-12-02-sketch-funkloch"),
     ("2026-12-03", "18:00", "reel", "2026-11-26-lebenslauf-1"),
     ("2026-12-04", "17:00", "job", "2771089"),
-    ("2026-12-05", "18:00", "sketch", "2026-12-05-sketch-arbeitszeugnis"),
+    ("2026-12-05", "18:00", "sketch", "2026-12-23-sketch-arbeitszeugnis"),
     ("2026-12-06", "18:00", "reel", "2026-11-29-medizintechnik-tuttlingen"),
     ("2026-12-08", "18:00", "sketch", "2026-12-09-sketch-bewerbung-schoenschreiben"),
     ("2026-12-10", "18:00", "sketch", "2026-12-12-sketch-stellenanzeige"),
