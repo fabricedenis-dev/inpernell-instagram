@@ -50,6 +50,10 @@ Diese Regeln gelten für alle Beiträge, Stories, Reels und die Top-Job-Seite.
   `vorbilder_bilder/<konto>/arbeit.md` (nicht im Repository). Ablauf, Rollen und Pointen der Vorlage Zeile für Zeile
   übernehmen, Sätze umformulieren, Thema bei Bedarf auf Personalvermittlung drehen. Keine frei erfundenen Sketche
   einplanen, außer der Inhaber wünscht es.
+- Welche Vorlagen funktionieren (Inhaber, 04.12.2026): gut sind Vorlagen mit einer überzeichneten Figur, kurzen
+  Sätzen und Wortwitzen, bei denen man lacht (Vorbilder: `reels/sketch_umsatz_stand.json`,
+  `reels/sketch_selbststaendig_stand.json`, Figuren Karsten und sein Kumpel). Nicht nachstellen: sachliche
+  „Gerechtigkeits“-Dialoge ohne Lacher (Gehalt verhandeln, Überstunden, Beförderung) – die fand der Inhaber langweilig.
 - Abwechslung (Inhaber, 04.12.2026): Jeder Sketch bekommt einen eigenen, hellen, zur Szene passenden Hintergrund
   (`werkzeuge/szenen_bg.py` oder lokale Bild-KI) und eine andere Musik aus `assets/musik/` (alle CC BY 4.0,
   Namensnennung im Bildtext). Nicht zweimal hintereinander dieselbe Musik oder denselben Hintergrund.
