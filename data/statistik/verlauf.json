@@ -6,13 +6,13 @@
    "titel": "Zeitarbeit oder Direktvermittlung – wo ist der Unterschied? ",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 276,
-    "views": 357,
+    "reach": 277,
+    "views": 358,
     "likes": 7,
     "comments": 0,
     "saved": 3,
     "shares": 7,
-    "ig_reels_avg_watch_time": 4554
+    "ig_reels_avg_watch_time": 4541
    },
    "tag1": {
     "reach": 264,
@@ -260,7 +260,7 @@
    "sonderzeit": null,
    "aktuell": {
     "reach": 86,
-    "views": 211,
+    "views": 212,
     "likes": 4,
     "comments": 0,
     "saved": 0,
@@ -302,12 +302,12 @@
    "sonderzeit": "10:00",
    "aktuell": {
     "reach": 1021,
-    "views": 1731,
+    "views": 1733,
     "likes": 26,
     "comments": 1,
     "saved": 2,
     "shares": 3,
-    "ig_reels_avg_watch_time": 10220
+    "ig_reels_avg_watch_time": 10265
    },
    "tag1": {
     "reach": null,
@@ -344,12 +344,12 @@
    "sonderzeit": null,
    "aktuell": {
     "reach": 244,
-    "views": 381,
+    "views": 382,
     "likes": 5,
     "comments": 0,
     "saved": 3,
     "shares": 1,
-    "ig_reels_avg_watch_time": 4265
+    "ig_reels_avg_watch_time": 4278
    },
    "tag1": {
     "reach": null,
@@ -386,12 +386,12 @@
    "sonderzeit": null,
    "aktuell": {
     "reach": 279,
-    "views": 438,
+    "views": 439,
     "likes": 3,
     "comments": 0,
     "saved": 0,
     "shares": 0,
-    "ig_reels_avg_watch_time": 5593
+    "ig_reels_avg_watch_time": 5588
    },
    "tag1": {
     "reach": null,
@@ -428,7 +428,7 @@
    "sonderzeit": null,
    "aktuell": {
     "reach": 113,
-    "views": 308,
+    "views": 310,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -470,12 +470,12 @@
    "sonderzeit": null,
    "aktuell": {
     "reach": 903,
-    "views": 1604,
+    "views": 1605,
     "likes": 30,
     "comments": 0,
     "saved": 0,
     "shares": 4,
-    "ig_reels_avg_watch_time": 12343
+    "ig_reels_avg_watch_time": 12363
    },
    "tag1": {
     "reach": null,
@@ -973,8 +973,8 @@
    "titel": "Messtechniker (m/w/d) in Donaueschingen – 55.000 – 70.000 € ",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 54,
-    "views": 132,
+    "reach": 55,
+    "views": 136,
     "likes": 3,
     "comments": 0,
     "saved": 1,
@@ -1015,13 +1015,13 @@
    "titel": "Wie es sich anfühlt, als Gen Z einen Job zu suchen 😅",
    "sonderzeit": "12:00",
    "aktuell": {
-    "reach": 555,
-    "views": 714,
+    "reach": 556,
+    "views": 716,
     "likes": 2,
     "comments": 0,
     "saved": 1,
     "shares": 1,
-    "ig_reels_avg_watch_time": 6973
+    "ig_reels_avg_watch_time": 6971
    },
    "tag1": {
     "reach": 544,
@@ -1057,8 +1057,8 @@
    "titel": "Verfahrensmechaniker (m/w/d) in Schramberg – 50.000 – 58.000",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 58,
-    "views": 145,
+    "reach": 59,
+    "views": 146,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -1141,8 +1141,8 @@
    "titel": "Produktmanager (m/w/d) in Trossingen – 60.000 – 80.000 € im ",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 76,
-    "views": 190,
+    "reach": 78,
+    "views": 192,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -1166,6 +1166,15 @@
     "saved": 0,
     "shares": 0,
     "ig_reels_avg_watch_time": null
+   },
+   "tag7": {
+    "reach": 78,
+    "views": 192,
+    "likes": 2,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "ig_reels_avg_watch_time": null
    }
   },
   "17886180426652067": {
@@ -1174,8 +1183,8 @@
    "titel": "Personalreferent (m/w/d) in Renquishausen – 50.000 – 70.000 ",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 77,
-    "views": 210,
+    "reach": 79,
+    "views": 215,
     "likes": 3,
     "comments": 0,
     "saved": 0,
@@ -1208,12 +1217,12 @@
    "sonderzeit": "11:00",
    "aktuell": {
     "reach": 1723,
-    "views": 2014,
+    "views": 2017,
     "likes": 27,
     "comments": 0,
     "saved": 1,
     "shares": 2,
-    "ig_reels_avg_watch_time": 20075
+    "ig_reels_avg_watch_time": 20069
    },
    "tag1": {
     "reach": 1661,
@@ -1232,6 +1241,15 @@
     "saved": 1,
     "shares": 0,
     "ig_reels_avg_watch_time": 20165
+   },
+   "tag7": {
+    "reach": 1723,
+    "views": 2017,
+    "likes": 27,
+    "comments": 0,
+    "saved": 1,
+    "shares": 2,
+    "ig_reels_avg_watch_time": 20069
    }
   },
   "18109794970980978": {
@@ -1240,7 +1258,7 @@
    "titel": "Einrichter CNC-Drehen (m/w/d) in Gosheim – 25 € / Stunde – V",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 43,
+    "reach": 44,
     "views": 140,
     "likes": 2,
     "comments": 0,
@@ -1306,8 +1324,8 @@
    "titel": "Privatkundenberater (m/w/d) in Villingen-Schwenningen – 50.0",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 84,
-    "views": 220,
+    "reach": 86,
+    "views": 223,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -1339,8 +1357,8 @@
    "titel": "Privatkundenberater (m/w/d) in Blumberg – 50.000 – 75.000 € ",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 47,
-    "views": 118,
+    "reach": 50,
+    "views": 132,
     "likes": 3,
     "comments": 0,
     "saved": 0,
@@ -1355,6 +1373,15 @@
     "saved": 0,
     "shares": 0,
     "ig_reels_avg_watch_time": null
+   },
+   "tag3": {
+    "reach": 50,
+    "views": 132,
+    "likes": 3,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "ig_reels_avg_watch_time": null
    }
   },
   "18076812029746540": {
@@ -1363,8 +1390,8 @@
    "titel": "Individualkundenberater (m/w/d) in Blumberg – 60.000 – 75.00",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 36,
-    "views": 102,
+    "reach": 43,
+    "views": 120,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -1387,13 +1414,13 @@
    "titel": "Telefoninterview, wenn du im Schwarzwald wohnst 📵",
    "sonderzeit": "12:00",
    "aktuell": {
-    "reach": 465,
-    "views": 562,
+    "reach": 478,
+    "views": 574,
     "likes": 8,
     "comments": 1,
     "saved": 4,
     "shares": 1,
-    "ig_reels_avg_watch_time": 12260
+    "ig_reels_avg_watch_time": 12150
    },
    "tag1": {
     "reach": 368,
@@ -1411,13 +1438,61 @@
    "titel": "IFS Senior Consultant (m/w/d) in Bad Krozingen – 85.000 – 11",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 20,
-    "views": 45,
+    "reach": 32,
+    "views": 80,
     "likes": 2,
     "comments": 0,
     "saved": 0,
     "shares": 0,
     "ig_reels_avg_watch_time": null
+   },
+   "tag1": {
+    "reach": 32,
+    "views": 80,
+    "likes": 2,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "ig_reels_avg_watch_time": null
+   }
+  },
+  "18004237488040027": {
+   "zeit": "2026-12-04 19:54",
+   "art": "Top Job",
+   "titel": "SPS-Programmierer (w/m/d) in Schramberg – 60.000 – 80.000 € ",
+   "sonderzeit": null,
+   "aktuell": {
+    "reach": 24,
+    "views": 51,
+    "likes": 0,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "ig_reels_avg_watch_time": null
+   }
+  },
+  "17900552091614934": {
+   "zeit": "2026-12-04 09:31",
+   "art": "Sketch",
+   "titel": "Personalvermittler, wenn sie checken, was Umsatz wirklich is",
+   "sonderzeit": "11:00",
+   "aktuell": {
+    "reach": 2457,
+    "views": 2892,
+    "likes": 26,
+    "comments": 1,
+    "saved": 3,
+    "shares": 5,
+    "ig_reels_avg_watch_time": 37158
+   },
+   "tag1": {
+    "reach": 2457,
+    "views": 2892,
+    "likes": 26,
+    "comments": 1,
+    "saved": 3,
+    "shares": 5,
+    "ig_reels_avg_watch_time": 37158
    }
   }
  },
@@ -1432,6 +1507,7 @@
   "2026-12-01": 935,
   "2026-12-02": 933,
   "2026-12-03": 933,
-  "2026-12-04": 933
+  "2026-12-04": 933,
+  "2026-12-05": 934
  }
 }
