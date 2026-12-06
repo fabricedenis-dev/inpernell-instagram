@@ -7,7 +7,8 @@
    "fahrt": "rein",
    "zeilen": [
     {
-     "sprich": "[calm] In deinem Dorf hat die letzte Kneipe dichtgemacht."
+     "sprich": "[calm] In deinem Dorf hat die letzte Kneipe dichtgemacht.",
+     "marke": "GESCHLOSSEN"
     }
    ]
   },
