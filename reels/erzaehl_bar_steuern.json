@@ -1,0 +1,227 @@
+{
+ "stimme": "87AwpS6yC86wa2WglbsK",
+ "musik": "assets/musik/hidden_agenda_kevin_macleod.mp3",
+ "szenen": [
+  {
+   "bild": "assets/sketche/bar_kneipe_zu.png",
+   "fahrt": "rein",
+   "zeilen": [
+    {
+     "sprich": "[calm] In deinem Dorf hat die letzte Kneipe dichtgemacht.",
+     "marke": "GESCHLOSSEN"
+    }
+   ]
+  },
+  {
+   "bild": "assets/sketche/bar_bar_aussen.png",
+   "fahrt": "rein",
+   "zeilen": [
+    {
+     "sprich": "Also eröffnest du eine kleine Bar, damit die Leute wieder einen Treffpunkt haben."
+    }
+   ]
+  },
+  {
+   "bild": "assets/sketche/bar_kicker.png",
+   "fahrt": "rechts",
+   "zeilen": [
+    {
+     "sprich": "Du stellst einen Kicker und eine Musikbox rein."
+    },
+    {
+     "sprich": "Doch beides gilt bei der Stadt als Vergnügen.",
+     "karte": {
+      "titel": "Laut Stadt:",
+      "zeilen": [
+       "!Vergnügen"
+      ]
+     }
+    },
+    {
+     "sprich": "Und auf Vergnügen gibt es Steuer.",
+     "marke": "VERGNÜGUNGSSTEUER"
+    },
+    {
+     "sprich": "In Stuttgart zum Beispiel: siebenundvierzig Euro im Monat für den Kicker, dreißig für die Musikbox.",
+     "karte": {
+      "titel": "Stuttgart, pro Monat",
+      "zeilen": [
+       "Kicker: 47 €",
+       "Musikautomat: 30 €"
+      ]
+     },
+     "text": "In Stuttgart zum Beispiel: 47 Euro im Monat für den Kicker, 30 für die Musikbox."
+    }
+   ]
+  },
+  {
+   "bild": "assets/sketche/bar_theke.png",
+   "fahrt": "rein",
+   "zeilen": [
+    {
+     "sprich": "[resigned] Na gut. Dafür wird der Espresso Martini dein Renner."
+    },
+    {
+     "sprich": "Doch im Wodka steckt Alkoholsteuer.",
+     "marke": "ALKOHOLSTEUER"
+    },
+    {
+     "sprich": "Und im Espresso Kaffeesteuer.",
+     "marke": "KAFFEESTEUER"
+    }
+   ]
+  },
+  {
+   "bild": "assets/sketche/bar_sekt.png",
+   "fahrt": "rein",
+   "zeilen": [
+    {
+     "sprich": "Also lieber Sekt."
+    },
+    {
+     "sprich": "Doch auf jede Flasche kommt Sektsteuer. Rund ein Euro.",
+     "marke": "SEKTSTEUER",
+     "text": "Doch auf jede Flasche kommt Sektsteuer. Rund 1 Euro."
+    },
+    {
+     "sprich": "Eingeführt neunzehnhundertzwei, um die Aufrüstung des Kaiserreichs zu bezahlen.",
+     "karte": {
+      "titel": "Sektsteuer seit 1902",
+      "zeilen": [
+       "für das Militär des Kaiserreichs"
+      ]
+     },
+     "text": "Eingeführt 1902, um die Aufrüstung des Kaiserreichs zu bezahlen."
+    },
+    {
+     "sprich": "Also Secco. Der ist steuerfrei.",
+     "marke": "SECCO: STEUERFREI",
+     "farbe": "gruen"
+    },
+    {
+     "sprich": "Außer der Korken ist extra befestigt. Dann gilt er rechtlich als Sekt.",
+     "marke": "RECHTLICH: SEKT"
+    }
+   ]
+  },
+  {
+   "bild": "assets/sketche/bar_theke.png",
+   "fahrt": "raus",
+   "zeilen": [
+    {
+     "sprich": "Fast geschafft."
+    },
+    {
+     "sprich": "Auf den Preis, in dem all diese Steuern schon stecken, kommt noch die Mehrwertsteuer.",
+     "karte": {
+      "titel": "Espresso Martini",
+      "zeilen": [
+       "Preis",
+       "!+ Alkoholsteuer",
+       "!+ Kaffeesteuer",
+       "!+ 19 % MwSt. auf alles"
+      ]
+     }
+    },
+    {
+     "sprich": "[dry] Steuer auf die Steuer. Mega.",
+     "karte": {
+      "titel": "Espresso Martini",
+      "zeilen": [
+       "Preis",
+       "!+ Alkoholsteuer",
+       "!+ Kaffeesteuer",
+       "!+ 19 % MwSt. auf alles"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "bild": "assets/sketche/bar_cafe.png",
+   "fahrt": "links",
+   "zeilen": [
+    {
+     "sprich": "Dann eben Kaffee und Kuchen."
+    },
+    {
+     "sprich": "Der Kuchen: sieben Prozent Mehrwertsteuer.",
+     "karte": {
+      "titel": "Jetzt: Café",
+      "zeilen": [
+       "Kuchen: 7 % MwSt."
+      ]
+     },
+     "text": "Der Kuchen: 7 Prozent Mehrwertsteuer."
+    },
+    {
+     "sprich": "Der Kaffee daneben: neunzehn Prozent.",
+     "karte": {
+      "titel": "Jetzt: Café",
+      "zeilen": [
+       "Kuchen: 7 % MwSt.",
+       "!Kaffee: 19 % MwSt."
+      ]
+     },
+     "text": "Der Kaffee daneben: 19 Prozent."
+    },
+    {
+     "sprich": "Plus Kaffeesteuer.",
+     "karte": {
+      "titel": "Jetzt: Café",
+      "zeilen": [
+       "Kuchen: 7 % MwSt.",
+       "!Kaffee: 19 % MwSt.",
+       "!+ Kaffeesteuer"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "bild": "assets/sketche/bar_roester.png",
+   "fahrt": "rein",
+   "zeilen": [
+    {
+     "sprich": "Und röstest du die Bohnen selbst, zahlst du die Kaffeesteuer direkt an den Zoll.",
+     "marke": "2,19 € PRO KILO"
+    },
+    {
+     "sprich": "Das musst du vorher anmelden. Schriftlich. In doppelter Ausfertigung.",
+     "karte": {
+      "titel": "Anmeldung Kaffeesteuer",
+      "zeilen": [
+       "beim Hauptzollamt, vor dem Start",
+       "!schriftlich, in doppelter Ausfertigung"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "bild": "assets/sketche/bar_cafe_aussen.png",
+   "fahrt": "raus",
+   "zeilen": [
+    {
+     "sprich": "Jetzt hast du zwar keine Gäste mehr."
+    },
+    {
+     "sprich": "Aber wenigstens eine Ausrede für Kaffee für sechs Euro.",
+     "marke": "HEUTE: KAFFEE 6 €",
+     "farbe": "gelb",
+     "text": "Aber wenigstens eine Ausrede für Kaffee für 6 Euro."
+    },
+    {
+     "sprich": "[dry] Herzlichen Glückwunsch. Du bist in Deutschland.",
+     "nach": 0.4
+    }
+   ]
+  }
+ ],
+ "abspann": [
+  "Weniger Papierkram gibt es bei uns:",
+  "Wir vermitteln dich direkt.",
+  "Top Jobs aus der Region."
+ ],
+ "quellen": "Vergnügungssteuersatzung Stuttgart § 5 (stuttgart.de); § 1, § 2 AlkStG; § 2 KaffeeStG; § 20a KaffeeStV; § 1, § 2 SchaumwZwStG; § 10, § 12 UStG (gesetze-im-internet.de); zoll.de; BT-Drs. 15/2512. Abgerufen am 06.12.2026."
+}
