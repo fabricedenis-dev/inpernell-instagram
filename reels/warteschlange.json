@@ -616,6 +616,17 @@
   "sketch_quelle": "reels/sketch_umsatz_stand.json"
  },
  {
+  "id": "2026-12-06-bar-steuern",
+  "datum": "2026-12-06",
+  "zeit": "15:00",
+  "thema": "Du machst eine Bar auf: Herzlichen Glückwunsch, du bist in Deutschland",
+  "caption": "Bar eröffnen in Deutschland: Diese Steuern warten auf dich 🍸\n\nDu willst deinem Dorf nur wieder einen Treffpunkt geben. Und plötzlich hängt an jedem Getränk eine eigene Steuer: Vergnügungssteuer für Kicker und Musikbox (in Stuttgart 47 € und 30 € im Monat), Alkoholsteuer, Kaffeesteuer (2,19 € pro Kilo Röstkaffee), Sektsteuer (rund 1 € pro Flasche, eingeführt 1902) und obendrauf die Mehrwertsteuer.\n\nWelche Steuer würdest du zuerst streichen?\n\nLieber fest angestellt als selbst eröffnen? Top Jobs aus der Region: Link in der Bio.\n\nQuellen (abgerufen am 06.12.2026): Vergnügungssteuersatzung Stuttgart § 5 (stuttgart.de), §§ 1, 2 AlkStG, § 2 KaffeeStG, § 20a KaffeeStV, §§ 1, 2 SchaumwZwStG, §§ 10, 12 UStG (gesetze-im-internet.de), zoll.de, Bundestags-Drucksache 15/2512.\nSzenenbilder mit KI erzeugt. Musik: Hidden Agenda von Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#steuern #selbstständig #gastronomie #deutschland #personalvermittlung",
+  "freigegeben": true,
+  "fertig_video": "reels/fertig/2026-12-06-bar-steuern.mp4",
+  "fertig_titelbild": "reels/fertig/2026-12-06-bar-steuern.jpg",
+  "sketch_quelle": "reels/erzaehl_bar_steuern.json"
+ },
+ {
   "id": "2026-12-09-sketch-bewerbung-schoenschreiben",
   "datum": "2026-12-09",
   "zeit": "12:00",
