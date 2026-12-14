@@ -889,13 +889,13 @@
    "titel": "Jensen Huang kehrt zu NVIDIA zurück. Aber nur weil GTA eine ",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 424,
-    "views": 565,
+    "reach": 425,
+    "views": 566,
     "likes": 9,
     "comments": 1,
     "saved": 2,
     "shares": 1,
-    "ig_reels_avg_watch_time": 8139
+    "ig_reels_avg_watch_time": 8112
    },
    "tag1": {
     "reach": 398,
@@ -1015,13 +1015,13 @@
    "titel": "Wie es sich anfühlt, als Gen Z einen Job zu suchen 😅",
    "sonderzeit": "12:00",
    "aktuell": {
-    "reach": 559,
-    "views": 724,
+    "reach": 560,
+    "views": 725,
     "likes": 2,
     "comments": 0,
     "saved": 1,
     "shares": 1,
-    "ig_reels_avg_watch_time": 6958
+    "ig_reels_avg_watch_time": 6937
    },
    "tag1": {
     "reach": 544,
@@ -1099,13 +1099,13 @@
    "titel": "Lebenslauf: 3 Fehler, die jeder Recruiter sieht – und wie du",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 255,
-    "views": 349,
+    "reach": 256,
+    "views": 350,
     "likes": 4,
     "comments": 0,
     "saved": 5,
     "shares": 0,
-    "ig_reels_avg_watch_time": 5513
+    "ig_reels_avg_watch_time": 5495
    },
    "tag1": {
     "reach": 225,
@@ -1226,12 +1226,12 @@
    "sonderzeit": "11:00",
    "aktuell": {
     "reach": 1739,
-    "views": 2045,
+    "views": 2046,
     "likes": 28,
     "comments": 0,
     "saved": 1,
     "shares": 2,
-    "ig_reels_avg_watch_time": 19948
+    "ig_reels_avg_watch_time": 19927
    },
    "tag1": {
     "reach": 1661,
@@ -1309,13 +1309,13 @@
    "titel": "Wusstest du, was Tuttlingen so besonders macht? 🌍",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 271,
-    "views": 378,
+    "reach": 272,
+    "views": 379,
     "likes": 4,
     "comments": 0,
     "saved": 2,
     "shares": 3,
-    "ig_reels_avg_watch_time": 3356
+    "ig_reels_avg_watch_time": 3347
    },
    "tag1": {
     "reach": 251,
@@ -1351,8 +1351,8 @@
    "titel": "Privatkundenberater (m/w/d) in Villingen-Schwenningen – 50.0",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 101,
-    "views": 247,
+    "reach": 102,
+    "views": 250,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -1435,8 +1435,8 @@
    "titel": "Individualkundenberater (m/w/d) in Blumberg – 60.000 – 75.00",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 62,
-    "views": 163,
+    "reach": 63,
+    "views": 164,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -1477,7 +1477,7 @@
    "titel": "Telefoninterview, wenn du im Schwarzwald wohnst 📵",
    "sonderzeit": "12:00",
    "aktuell": {
-    "reach": 499,
+    "reach": 500,
     "views": 604,
     "likes": 8,
     "comments": 1,
@@ -1519,8 +1519,8 @@
    "titel": "IFS Senior Consultant (m/w/d) in Bad Krozingen – 85.000 – 11",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 51,
-    "views": 119,
+    "reach": 53,
+    "views": 122,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -1561,8 +1561,8 @@
    "titel": "SPS-Programmierer (w/m/d) in Schramberg – 60.000 – 80.000 € ",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 56,
-    "views": 134,
+    "reach": 57,
+    "views": 135,
     "likes": 0,
     "comments": 0,
     "saved": 0,
@@ -1603,13 +1603,13 @@
    "titel": "Personalvermittler, wenn sie checken, was Umsatz wirklich is",
    "sonderzeit": "11:00",
    "aktuell": {
-    "reach": 2730,
-    "views": 3228,
+    "reach": 2738,
+    "views": 3233,
     "likes": 26,
     "comments": 1,
     "saved": 4,
     "shares": 5,
-    "ig_reels_avg_watch_time": 37165
+    "ig_reels_avg_watch_time": 37205
    },
    "tag1": {
     "reach": 2457,
@@ -1645,8 +1645,8 @@
    "titel": "Projektmanager (m/w/d) in Schramberg – 60.000 – 80.000 € im ",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 66,
-    "views": 161,
+    "reach": 67,
+    "views": 164,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -1687,8 +1687,8 @@
    "titel": "Softwareentwickler Testsysteme und Automatisierung (m/w/d) i",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 53,
-    "views": 124,
+    "reach": 55,
+    "views": 127,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -1712,6 +1712,15 @@
     "saved": 0,
     "shares": 0,
     "ig_reels_avg_watch_time": null
+   },
+   "tag7": {
+    "reach": 55,
+    "views": 127,
+    "likes": 2,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "ig_reels_avg_watch_time": null
    }
   },
   "18035077001883922": {
@@ -1721,12 +1730,12 @@
    "sonderzeit": "15:00",
    "aktuell": {
     "reach": 903,
-    "views": 1132,
+    "views": 1134,
     "likes": 10,
     "comments": 0,
     "saved": 2,
     "shares": 19,
-    "ig_reels_avg_watch_time": 16919
+    "ig_reels_avg_watch_time": 16896
    },
    "tag1": {
     "reach": 653,
@@ -1762,8 +1771,8 @@
    "titel": "Konstrukteur & Entwickler (m/w/d) in Tuttlingen – 65.000 – 8",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 45,
-    "views": 111,
+    "reach": 46,
+    "views": 116,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -1795,8 +1804,8 @@
    "titel": "Manager Arbeitsschutz & Fachkraft für Arbeitssicherheit (m/w",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 178,
-    "views": 315,
+    "reach": 181,
+    "views": 320,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -1828,8 +1837,8 @@
    "titel": "Zerspanungsmechaniker (m/w/d) in Titisee – 50.000 – 60.000 €",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 46,
-    "views": 108,
+    "reach": 47,
+    "views": 110,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -1861,13 +1870,13 @@
    "titel": "Wenn dein Kumpel deine Bewerbung schönschreibt 😅",
    "sonderzeit": "12:00",
    "aktuell": {
-    "reach": 760,
-    "views": 918,
+    "reach": 762,
+    "views": 919,
     "likes": 13,
     "comments": 0,
     "saved": 4,
     "shares": 5,
-    "ig_reels_avg_watch_time": 10312
+    "ig_reels_avg_watch_time": 10298
    },
    "tag1": {
     "reach": 700,
@@ -1894,8 +1903,8 @@
    "titel": "Messtechniker (m/w/d) in Donaueschingen – 55.000 – 70.000 € ",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 36,
-    "views": 82,
+    "reach": 38,
+    "views": 86,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -1910,6 +1919,15 @@
     "saved": 0,
     "shares": 0,
     "ig_reels_avg_watch_time": null
+   },
+   "tag3": {
+    "reach": 38,
+    "views": 86,
+    "likes": 1,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "ig_reels_avg_watch_time": null
    }
   },
   "18073283987518909": {
@@ -1918,8 +1936,8 @@
    "titel": "Verfahrensmechaniker (m/w/d) in Schramberg – 50.000 – 58.000",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 35,
-    "views": 83,
+    "reach": 39,
+    "views": 94,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -1942,8 +1960,17 @@
    "titel": "Personalreferent (m/w/d) in Renquishausen – 50.000 – 70.000 ",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 27,
-    "views": 76,
+    "reach": 34,
+    "views": 98,
+    "likes": 1,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "ig_reels_avg_watch_time": null
+   },
+   "tag1": {
+    "reach": 34,
+    "views": 98,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -1957,13 +1984,13 @@
    "titel": "Wenn die Stellenanzeige zu gut klingt 👀",
    "sonderzeit": "11:00",
    "aktuell": {
-    "reach": 1448,
-    "views": 1723,
+    "reach": 1472,
+    "views": 1752,
     "likes": 31,
     "comments": 0,
     "saved": 3,
     "shares": 1,
-    "ig_reels_avg_watch_time": 14548
+    "ig_reels_avg_watch_time": 14448
    },
    "tag1": {
     "reach": 1448,
@@ -1973,6 +2000,21 @@
     "saved": 3,
     "shares": 1,
     "ig_reels_avg_watch_time": 14548
+   }
+  },
+  "18389779333236601": {
+   "zeit": "2026-12-13 18:50",
+   "art": "Top Job",
+   "titel": "Einrichter CNC-Drehen (m/w/d) in Gosheim – 25 € / Stunde – V",
+   "sonderzeit": null,
+   "aktuell": {
+    "reach": 26,
+    "views": 67,
+    "likes": 2,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "ig_reels_avg_watch_time": null
    }
   }
  },
@@ -1996,6 +2038,7 @@
   "2026-12-10": 934,
   "2026-12-11": 934,
   "2026-12-12": 934,
-  "2026-12-13": 933
+  "2026-12-13": 933,
+  "2026-12-14": 933
  }
 }
