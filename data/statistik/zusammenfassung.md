@@ -9,7 +9,7 @@ Follower: 930 (7 Tage: -4)
 
 | Tag | Saldo | Neu gefolgt | Entfolgt | Profilaufrufe | Reichw. gesamt | davon Nicht-Follower | Erschienen |
 |---|---|---|---|---|---|---|---|
-| 16.12. | 0 | – | – | 4 | 657 | 500 | Sketch 12:15, Top Job 18:57 |
+| 16.12. | 0 | – | – | 4 | 741 | 584 | Sketch 12:15, Top Job 18:57 |
 | 15.12. | – | 0 | 1 | 4 | 156 | 12 | Top Job 22:11 |
 | 14.12. | – | 0 | 1 | 10 | 94 | 21 | – |
 | 13.12. | 0 | 0 | 1 | 4 | 171 | 16 | Top Job 18:50 |
@@ -23,18 +23,18 @@ Gruppen laut Instagram bei Follower-Bewegung: FOLLOWER, NON_FOLLOWER
 
 | Datum | Format | Titel | Reichw. | Profilbesuche | Neue Follower |
 |---|---|---|---|---|---|
-| 16.12. | Top Job | Privatkundenberater (m/w/d) in | 32 | 0 | 0 |
-| 15.12. | Top Job | Privatkundenberater (m/w/d) in | 44 | 0 | 0 |
+| 16.12. | Top Job | Privatkundenberater (m/w/d) in | 36 | 0 | 0 |
+| 15.12. | Top Job | Privatkundenberater (m/w/d) in | 47 | 0 | 0 |
 | 13.12. | Top Job | Einrichter CNC-Drehen (m/w/d) in | 37 | 0 | 0 |
-| 12.12. | Top Job | Personalreferent (m/w/d) in | 43 | 0 | 0 |
+| 12.12. | Top Job | Personalreferent (m/w/d) in | 45 | 0 | 0 |
 | 11.12. | Top Job | Verfahrensmechaniker (m/w/d) in | 54 | 0 | 0 |
 | 10.12. | Top Job | Messtechniker (m/w/d) in | 45 | 0 | 0 |
 | 09.12. | Top Job | Zerspanungsmechaniker (m/w/d) in | 52 | 0 | 0 |
 | 08.12. | Top Job | Manager Arbeitsschutz & Fachkraft für | 184 | 2 | 0 |
 | 07.12. | Top Job | Konstrukteur & Entwickler (m/w/d) in | 50 | 0 | 0 |
 | 06.12. | Top Job | Softwareentwickler Testsysteme und | 59 | 1 | 0 |
-| 05.12. | Top Job | Projektmanager (m/w/d) in Schramberg | 73 | 1 | 0 |
-| 04.12. | Top Job | SPS-Programmierer (w/m/d) in | 60 | 1 | 0 |
+| 05.12. | Top Job | Projektmanager (m/w/d) in Schramberg | 74 | 1 | 0 |
+| 04.12. | Top Job | SPS-Programmierer (w/m/d) in | 61 | 1 | 0 |
 | 03.12. | Top Job | IFS Senior Consultant (m/w/d) in Bad | 54 | 1 | 0 |
 | 02.12. | Top Job | Individualkundenberater (m/w/d) in | 65 | 1 | 0 |
 | 01.12. | Top Job | Privatkundenberater (m/w/d) in | 67 | 0 | 0 |
@@ -48,22 +48,22 @@ Gruppen laut Instagram bei Follower-Bewegung: FOLLOWER, NON_FOLLOWER
 
 | Datum | Format | Titel | Likes | Komm. | Reichw. | Aufrufe | Geteilt | Gespeich. | Sehdauer s |
 |---|---|---|---|---|---|---|---|---|---|
-| 16.12. 18:57 | Top Job | Privatkundenberater (m/w/d) in | 0 | 0 | 32 | 78 | 0 | 0 | – |
-| 16.12. 12:15 | Sketch | Wenn dein Opa fragt, was du beruflich | 4 | 0 | 542 | 645 | 0 | 2 | 16.2 |
-| 15.12. 22:11 | Top Job | Privatkundenberater (m/w/d) in | 2 | 0 | 44 | 125 | 0 | 0 | – |
-| 13.12. 18:50 | Top Job | Einrichter CNC-Drehen (m/w/d) in | 2 | 0 | 37 | 102 | 0 | 0 | – |
-| 12.12. 18:50 | Top Job | Personalreferent (m/w/d) in | 1 | 0 | 43 | 136 | 0 | 0 | – |
+| 16.12. 18:57 | Top Job | Privatkundenberater (m/w/d) in | 0 | 0 | 36 | 93 | 0 | 0 | – |
+| 16.12. 12:15 | Sketch | Wenn dein Opa fragt, was du beruflich | 7 | 0 | 832 | 971 | 0 | 2 | 17.5 |
+| 15.12. 22:11 | Top Job | Privatkundenberater (m/w/d) in | 2 | 0 | 47 | 136 | 0 | 0 | – |
+| 13.12. 18:50 | Top Job | Einrichter CNC-Drehen (m/w/d) in | 2 | 0 | 37 | 103 | 0 | 0 | – |
+| 12.12. 18:50 | Top Job | Personalreferent (m/w/d) in | 1 | 0 | 45 | 138 | 0 | 0 | – |
 | 12.12. 11:00 | Sketch | Wenn die Stellenanzeige zu gut klingt | 31 | 0 | 1497 | 1786 | 1 | 3 | 14.3 |
 | 11.12. 18:50 | Top Job | Verfahrensmechaniker (m/w/d) in | 2 | 0 | 54 | 129 | 0 | 0 | – |
 | 10.12. 18:50 | Top Job | Messtechniker (m/w/d) in | 1 | 0 | 45 | 95 | 0 | 0 | – |
 | 09.12. 18:50 | Top Job | Zerspanungsmechaniker (m/w/d) in | 1 | 0 | 52 | 120 | 0 | 0 | – |
 | 09.12. 12:00 | Sketch | Wenn dein Kumpel deine Bewerbung | 13 | 0 | 770 | 929 | 5 | 4 | 10.2 |
-| 08.12. 18:50 | Top Job | Manager Arbeitsschutz & Fachkraft für | 2 | 0 | 184 | 325 | 1 | 0 | – |
-| 07.12. 18:50 | Top Job | Konstrukteur & Entwickler (m/w/d) in | 2 | 0 | 50 | 132 | 0 | 0 | – |
+| 08.12. 18:50 | Top Job | Manager Arbeitsschutz & Fachkraft für | 2 | 0 | 184 | 330 | 1 | 0 | – |
+| 07.12. 18:50 | Top Job | Konstrukteur & Entwickler (m/w/d) in | 2 | 0 | 50 | 133 | 0 | 0 | – |
 | 06.12. 18:50 | Top Job | Softwareentwickler Testsysteme und | 2 | 0 | 59 | 137 | 0 | 0 | – |
-| 06.12. 11:10 | Sonstiges | Bar eröffnen in Deutschland: Diese | 10 | 0 | 904 | 1140 | 19 | 2 | 16.9 |
-| 05.12. 18:50 | Top Job | Projektmanager (m/w/d) in Schramberg | 2 | 0 | 73 | 174 | 0 | 0 | – |
-| 04.12. 19:54 | Top Job | SPS-Programmierer (w/m/d) in | 0 | 0 | 60 | 139 | 0 | 0 | – |
+| 06.12. 11:10 | Sonstiges | Bar eröffnen in Deutschland: Diese | 10 | 0 | 904 | 1143 | 19 | 2 | 16.9 |
+| 05.12. 18:50 | Top Job | Projektmanager (m/w/d) in Schramberg | 2 | 0 | 74 | 177 | 0 | 0 | – |
+| 04.12. 19:54 | Top Job | SPS-Programmierer (w/m/d) in | 0 | 0 | 61 | 140 | 0 | 0 | – |
 | 04.12. 09:31 | Sketch | Personalvermittler, wenn sie checken, | 26 | 1 | 2784 | 3268 | 5 | 4 | 37.2 |
 | 03.12. 18:59 | Top Job | IFS Senior Consultant (m/w/d) in Bad | 2 | 0 | 54 | 123 | 0 | 0 | – |
 
@@ -73,7 +73,7 @@ Gruppen laut Instagram bei Follower-Bewegung: FOLLOWER, NON_FOLLOWER
 |---|---|---|---|---|---|---|
 | Top Job | 27 | 2.0 | 0 | 58 | 0.1 % | 3.5 % |
 | Reel | 7 | 5 | 0.1 | 293 | 0.8 % | 1.7 % |
-| Sketch | 7 | 15.7 | 0.3 | 1163 | 0.2 % | 1.4 % |
+| Sketch | 7 | 16.1 | 0.3 | 1204 | 0.2 % | 1.3 % |
 | Sonstiges | 3 | 12.7 | 0.3 | 478 | 2.0 % | 2.6 % |
 
 ## Beste und schwächste Beiträge (30 Tage)
@@ -87,6 +87,6 @@ Gruppen laut Instagram bei Follower-Bewegung: FOLLOWER, NON_FOLLOWER
 
 ## Wochentag (Likes im Schnitt, 30 Tage)
 
-Mo: 2.7 · Di: 4.0 · Mi: 3.6 · Do: 6.1 · Fr: 6.8 · Sa: 11.2 · So: 3.7
+Mo: 2.7 · Di: 4.0 · Mi: 3.9 · Do: 6.1 · Fr: 6.8 · Sa: 11.2 · So: 3.7
 
-Rohdaten verschlüsselt in data/statistik/daten.enc · Abruf 2026-12-17 07:11 UTC
+Rohdaten verschlüsselt in data/statistik/daten.enc · Abruf 2026-12-17 11:43 UTC
