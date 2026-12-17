@@ -3,7 +3,7 @@
 jede Szene ist ein gemaltes Bild (lokale Bild-KI) mit langsamer Kamerafahrt, dazu Infokarten und Marken
 (rot = Steuer/Hürde, grün = frei) und ein großes Wort als Untertitel.
 Aufruf: python werkzeuge/erzaehl_reel.py <skript.json> [ziel.mp4]
-Skript: {"stimme", "musik", "abspann": [..], "szenen": [{"bild": "assets/…png", "fahrt": "rein|raus|links|rechts",
+Skript: {"stimme", "musik", "hook" (optional, feste Überschrift oben), "abspann": [..], "szenen": [{"bild": "assets/…png", "fahrt": "rein|raus|links|rechts",
          "zeilen": [{"sprich": "…", "text": "…", "karte": {"titel": "…", "zeilen": ["…"]}, "marke": "…",
                      "farbe": "rot|gruen|gelb"}]}]}"""
 import json
@@ -47,13 +47,28 @@ def szenenbild(pfad, fahrt, p):
     return im.crop((int(x0), int(y0), int(x0 + bw), int(y0 + bh))).resize((W, H), Image.BILINEAR)
 
 
+HOOK_Y = [330]   # Oberkante der Infokarten; mit Hook-Zeile weiter unten
+
+
+def hook(img, text):
+    """Feste Überschrift oben (wie bei Meme-Cartoons), unter der Instagram-Kopfzeile, höchstens zwei Zeilen."""
+    d = ImageDraw.Draw(img)
+    f = font("h800", 54)
+    zeilen = wrap(d, text, f, W - 200)[:2]
+    h = 40 + len(zeilen) * 66
+    d.rounded_rectangle([70, 200, W - 70, 200 + h], radius=24, fill=(255, 255, 255), outline=K, width=6)
+    for i, z in enumerate(zeilen):
+        d.text((W / 2, 200 + 20 + 33 + i * 66), z, font=f, fill=K, anchor="mm")
+    return 200 + h
+
+
 def karte(img, k, alpha):
     """Weiße Infokarte oben (wie ein Notizzettel), Zeilen mit „!“ am Anfang werden rot."""
     d = ImageDraw.Draw(img)
     ft, fz = font("h800", 46), font("t700", 40)
     zeilen = k.get("zeilen", [])
     h = 96 + len(zeilen) * 58 + (16 if zeilen else 0)
-    y = 330 - int((1 - alpha) * 60)
+    y = HOOK_Y[0] - int((1 - alpha) * 60)
     d.rounded_rectangle([110, y, W - 110, y + h], radius=22, fill=(255, 255, 255), outline=K, width=5)
     d.text((150, y + 48), k["titel"], font=ft, fill=K, anchor="lm")
     for i, z in enumerate(zeilen):
@@ -140,6 +155,8 @@ def main(pfad, ziel):
                                                                          max(0.1, sz["ende"] - sz["start"]))))
         rel = zeit - akt["start"]
         a = min(1.0, max(0.0, rel / 0.2))
+        if cfg.get("hook"):
+            HOOK_Y[0] = hook(img, cfg["hook"]) + 40
         if akt["z"].get("karte"):
             karte(img, akt["z"]["karte"], a)
         if akt["z"].get("marke"):
