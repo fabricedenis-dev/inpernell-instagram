@@ -57,6 +57,11 @@ def poststunde(jetzt):
 # ein Einzelbild. Reel später z. B. an einzelnen Tagen: {1: "reel", ...}
 WOCHENPLAN = {0: "karussell", 1: "karussell", 2: "karussell", 3: "karussell", 4: "karussell", 5: "karussell",
               6: "karussell"}
+# Feed-Beitrag nur an diesen Wochentagen (0 = Montag): Mo, Mi, Fr. An den anderen Tagen erscheint der Top Job
+# nur als Story (Inhaber, 17.12.2026: Das Profil soll nicht wie eine Jobbörse aussehen; die täglichen
+# Stellenanzeigen im Feed hatten kaum noch Reichweite). FORMAT oder JOB_ID von Hand erzwingen einen Feed-Beitrag.
+FEED_TAGE = {0, 2, 4}
+NUR_STORY = "nur-story"
 # Instagram erlaubt seit Dez. 2025 höchstens 5 Hashtags. Satz: Beruf, Jobs<Ort>, Region, Absicht, Marke.
 HASHTAG_ABSICHT, HASHTAG_MARKE = "#Stellenangebot", "#TopJobDesTages"
 # Region je Ort (für den Regions-Hashtag); unbekannte Orte bekommen #Schwarzwald
@@ -627,6 +632,29 @@ def story_nachholen(zeile, protokoll, jetzt, heute):
         raise RuntimeError("Story konnte nicht veröffentlicht werden (Details siehe Warnung oben).")
 
 
+def nur_story_posten(post, quelle, jetzt, heute, probe):
+    """Tage ohne Feed-Beitrag: Top Job nur als Story, dazu die „Link in der Bio“-Seite aktualisieren."""
+    print(f"Heute ({'Mo Di Mi Do Fr Sa So'.split()[jetzt.weekday()]}) kein Feed-Beitrag: Top Job nur als Story.")
+    story_rel = f"posts/{heute}-story.jpg"
+    erzeuge_story(post, os.path.join(HIER, story_rel))
+    if probe:
+        print("PROBELAUF: Story liegt im Ordner posts/. Es wurde NICHTS veröffentlicht.")
+        return
+    erzeuge_seite(post, os.path.join(HIER, "docs", "index.html"))
+    git_sichern(f"Top Job {heute}: Story", story_rel, "docs/index.html")
+    token = os.environ.get("IG_ACCESS_TOKEN", "").strip()
+    if not token:
+        raise RuntimeError("Das Secret IG_ACCESS_TOKEN fehlt (Einstellungen des Projekts > Secrets and variables > Actions).")
+    basis = f"https://raw.githubusercontent.com/{os.environ['GITHUB_REPOSITORY']}/{os.environ.get('GITHUB_REF_NAME', 'main')}/"
+    warte_auf_bild(basis + story_rel)
+    protokoll_schreiben({"datum": heute, "job_id": post.get("job_id", ""), "titel": post["titel"],
+                         "media_id": NUR_STORY, "quelle": quelle, "format": "story", "story_id": ""})
+    git_sichern(f"Top Job {heute}: nur Story", "data/protokoll.csv")
+    if not story_posten(token, basis + story_rel, heute):
+        raise RuntimeError("Story konnte nicht veröffentlicht werden (Details siehe Warnung oben).")
+    schluessel_verlaengern(token)
+
+
 def main():
     jetzt = datetime.now(ZoneInfo("Europe/Berlin"))
     heute = jetzt.strftime("%Y-%m-%d")
@@ -658,7 +686,8 @@ def main():
         token = os.environ.get("IG_ACCESS_TOKEN", "").strip()
         print(f"Heutigen Beitrag ersetzen: {alt['titel']} (Beitrags-ID {alt['media_id']}) wird gelöscht …")
         try:
-            beitrag_loeschen(token, alt["media_id"])
+            if alt["media_id"] != NUR_STORY:
+                beitrag_loeschen(token, alt["media_id"])
             print("Alter Beitrag gelöscht.")
         except Exception as e:
             if not wahr("TROTZDEM_POSTEN"):
@@ -704,6 +733,11 @@ def main():
     print(f"Stelle ({quelle}): {post['titel']} – {post.get('ort', '')}")
 
     post.setdefault("kategorie", kategorien.erkenne(post["titel"]))
+    nur_story = (mit_story and jetzt.weekday() not in FEED_TAGE and not wahr("NEU_POSTEN")
+                 and not (os.environ.get("FORMAT") or "").strip() and not os.environ.get("JOB_ID", "").strip()
+                 and not post.get("format"))
+    if nur_story:
+        return nur_story_posten(post, quelle, jetzt, heute, probe)
     fmt = (os.environ.get("FORMAT") or post.get("format") or WOCHENPLAN[jetzt.weekday()]).strip().lower()
     if fmt not in ("bild", "karussell", "reel"):
         raise RuntimeError(f"Unbekanntes Format '{fmt}' – erlaubt sind 'bild', 'karussell' und 'reel'.")

@@ -21,11 +21,13 @@ HIER = os.path.dirname(os.path.abspath(__file__))
 ORDNER = os.path.join(HIER, "data", "statistik")
 BERLIN = ZoneInfo("Europe/Berlin")
 TAGE = ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"]
-KENNZAHLEN = ["reach", "views", "likes", "comments", "saved", "shares", "ig_reels_avg_watch_time"]
+KENNZAHLEN = ["reach", "views", "likes", "comments", "saved", "shares", "ig_reels_avg_watch_time", "follows",
+              "profile_visits"]
 # Kategorie-Farben (geprüft mit dem Palette-Validator; Legende + Tabelle wegen geringem Kontrast von Grün/Gelb)
 FARBE = {"Top Job": (42, 120, 214), "Reel": (235, 104, 52), "Sketch": (27, 175, 122), "Sonstiges": (237, 161, 0)}
 # Geplante Uhrzeiten (Pünktlichkeit)
 TOPJOB_ZEIT = (18, 50)
+FEED_TAGE = {0, 2, 4}          # wie agent.FEED_TAGE (Mo, Mi, Fr); hier ohne Import, damit die Auswertung leicht bleibt
 REEL_ZEIT = {1: (7, 30), 3: (7, 30), 6: (17, 0)}
 
 
@@ -59,6 +61,12 @@ def main(rohpfad):
     jetzt = datetime.now(timezone.utc)
     heute = jetzt.astimezone(BERLIN).date()
     verlauf["follower"][heute.isoformat()] = (roh.get("profil") or {}).get("followers_count")
+    kt = roh.get("konto_tage") or {}
+    konto = verlauf.setdefault("konto", {})
+    for tag, w in (kt.get("tage") or {}).items():
+        if w:
+            konto[tag] = w
+    verlauf["konto_fehler"] = kt.get("fehler") or {}
     kat = kategorien()
     insights_fehlen = False
     neu_tag1 = set()
@@ -94,7 +102,7 @@ def pruefen(verlauf, heute, neu_tag1=()):
     gestern = heute - timedelta(days=1)
     bt = [e for e in verlauf["beitraege"].values() if e["zeit"].startswith(gestern.isoformat())]
     tj = [e for e in bt if e["art"] == "Top Job"]
-    if not tj:
+    if not tj and gestern.weekday() in FEED_TAGE:      # Di/Do/Sa/So erscheint der Top Job nur als Story
         w.append(f"{gestern:%d.%m.}: kein Top Job erschienen.")
     for e in tj:
         ist = datetime.strptime(e["zeit"], "%Y-%m-%d %H:%M")
@@ -153,6 +161,7 @@ def schreiben(verlauf, heute, insights_fehlen, warnungen, roh):
         z.append("Hinweis: Reichweite/Aufrufe/Speichern/Teilen fehlen (Berechtigung instagram_manage_insights fehlt). "
                  "Bewertung vorerst nach Likes und Kommentaren.")
     z += ["", "## Warnungen", *(f"- {w}" for w in warnungen or ["keine"]), ""]
+    z += konto_abschnitt(verlauf, alle)
     z += ["## Beiträge der letzten 14 Tage (Werte aktuell)", "",
           "| Datum | Format | Titel | Likes | Komm. | Reichw. | Aufrufe | Geteilt | Gespeich. | Sehdauer s |",
           "|---|---|---|---|---|---|---|---|---|---|"]
@@ -195,6 +204,55 @@ def schreiben(verlauf, heute, insights_fehlen, warnungen, roh):
     z.append(" · ".join(f"{t}: {statistics.mean(tage[t]):.1f}" for t in TAGE if t in tage))
     z += ["", f"Rohdaten verschlüsselt in data/statistik/daten.enc · Abruf {roh.get('abgerufen', '')}"]
     open(os.path.join(ORDNER, "zusammenfassung.md"), "w", encoding="utf-8").write("\n".join(z) + "\n")
+
+
+def _typ(w, kennzahl, *namen):
+    """Wert aus der Aufteilung nach follow_type; Instagram benennt die Gruppen je Kennzahl etwas anders."""
+    t = {k.upper(): v for k, v in (w.get(kennzahl + "_nach_typ") or {}).items()}
+    for n in namen:
+        if t.get(n) is not None:
+            return t[n]
+    return None
+
+
+def konto_abschnitt(verlauf, alle):
+    """Je Tag: neue Follower, Entfolgungen, Profilaufrufe, Reichweite bei Nicht-Followern – und was an dem Tag erschien."""
+    konto = verlauf.get("konto") or {}
+    z = ["## Follower-Bewegung je Tag (letzte 14 Tage, Tage nach UTC)", ""]
+    if not konto:
+        z += ["Noch keine Tageswerte."]
+    else:
+        z += ["| Tag | Saldo | Neu gefolgt | Entfolgt | Profilaufrufe | Reichw. gesamt | davon Nicht-Follower | Erschienen |",
+              "|---|---|---|---|---|---|---|---|"]
+        fol = verlauf.get("follower") or {}
+        for tag in sorted(konto, reverse=True)[:14]:
+            w = konto[tag]
+            neu = _typ(w, "follows_and_unfollows", "FOLLOWER", "FOLLOW", "FOLLOWS")
+            weg = _typ(w, "follows_and_unfollows", "NON_FOLLOWER", "UNFOLLOW", "UNFOLLOWS")
+            fremd = _typ(w, "reach", "NON_FOLLOWER")
+            morgen = (datetime.strptime(tag, "%Y-%m-%d") + timedelta(days=1)).strftime("%Y-%m-%d")
+            saldo = fol[morgen] - fol[tag] if fol.get(morgen) is not None and fol.get(tag) is not None else None
+            was = ", ".join(f"{e['art']} {e['zeit'][11:]}" for e in alle if e["zeit"].startswith(tag)) or "–"
+            z.append(f"| {tag[8:10]}.{tag[5:7]}. | {_f(saldo)} | {_f(neu)} | {_f(weg)} | {_f(w.get('profile_views'))} | "
+                     f"{_f(w.get('reach'))} | {_f(fremd)} | {was} |")
+        roh_typen = sorted({k for w in konto.values() for k in (w.get("follows_and_unfollows_nach_typ") or {})})
+        if roh_typen:
+            z += ["", "Gruppen laut Instagram bei Follower-Bewegung: " + ", ".join(roh_typen)]
+    for m, f in (verlauf.get("konto_fehler") or {}).items():
+        z.append(f"- Kennzahl {m} nicht lesbar: {f}")
+    z += ["", "## Profilbesuche und neue Follower je Beitrag (letzte 21 Tage)", "",
+          "| Datum | Format | Titel | Reichw. | Profilbesuche | Neue Follower |", "|---|---|---|---|---|---|"]
+    n = 0
+    for e in reversed(alle):
+        a = e["aktuell"]
+        if a.get("profile_visits") is None and a.get("follows") is None:
+            continue
+        n += 1
+        z.append(f"| {e['zeit'][8:10]}.{e['zeit'][5:7]}. | {e['art']} | {kurz(e['titel'], 38)} | {_f(a.get('reach'))} | "
+                 f"{_f(a.get('profile_visits'))} | {_f(a.get('follows'))} |")
+    if not n:
+        z.append("| – | – | Instagram liefert diese Werte für die Beiträge (noch) nicht | – | – | – |")
+    return z + [""]
 
 
 def grafik(verlauf, heute):
