@@ -979,7 +979,9 @@
     "comments": 0,
     "saved": 1,
     "shares": 0,
-    "ig_reels_avg_watch_time": null
+    "ig_reels_avg_watch_time": null,
+    "follows": null,
+    "profile_visits": null
    },
    "tag1": {
     "reach": 36,
@@ -1063,7 +1065,9 @@
     "comments": 0,
     "saved": 0,
     "shares": 0,
-    "ig_reels_avg_watch_time": null
+    "ig_reels_avg_watch_time": null,
+    "follows": 0,
+    "profile_visits": 0
    },
    "tag1": {
     "reach": 38,
@@ -1105,7 +1109,9 @@
     "comments": 0,
     "saved": 5,
     "shares": 0,
-    "ig_reels_avg_watch_time": 5479
+    "ig_reels_avg_watch_time": 5479,
+    "follows": null,
+    "profile_visits": null
    },
    "tag1": {
     "reach": 225,
@@ -1147,7 +1153,9 @@
     "comments": 0,
     "saved": 0,
     "shares": 0,
-    "ig_reels_avg_watch_time": null
+    "ig_reels_avg_watch_time": null,
+    "follows": 0,
+    "profile_visits": 1
    },
    "tag1": {
     "reach": 45,
@@ -1189,7 +1197,9 @@
     "comments": 0,
     "saved": 0,
     "shares": 0,
-    "ig_reels_avg_watch_time": null
+    "ig_reels_avg_watch_time": null,
+    "follows": 0,
+    "profile_visits": 1
    },
    "tag1": {
     "reach": 52,
@@ -1231,7 +1241,9 @@
     "comments": 0,
     "saved": 1,
     "shares": 2,
-    "ig_reels_avg_watch_time": 19908
+    "ig_reels_avg_watch_time": 19908,
+    "follows": null,
+    "profile_visits": null
    },
    "tag1": {
     "reach": 1661,
@@ -1273,7 +1285,9 @@
     "comments": 0,
     "saved": 0,
     "shares": 0,
-    "ig_reels_avg_watch_time": null
+    "ig_reels_avg_watch_time": null,
+    "follows": 0,
+    "profile_visits": 0
    },
    "tag1": {
     "reach": 31,
@@ -1310,12 +1324,14 @@
    "sonderzeit": null,
    "aktuell": {
     "reach": 272,
-    "views": 380,
+    "views": 381,
     "likes": 4,
     "comments": 0,
     "saved": 2,
     "shares": 3,
-    "ig_reels_avg_watch_time": 3338
+    "ig_reels_avg_watch_time": 3339,
+    "follows": null,
+    "profile_visits": null
    },
    "tag1": {
     "reach": 251,
@@ -1357,7 +1373,9 @@
     "comments": 0,
     "saved": 0,
     "shares": 0,
-    "ig_reels_avg_watch_time": null
+    "ig_reels_avg_watch_time": null,
+    "follows": 0,
+    "profile_visits": 2
    },
    "tag1": {
     "reach": 72,
@@ -1399,7 +1417,9 @@
     "comments": 0,
     "saved": 0,
     "shares": 0,
-    "ig_reels_avg_watch_time": null
+    "ig_reels_avg_watch_time": null,
+    "follows": 0,
+    "profile_visits": 0
    },
    "tag1": {
     "reach": 44,
@@ -1435,13 +1455,15 @@
    "titel": "Individualkundenberater (m/w/d) in Blumberg – 60.000 – 75.00",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 64,
-    "views": 165,
+    "reach": 65,
+    "views": 166,
     "likes": 2,
     "comments": 0,
     "saved": 0,
     "shares": 0,
-    "ig_reels_avg_watch_time": null
+    "ig_reels_avg_watch_time": null,
+    "follows": 0,
+    "profile_visits": 1
    },
    "tag1": {
     "reach": 36,
@@ -1483,7 +1505,9 @@
     "comments": 1,
     "saved": 4,
     "shares": 1,
-    "ig_reels_avg_watch_time": 12037
+    "ig_reels_avg_watch_time": 12037,
+    "follows": null,
+    "profile_visits": null
    },
    "tag1": {
     "reach": 368,
@@ -1525,7 +1549,9 @@
     "comments": 0,
     "saved": 0,
     "shares": 0,
-    "ig_reels_avg_watch_time": null
+    "ig_reels_avg_watch_time": null,
+    "follows": 0,
+    "profile_visits": 1
    },
    "tag1": {
     "reach": 32,
@@ -1567,7 +1593,9 @@
     "comments": 0,
     "saved": 0,
     "shares": 0,
-    "ig_reels_avg_watch_time": null
+    "ig_reels_avg_watch_time": null,
+    "follows": 0,
+    "profile_visits": 1
    },
    "tag1": {
     "reach": 33,
@@ -1609,7 +1637,9 @@
     "comments": 1,
     "saved": 4,
     "shares": 5,
-    "ig_reels_avg_watch_time": 37242
+    "ig_reels_avg_watch_time": 37242,
+    "follows": null,
+    "profile_visits": null
    },
    "tag1": {
     "reach": 2457,
@@ -1651,7 +1681,9 @@
     "comments": 0,
     "saved": 0,
     "shares": 0,
-    "ig_reels_avg_watch_time": null
+    "ig_reels_avg_watch_time": null,
+    "follows": 0,
+    "profile_visits": 1
    },
    "tag1": {
     "reach": 35,
@@ -1687,13 +1719,15 @@
    "titel": "Softwareentwickler Testsysteme und Automatisierung (m/w/d) i",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 57,
-    "views": 129,
+    "reach": 59,
+    "views": 137,
     "likes": 2,
     "comments": 0,
     "saved": 0,
     "shares": 0,
-    "ig_reels_avg_watch_time": null
+    "ig_reels_avg_watch_time": null,
+    "follows": 0,
+    "profile_visits": 1
    },
    "tag1": {
     "reach": 37,
@@ -1735,7 +1769,9 @@
     "comments": 0,
     "saved": 2,
     "shares": 19,
-    "ig_reels_avg_watch_time": 16880
+    "ig_reels_avg_watch_time": 16880,
+    "follows": null,
+    "profile_visits": null
    },
    "tag1": {
     "reach": 653,
@@ -1771,13 +1807,15 @@
    "titel": "Konstrukteur & Entwickler (m/w/d) in Tuttlingen – 65.000 – 8",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 49,
-    "views": 129,
+    "reach": 50,
+    "views": 132,
     "likes": 2,
     "comments": 0,
     "saved": 0,
     "shares": 0,
-    "ig_reels_avg_watch_time": null
+    "ig_reels_avg_watch_time": null,
+    "follows": 0,
+    "profile_visits": 0
    },
    "tag1": {
     "reach": 30,
@@ -1819,7 +1857,9 @@
     "comments": 0,
     "saved": 0,
     "shares": 1,
-    "ig_reels_avg_watch_time": null
+    "ig_reels_avg_watch_time": null,
+    "follows": 0,
+    "profile_visits": 2
    },
    "tag1": {
     "reach": 172,
@@ -1861,7 +1901,9 @@
     "comments": 0,
     "saved": 0,
     "shares": 0,
-    "ig_reels_avg_watch_time": null
+    "ig_reels_avg_watch_time": null,
+    "follows": 0,
+    "profile_visits": 0
    },
    "tag1": {
     "reach": 35,
@@ -1898,12 +1940,14 @@
    "sonderzeit": "12:00",
    "aktuell": {
     "reach": 770,
-    "views": 928,
+    "views": 929,
     "likes": 13,
     "comments": 0,
     "saved": 4,
     "shares": 5,
-    "ig_reels_avg_watch_time": 10234
+    "ig_reels_avg_watch_time": 10224,
+    "follows": null,
+    "profile_visits": null
    },
    "tag1": {
     "reach": 700,
@@ -1939,13 +1983,15 @@
    "titel": "Messtechniker (m/w/d) in Donaueschingen – 55.000 – 70.000 € ",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 44,
-    "views": 94,
+    "reach": 45,
+    "views": 95,
     "likes": 1,
     "comments": 0,
     "saved": 0,
     "shares": 0,
-    "ig_reels_avg_watch_time": null
+    "ig_reels_avg_watch_time": null,
+    "follows": 0,
+    "profile_visits": 0
    },
    "tag1": {
     "reach": 30,
@@ -1972,13 +2018,15 @@
    "titel": "Verfahrensmechaniker (m/w/d) in Schramberg – 50.000 – 58.000",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 53,
-    "views": 128,
+    "reach": 54,
+    "views": 129,
     "likes": 2,
     "comments": 0,
     "saved": 0,
     "shares": 0,
-    "ig_reels_avg_watch_time": null
+    "ig_reels_avg_watch_time": null,
+    "follows": 0,
+    "profile_visits": 0
    },
    "tag1": {
     "reach": 35,
@@ -2011,7 +2059,9 @@
     "comments": 0,
     "saved": 0,
     "shares": 0,
-    "ig_reels_avg_watch_time": null
+    "ig_reels_avg_watch_time": null,
+    "follows": 0,
+    "profile_visits": 0
    },
    "tag1": {
     "reach": 34,
@@ -2038,13 +2088,15 @@
    "titel": "Wenn die Stellenanzeige zu gut klingt 👀",
    "sonderzeit": "11:00",
    "aktuell": {
-    "reach": 1495,
-    "views": 1783,
+    "reach": 1497,
+    "views": 1786,
     "likes": 31,
     "comments": 0,
     "saved": 3,
     "shares": 1,
-    "ig_reels_avg_watch_time": 14281
+    "ig_reels_avg_watch_time": 14257,
+    "follows": null,
+    "profile_visits": null
    },
    "tag1": {
     "reach": 1448,
@@ -2072,12 +2124,14 @@
    "sonderzeit": null,
    "aktuell": {
     "reach": 37,
-    "views": 101,
+    "views": 102,
     "likes": 2,
     "comments": 0,
     "saved": 0,
     "shares": 0,
-    "ig_reels_avg_watch_time": null
+    "ig_reels_avg_watch_time": null,
+    "follows": 0,
+    "profile_visits": 0
    },
    "tag1": {
     "reach": 34,
@@ -2104,13 +2158,26 @@
    "titel": "Privatkundenberater (m/w/d) in Villingen-Schwenningen – 50.0",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 42,
-    "views": 118,
+    "reach": 44,
+    "views": 125,
     "likes": 2,
     "comments": 0,
     "saved": 0,
     "shares": 0,
-    "ig_reels_avg_watch_time": null
+    "ig_reels_avg_watch_time": null,
+    "follows": 0,
+    "profile_visits": 0
+   },
+   "tag1": {
+    "reach": 44,
+    "views": 125,
+    "likes": 2,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "ig_reels_avg_watch_time": null,
+    "follows": 0,
+    "profile_visits": 0
    }
   },
   "18168138589450807": {
@@ -2119,13 +2186,32 @@
    "titel": "Wenn dein Opa fragt, was du beruflich machst 👴",
    "sonderzeit": "12:00",
    "aktuell": {
-    "reach": 265,
-    "views": 307,
-    "likes": 2,
+    "reach": 542,
+    "views": 645,
+    "likes": 4,
     "comments": 0,
     "saved": 2,
     "shares": 0,
-    "ig_reels_avg_watch_time": 13846
+    "ig_reels_avg_watch_time": 16226,
+    "follows": null,
+    "profile_visits": null
+   }
+  },
+  "17997896238059197": {
+   "zeit": "2026-12-16 18:57",
+   "art": "Top Job",
+   "titel": "Privatkundenberater (m/w/d) in Blumberg – 50.000 – 75.000 € ",
+   "sonderzeit": null,
+   "aktuell": {
+    "reach": 32,
+    "views": 78,
+    "likes": 0,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "ig_reels_avg_watch_time": null,
+    "follows": 0,
+    "profile_visits": 0
    }
   }
  },
@@ -2151,6 +2237,112 @@
   "2026-12-12": 934,
   "2026-12-13": 933,
   "2026-12-14": 933,
-  "2026-12-16": 930
- }
+  "2026-12-16": 930,
+  "2026-12-17": 930
+ },
+ "konto": {
+  "2026-12-16": {
+   "follows_and_unfollows": null,
+   "follows_and_unfollows_nach_typ": {},
+   "reach": 657,
+   "reach_nach_typ": {
+    "NON_FOLLOWER": 500,
+    "FOLLOWER": 167
+   },
+   "profile_views": 4,
+   "views": 1006,
+   "accounts_engaged": 4
+  },
+  "2026-12-15": {
+   "follows_and_unfollows": null,
+   "follows_and_unfollows_nach_typ": {
+    "FOLLOWER": 0,
+    "NON_FOLLOWER": 1
+   },
+   "reach": 156,
+   "reach_nach_typ": {
+    "FOLLOWER": 144,
+    "NON_FOLLOWER": 12
+   },
+   "profile_views": 4,
+   "views": 341,
+   "accounts_engaged": 2
+  },
+  "2026-12-14": {
+   "follows_and_unfollows": null,
+   "follows_and_unfollows_nach_typ": {
+    "FOLLOWER": 0,
+    "NON_FOLLOWER": 1
+   },
+   "reach": 94,
+   "reach_nach_typ": {
+    "NON_FOLLOWER": 21,
+    "FOLLOWER": 73
+   },
+   "profile_views": 10,
+   "views": 197,
+   "accounts_engaged": 0
+  },
+  "2026-12-13": {
+   "follows_and_unfollows": null,
+   "follows_and_unfollows_nach_typ": {
+    "FOLLOWER": 0,
+    "NON_FOLLOWER": 1
+   },
+   "reach": 171,
+   "reach_nach_typ": {
+    "FOLLOWER": 155,
+    "NON_FOLLOWER": 16
+   },
+   "profile_views": 4,
+   "views": 408,
+   "accounts_engaged": 2
+  },
+  "2026-12-12": {
+   "follows_and_unfollows": null,
+   "follows_and_unfollows_nach_typ": {
+    "FOLLOWER": 0,
+    "NON_FOLLOWER": 1
+   },
+   "reach": 1472,
+   "reach_nach_typ": {
+    "NON_FOLLOWER": 1339,
+    "FOLLOWER": 138
+   },
+   "profile_views": 6,
+   "views": 2032,
+   "accounts_engaged": 35
+  },
+  "2026-12-11": {
+   "follows_and_unfollows": null,
+   "follows_and_unfollows_nach_typ": {
+    "FOLLOWER": 0,
+    "NON_FOLLOWER": 0
+   },
+   "reach": 163,
+   "reach_nach_typ": {
+    "NON_FOLLOWER": 10,
+    "FOLLOWER": 153
+   },
+   "profile_views": 5,
+   "views": 321,
+   "accounts_engaged": 3
+  },
+  "2026-12-10": {
+   "follows_and_unfollows": null,
+   "follows_and_unfollows_nach_typ": {
+    "FOLLOWER": 0,
+    "NON_FOLLOWER": 0
+   },
+   "reach": 166,
+   "reach_nach_typ": {
+    "NON_FOLLOWER": 40,
+    "FOLLOWER": 126
+   },
+   "profile_views": 3,
+   "views": 307,
+   "accounts_engaged": 1
+  }
+ },
+ "konto_fehler": {}
 }
