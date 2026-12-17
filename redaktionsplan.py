@@ -101,6 +101,13 @@ def eintraege(start, tage):
         else:
             e["punkte"].append({"art": "job", "zeit": "18:50", "titel": "Stelle wird um 16:07 ausgewählt",
                                 "status": "geplant"})
+        for p in e["punkte"]:                 # Feed-Beitrag nur Mo/Mi/Fr, sonst erscheint der Top Job nur als Story
+            if p["art"] == "job":
+                if iso in posts:
+                    feed = posts[iso]["media_id"] != "nur-story"
+                else:
+                    feed = tag.weekday() in {0, 2, 4} or (os.path.exists(ov) and "format" in json.load(open(ov, encoding="utf-8")))
+                p["art"] = "job" if feed else "story"
         e["punkte"].sort(key=lambda p: p["zeit"])
         plan.append(e)
     return plan
@@ -143,8 +150,8 @@ def zeichne(plan, heute, ziel=ZIEL):
         py = y + 20
         for p in e["punkte"]:
             x0 = 210
-            farbe = {"reel": ORANGE, "offen": ORANGE, "job": (70, 150, 230), "aufgabe": GRAU}[p["art"]]
-            label = {"reel": "REEL", "offen": "REEL", "job": "TOP JOB + STORY", "aufgabe": "CLAUDE-AUFGABE"}[p["art"]]
+            farbe = {"reel": ORANGE, "offen": ORANGE, "job": (70, 150, 230), "story": (70, 150, 230), "aufgabe": GRAU}[p["art"]]
+            label = {"reel": "REEL", "offen": "REEL", "job": "TOP JOB + STORY", "story": "TOP JOB NUR ALS STORY", "aufgabe": "CLAUDE-AUFGABE"}[p["art"]]
             if p["art"] == "reel":
                 th = _vorschau(p["reel"]).resize((96, 170), Image.LANCZOS)
                 img.paste(th, (x0, py))
@@ -167,7 +174,7 @@ def zeichne(plan, heute, ziel=ZIEL):
             py += 196 if p["art"] == "reel" else 128
         y += h
     d.text((60, H - 70), f"Stand: {datetime.now(ZoneInfo('Europe/Berlin')):%d.%m.%Y %H:%M} Uhr · Reels Di/Do 07:30, "
-                         "So 17:00 · Top Job täglich 18:50", font=font("t400", 24), fill=GRAU)
+                         "So 17:00 · Top Job 18:50: Mo/Mi/Fr Beitrag + Story, sonst nur Story", font=font("t400", 24), fill=GRAU)
     os.makedirs(os.path.dirname(ziel), exist_ok=True)
     img.save(ziel, optimize=True)
     return ziel
