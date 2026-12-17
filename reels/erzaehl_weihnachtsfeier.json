@@ -80,8 +80,8 @@
    "fahrt": "rechts",
    "zeilen": [
     {
-     "sprich": "Bringt Lisa ihren Mann mit, zählt sein Schnitzel zu Lisas hundertzehn Euro.",
-     "text": "Bringt Lisa ihren Mann mit, zählt sein Schnitzel zu Lisas 110 Euro.",
+     "sprich": "Lisa bringt ihren Mann mit. Dann zählt sein Schnitzel zu Lisas hundertzehn Euro.",
+     "text": "Lisa bringt ihren Mann mit. Dann zählt sein Schnitzel zu Lisas 110 Euro.",
      "marke": "BEGLEITUNG ZÄHLT MIT"
     }
    ]
@@ -115,7 +115,7 @@
      }
     },
     {
-     "sprich": "Jetzt liegt jeder über der Grenze. Der Rest gilt als Arbeitslohn.",
+     "sprich": "Jetzt liegt jeder über der Grenze. Der Rest ist Arbeitslohn.",
      "marke": "ÜBER 110 €: ARBEITSLOHN"
     }
    ]
@@ -132,7 +132,7 @@
      "marke": "VORSTEUER: KOMPLETT WEG"
     },
     {
-     "sprich": "[dry] Drei Kollegen krank, Steuer höher. Mega."
+     "sprich": "[dry] Drei Kollegen krank, und du zahlst mehr Steuern. Mega."
     }
    ]
   },
