@@ -1,0 +1,166 @@
+{
+ "stimme": "87AwpS6yC86wa2WglbsK",
+ "musik": "assets/musik/sneaky_snitch_kevin_macleod.mp3",
+ "szenen": [
+  {
+   "bild": "assets/sketche/sa_lohnzettel.png",
+   "fahrt": "rein",
+   "zeilen": [
+    {
+     "sprich": "[calm] Zweitausendsiebenundzwanzig. Die Sozialabgaben.",
+     "text": "2027. Die Sozialabgaben."
+    },
+    {
+     "sprich": "In die Krankenkasse zahlst du nur bis zu einer Grenze. Darüber ist dein Gehalt frei."
+    },
+    {
+     "sprich": "Diese Grenze steigt um knapp zehn Prozent.",
+     "text": "Diese Grenze steigt um knapp 10 Prozent.",
+     "karte": {
+      "titel": "Grenze Krankenkasse",
+      "zeilen": [
+       "2026: 5.812,50 €",
+       "!2027: 6.375 €"
+      ]
+     }
+    },
+    {
+     "sprich": "Die Löhne stiegen nur um gut vier Prozent.",
+     "text": "Die Löhne stiegen nur um gut 4 Prozent.",
+     "karte": {
+      "titel": "Grenze Krankenkasse",
+      "zeilen": [
+       "2026: 5.812,50 €",
+       "!2027: 6.375 €",
+       "Lohnplus: 4,38 %"
+      ]
+     }
+    },
+    {
+     "sprich": "Den Rest hat der Bundestag einfach obendrauf gelegt.",
+     "marke": "+ 3.600 € PER GESETZ"
+    }
+   ]
+  },
+  {
+   "bild": "assets/sketche/sa_geldbeutel.png",
+   "fahrt": "rein",
+   "zeilen": [
+    {
+     "sprich": "Du hast keine Kinder? Dann zahlst du bei der Pflege einen Zuschlag."
+    },
+    {
+     "sprich": "Der steigt von null Komma sechs auf null Komma neun Prozent.",
+     "text": "Der steigt von 0,6 auf 0,9 Prozent.",
+     "marke": "KINDERLOS: 0,9 % STATT 0,6 %"
+    },
+    {
+     "sprich": "Der Bundestag hat es schon beschlossen."
+    }
+   ]
+  },
+  {
+   "bild": "assets/sketche/sa_wartezimmer.png",
+   "fahrt": "rechts",
+   "zeilen": [
+    {
+     "sprich": "Befreit sind nur zwei Gruppen."
+    },
+    {
+     "sprich": "Wer vor neunzehnhundertvierzig geboren ist.",
+     "text": "Wer vor 1940 geboren ist.",
+     "karte": {
+      "titel": "Kein Zuschlag",
+      "zeilen": [
+       "geboren vor 1940"
+      ]
+     }
+    },
+    {
+     "sprich": "Und Zivildienstleistende.",
+     "karte": {
+      "titel": "Kein Zuschlag",
+      "zeilen": [
+       "geboren vor 1940",
+       "!Zivildienstleistende"
+      ]
+     }
+    },
+    {
+     "sprich": "Der Zivildienst ist seit zweitausendelf ausgesetzt.",
+     "text": "Der Zivildienst ist seit 2011 ausgesetzt.",
+     "marke": "ZIVILDIENST: SEIT 2011 AUSGESETZT"
+    }
+   ]
+  },
+  {
+   "bild": "assets/sketche/sa_geldbeutel.png",
+   "fahrt": "raus",
+   "zeilen": [
+    {
+     "sprich": "Kinder senken den Beitrag. Aber nur bis zum fünften Kind."
+    },
+    {
+     "sprich": "Und nur, bis es fünfundzwanzig ist.",
+     "text": "Und nur, bis es 25 ist.",
+     "marke": "6. KIND: SPART NICHTS"
+    }
+   ]
+  },
+  {
+   "bild": "assets/sketche/sa_buero.png",
+   "fahrt": "rein",
+   "zeilen": [
+    {
+     "sprich": "Du hast einen Minijobber?"
+    },
+    {
+     "sprich": "Die Pauschale für die Krankenkasse steigt von dreizehn auf siebzehneinhalb Prozent.",
+     "text": "Die Pauschale für die Krankenkasse steigt von 13 auf 17,5 Prozent.",
+     "karte": {
+      "titel": "Minijob, Krankenkasse",
+      "zeilen": [
+       "2026: 13 %",
+       "!2027: 17,5 %"
+      ]
+     }
+    },
+    {
+     "sprich": "Eigenen Versicherungsschutz bekommt er dafür trotzdem nicht.",
+     "marke": "SCHUTZ: KEINER"
+    },
+    {
+     "sprich": "Und in Sachsen zahlst du bei der Pflege einen Prozentpunkt mehr. Weil Sachsen den Buß- und Bettag behalten hat.",
+     "marke": "SACHSEN: + 1 %-PUNKT"
+    }
+   ]
+  },
+  {
+   "bild": "assets/sketche/sa_lohnzettel.png",
+   "fahrt": "raus",
+   "zeilen": [
+    {
+     "sprich": "Immerhin: Im Sozialrecht hat ein Monat dreißig Tage.",
+     "text": "Immerhin: Im Sozialrecht hat ein Monat 30 Tage."
+    },
+    {
+     "sprich": "Und ein Jahr hat dreihundertsechzig Tage.",
+     "text": "Und ein Jahr hat 360 Tage.",
+     "marke": "1 JAHR = 360 TAGE",
+     "farbe": "gelb"
+    },
+    {
+     "sprich": "[dry] Fünf Tage im Jahr schenkt dir der Staat also. Nur nicht beim Bezahlen.",
+     "text": "Fünf Tage im Jahr schenkt dir der Staat also. Nur nicht beim Bezahlen.",
+     "nach": 0.4
+    }
+   ]
+  }
+ ],
+ "abspann": [
+  "Mehr Netto fängt beim Job an.",
+  "Wir finden den passenden für dich.",
+  "Direktvermittlung aus der Region."
+ ],
+ "quellen": "Sozialversicherungsrechengrößen-Verordnung 2027 (BR-Drs. 576/26); § 223 Abs. 2 und 4 SGB V, § 249b SGB V in der Fassung des GKV-Beitragssatzstabilisierungsgesetzes (BGBl. 2026 I Nr. 228); § 55 Abs. 3, § 58 Abs. 3 SGB XI; Pflegeneuordnungsgesetz, Bundestagsbeschluss 11.12.2026 (BR-Drs. 727/26, Bundesrat am 18.12.2026); § 341 Abs. 3 SGB III; Minijob-Zentrale. Abgerufen am 17.12.2026."
+}

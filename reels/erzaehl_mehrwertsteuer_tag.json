@@ -1,0 +1,242 @@
+{
+ "stimme": "87AwpS6yC86wa2WglbsK",
+ "musik": "assets/musik/quirky_dog_kevin_macleod.mp3",
+ "szenen": [
+  {
+   "bild": "assets/sketche/mw_kueche.png",
+   "fahrt": "rein",
+   "zeilen": [
+    {
+     "sprich": "[calm] Ein ganz normaler Tag in der Mehrwertsteuer."
+    },
+    {
+     "sprich": "Morgens kaufst du Kaffeebohnen. Sieben Prozent.",
+     "text": "Morgens kaufst du Kaffeebohnen. 7 Prozent.",
+     "karte": {
+      "titel": "Kaffee",
+      "zeilen": [
+       "Bohnen: 7 %"
+      ]
+     }
+    },
+    {
+     "sprich": "Derselbe Kaffee fertig im Becher: neunzehn Prozent.",
+     "text": "Derselbe Kaffee fertig im Becher: 19 Prozent.",
+     "karte": {
+      "titel": "Kaffee",
+      "zeilen": [
+       "Bohnen: 7 %",
+       "!im Becher: 19 %"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "bild": "assets/sketche/mw_cafe.png",
+   "fahrt": "rechts",
+   "zeilen": [
+    {
+     "sprich": "Also Latte Macchiato. Drei Viertel Milch? Dann wieder sieben Prozent.",
+     "text": "Also Latte Macchiato. Drei Viertel Milch? Dann wieder 7 Prozent.",
+     "marke": "LATTE TO GO: 7 %",
+     "farbe": "gruen"
+    },
+    {
+     "sprich": "Aber nur zum Mitnehmen."
+    },
+    {
+     "sprich": "Setzt du dich hin, gilt derselbe Becher als Getränk vor Ort.",
+     "marke": "LATTE IM CAFÉ: 19 %"
+    }
+   ]
+  },
+  {
+   "bild": "assets/sketche/mw_supermarkt.png",
+   "fahrt": "rein",
+   "zeilen": [
+    {
+     "sprich": "Kuhmilch: sieben Prozent.",
+     "text": "Kuhmilch: 7 Prozent.",
+     "karte": {
+      "titel": "Milchregal",
+      "zeilen": [
+       "Kuhmilch: 7 %"
+      ]
+     }
+    },
+    {
+     "sprich": "Haferdrink: neunzehn.",
+     "text": "Haferdrink: 19.",
+     "karte": {
+      "titel": "Milchregal",
+      "zeilen": [
+       "Kuhmilch: 7 %",
+       "!Haferdrink: 19 %"
+      ]
+     }
+    },
+    {
+     "sprich": "Der Hafer selbst: wieder sieben.",
+     "text": "Der Hafer selbst: wieder 7.",
+     "karte": {
+      "titel": "Milchregal",
+      "zeilen": [
+       "Kuhmilch: 7 %",
+       "!Haferdrink: 19 %",
+       "Hafer: 7 %"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "bild": "assets/sketche/mw_wasser.png",
+   "fahrt": "rein",
+   "zeilen": [
+    {
+     "sprich": "Wasser aus der Leitung: sieben Prozent.",
+     "text": "Wasser aus der Leitung: 7 Prozent.",
+     "karte": {
+      "titel": "Wasser",
+      "zeilen": [
+       "Leitung: 7 %"
+      ]
+     }
+    },
+    {
+     "sprich": "Aus der Flasche: neunzehn.",
+     "text": "Aus der Flasche: 19.",
+     "karte": {
+      "titel": "Wasser",
+      "zeilen": [
+       "Leitung: 7 %",
+       "!Flasche: 19 %"
+      ]
+     }
+    },
+    {
+     "sprich": "Eis und Schnee: ausdrücklich nicht ermäßigt.",
+     "marke": "EIS UND SCHNEE: 19 %"
+    }
+   ]
+  },
+  {
+   "bild": "assets/sketche/mw_restaurant.png",
+   "fahrt": "rein",
+   "zeilen": [
+    {
+     "sprich": "Mittags gibt es Schnitzel. Sieben Prozent.",
+     "text": "Mittags gibt es Schnitzel. 7 Prozent.",
+     "karte": {
+      "titel": "Restaurant",
+      "zeilen": [
+       "Schnitzel: 7 %"
+      ]
+     }
+    },
+    {
+     "sprich": "Das Bier dazu: neunzehn.",
+     "text": "Das Bier dazu: 19.",
+     "karte": {
+      "titel": "Restaurant",
+      "zeilen": [
+       "Schnitzel: 7 %",
+       "!Bier: 19 %"
+      ]
+     }
+    },
+    {
+     "sprich": "Und das Leitungswasser? Im Restaurant auch neunzehn.",
+     "text": "Und das Leitungswasser? Im Restaurant auch 19.",
+     "karte": {
+      "titel": "Restaurant",
+      "zeilen": [
+       "Schnitzel: 7 %",
+       "!Bier: 19 %",
+       "!Leitungswasser: 19 %"
+      ]
+     }
+    },
+    {
+     "sprich": "Garnelen: sieben. Hummer: neunzehn.",
+     "text": "Garnelen: 7. Hummer: 19.",
+     "marke": "HUMMER: 19 %"
+    }
+   ]
+  },
+  {
+   "bild": "assets/sketche/mw_bauernhof.png",
+   "fahrt": "rechts",
+   "zeilen": [
+    {
+     "sprich": "Am Abend kaufst du dir ein Tier."
+    },
+    {
+     "sprich": "Ein Pferd: neunzehn Prozent.",
+     "text": "Ein Pferd: 19 Prozent.",
+     "karte": {
+      "titel": "Bauernhof",
+      "zeilen": [
+       "!Pferd: 19 %"
+      ]
+     }
+    },
+    {
+     "sprich": "Ein Esel: neunzehn.",
+     "text": "Ein Esel: 19.",
+     "karte": {
+      "titel": "Bauernhof",
+      "zeilen": [
+       "!Pferd: 19 %",
+       "!Esel: 19 %"
+      ]
+     }
+    },
+    {
+     "sprich": "Ihr Kind, das Maultier: sieben.",
+     "text": "Ihr Kind, das Maultier: 7.",
+     "karte": {
+      "titel": "Bauernhof",
+      "zeilen": [
+       "!Pferd: 19 %",
+       "!Esel: 19 %",
+       "Maultier: 7 %"
+      ]
+     }
+    },
+    {
+     "sprich": "[dry] Die Eltern sind Luxus. Das Kind ist Grundbedarf."
+    }
+   ]
+  },
+  {
+   "bild": "assets/sketche/mw_blumen.png",
+   "fahrt": "raus",
+   "zeilen": [
+    {
+     "sprich": "Und den Tag trägst du in deinen Kalender ein. Neunzehn Prozent.",
+     "text": "Und den Tag trägst du in deinen Kalender ein. 19 Prozent.",
+     "marke": "KALENDER: 19 %"
+    },
+    {
+     "sprich": "Das Telefonbuch daneben: sieben.",
+     "text": "Das Telefonbuch daneben: 7.",
+     "marke": "TELEFONBUCH: 7 %",
+     "farbe": "gruen"
+    },
+    {
+     "sprich": "[dry] Wer das versteht, zahlt nur sieben Prozent.",
+     "text": "Wer das versteht, zahlt nur 7 Prozent.",
+     "nach": 0.4
+    }
+   ]
+  }
+ ],
+ "abspann": [
+  "Bei uns zählt nur eins:",
+  "der passende Job für dich.",
+  "Direktvermittlung aus der Region."
+ ],
+ "quellen": "§ 12 Abs. 1, Abs. 2 Nr. 1 und Nr. 15 UStG mit Anlage 2 Nr. 1, 3, 4, 12, 13, 34, 35, 49 (gesetze-im-internet.de); BMF-Schreiben vom 05.08.2004 (BStBl I 2004, 638) zu Anlage 2, u. a. Eis und Schnee, Kalender, Pflanzendrinks; BFH V R 49/04; BMF-Schreiben vom 22.12.2025 (7 % auf Speisen ab 2026). Latte to go 7 % nur bei mindestens 75 % Milch. Abgerufen am 17.12.2026."
+}
