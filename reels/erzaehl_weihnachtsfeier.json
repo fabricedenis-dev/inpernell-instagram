@@ -1,0 +1,182 @@
+{
+ "stimme": "87AwpS6yC86wa2WglbsK",
+ "musik": "assets/musik/wallpaper_kevin_macleod.mp3",
+ "szenen": [
+  {
+   "bild": "assets/sketche/wf_buero.png",
+   "fahrt": "rein",
+   "zeilen": [
+    {
+     "sprich": "[calm] Dein Team hat das ganze Jahr geschuftet. Also lädst du alle zur Weihnachtsfeier ein."
+    }
+   ]
+  },
+  {
+   "bild": "assets/sketche/wf_restaurant.png",
+   "fahrt": "rein",
+   "zeilen": [
+    {
+     "sprich": "Bis hundertzehn Euro pro Kopf ist das steuerfrei.",
+     "text": "Bis 110 Euro pro Kopf ist das steuerfrei.",
+     "marke": "110 € PRO KOPF: STEUERFREI",
+     "farbe": "gruen"
+    },
+    {
+     "sprich": "Doch in die hundertzehn Euro zählt alles rein.",
+     "text": "Doch in die 110 Euro zählt alles rein."
+    }
+   ]
+  },
+  {
+   "bild": "assets/sketche/wf_rechnung.png",
+   "fahrt": "rein",
+   "zeilen": [
+    {
+     "sprich": "Das Essen.",
+     "karte": {
+      "titel": "Zählt mit",
+      "zeilen": [
+       "Essen und Getränke"
+      ]
+     }
+    },
+    {
+     "sprich": "Die Raummiete.",
+     "karte": {
+      "titel": "Zählt mit",
+      "zeilen": [
+       "Essen und Getränke",
+       "!Raummiete"
+      ]
+     }
+    },
+    {
+     "sprich": "Der DJ.",
+     "karte": {
+      "titel": "Zählt mit",
+      "zeilen": [
+       "Essen und Getränke",
+       "!Raummiete",
+       "!Musik"
+      ]
+     }
+    },
+    {
+     "sprich": "Und die Mehrwertsteuer obendrauf.",
+     "karte": {
+      "titel": "Zählt mit",
+      "zeilen": [
+       "Essen und Getränke",
+       "!Raummiete",
+       "!Musik",
+       "!Mehrwertsteuer"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "bild": "assets/sketche/wf_restaurant.png",
+   "fahrt": "rechts",
+   "zeilen": [
+    {
+     "sprich": "Bringt Lisa ihren Mann mit, zählt sein Schnitzel zu Lisas hundertzehn Euro.",
+     "text": "Bringt Lisa ihren Mann mit, zählt sein Schnitzel zu Lisas 110 Euro.",
+     "marke": "BEGLEITUNG ZÄHLT MIT"
+    }
+   ]
+  },
+  {
+   "bild": "assets/sketche/wf_leere_stuehle.png",
+   "fahrt": "rein",
+   "zeilen": [
+    {
+     "sprich": "[resigned] Na gut. Du planst mit zwanzig Leuten. Hundert Euro pro Kopf. Passt.",
+     "text": "Na gut. Du planst mit 20 Leuten. 100 Euro pro Kopf. Passt.",
+     "karte": {
+      "titel": "Geplant",
+      "zeilen": [
+       "2.000 € : 20 Leute",
+       "= 100 € pro Kopf"
+      ]
+     }
+    },
+    {
+     "sprich": "Doch drei werden krank."
+    },
+    {
+     "sprich": "Und geteilt wird durch die, die wirklich da sind.",
+     "karte": {
+      "titel": "Am Abend",
+      "zeilen": [
+       "2.000 € : 17 Leute",
+       "!= 117,65 € pro Kopf"
+      ]
+     }
+    },
+    {
+     "sprich": "Jetzt liegt jeder über der Grenze. Der Rest gilt als Arbeitslohn.",
+     "marke": "ÜBER 110 €: ARBEITSLOHN"
+    }
+   ]
+  },
+  {
+   "bild": "assets/sketche/wf_rechnung.png",
+   "fahrt": "raus",
+   "zeilen": [
+    {
+     "sprich": "Und bei der Umsatzsteuer?"
+    },
+    {
+     "sprich": "Da kippt wegen der paar Euro gleich der ganze Vorsteuerabzug.",
+     "marke": "VORSTEUER: KOMPLETT WEG"
+    },
+    {
+     "sprich": "[dry] Drei Kollegen krank, Steuer höher. Mega."
+    }
+   ]
+  },
+  {
+   "bild": "assets/sketche/wf_geschenk.png",
+   "fahrt": "rein",
+   "zeilen": [
+    {
+     "sprich": "Dann eben nur ein Geschenk für jeden."
+    },
+    {
+     "sprich": "Fünfzig Euro im Monat sind steuerfrei.",
+     "text": "50 Euro im Monat sind steuerfrei.",
+     "marke": "BIS 50 €: STEUERFREI",
+     "farbe": "gruen"
+    },
+    {
+     "sprich": "Kostet es fünfzig Euro und einen Cent, wird alles steuerpflichtig. Nicht nur der Cent.",
+     "text": "Kostet es 50 Euro und einen Cent, wird alles steuerpflichtig. Nicht nur der Cent.",
+     "marke": "50,01 €: ALLES STEUERPFLICHTIG"
+    }
+   ]
+  },
+  {
+   "bild": "assets/sketche/wf_nacht.png",
+   "fahrt": "raus",
+   "zeilen": [
+    {
+     "sprich": "Jetzt hast du zwar gefeiert."
+    },
+    {
+     "sprich": "Aber nächstes Jahr zählst du vor dem Nachtisch durch."
+    },
+    {
+     "sprich": "[dry] Frohe Weihnachten. Du bist in Deutschland.",
+     "nach": 0.4
+    }
+   ]
+  }
+ ],
+ "abspann": [
+  "Gute Leute sind jede Feier wert.",
+  "Wir finden sie für dich.",
+  "Direktvermittlung aus der Region."
+ ],
+ "quellen": "§ 19 Abs. 1 Satz 1 Nr. 1a EStG; § 8 Abs. 2 Satz 11 EStG; § 40 Abs. 2 EStG (gesetze-im-internet.de); BFH, Urteil vom 29.04.2021, VI R 31/18 (Aufteilung auf die Anwesenden); BFH, Urteil vom 10.05.2023, V R 16/21 (Vorsteuer). Rechenbeispiel mit festen Gesamtkosten von 2.000 €. Abgerufen am 17.12.2026."
+}

@@ -1,0 +1,185 @@
+{
+ "stimme": "87AwpS6yC86wa2WglbsK",
+ "musik": "assets/musik/investigations_kevin_macleod.mp3",
+ "szenen": [
+  {
+   "bild": "assets/sketche/ma_werkstatt_aussen.png",
+   "fahrt": "rein",
+   "zeilen": [
+    {
+     "sprich": "[calm] Deine Schreinerei läuft. So gut, dass du es allein nicht mehr schaffst."
+    }
+   ]
+  },
+  {
+   "bild": "assets/sketche/ma_werkstatt_innen.png",
+   "fahrt": "rechts",
+   "zeilen": [
+    {
+     "sprich": "Also stellst du Tim ein. Für dreitausend Euro brutto.",
+     "text": "Also stellst du Tim ein. Für 3.000 Euro brutto.",
+     "marke": "3.000 € BRUTTO",
+     "farbe": "gelb"
+    },
+    {
+     "sprich": "Doch bevor Tim das erste Brett sägt, wollen vier Stellen von dir hören."
+    }
+   ]
+  },
+  {
+   "bild": "assets/sketche/ma_schreibtisch.png",
+   "fahrt": "rein",
+   "zeilen": [
+    {
+     "sprich": "Die Arbeitsagentur. Du brauchst eine Betriebsnummer.",
+     "karte": {
+      "titel": "Vor dem ersten Arbeitstag",
+      "zeilen": [
+       "Arbeitsagentur: Betriebsnummer"
+      ]
+     }
+    },
+    {
+     "sprich": "Die Krankenkasse. Du meldest Tim an.",
+     "karte": {
+      "titel": "Vor dem ersten Arbeitstag",
+      "zeilen": [
+       "Arbeitsagentur: Betriebsnummer",
+       "Krankenkasse: Anmeldung"
+      ]
+     }
+    },
+    {
+     "sprich": "Das Finanzamt. Du meldest die Lohnsteuer an.",
+     "karte": {
+      "titel": "Vor dem ersten Arbeitstag",
+      "zeilen": [
+       "Arbeitsagentur: Betriebsnummer",
+       "Krankenkasse: Anmeldung",
+       "Finanzamt: Lohnsteuer"
+      ]
+     }
+    },
+    {
+     "sprich": "Und die Berufsgenossenschaft. Den Beitrag zahlst du allein.",
+     "karte": {
+      "titel": "Vor dem ersten Arbeitstag",
+      "zeilen": [
+       "Arbeitsagentur: Betriebsnummer",
+       "Krankenkasse: Anmeldung",
+       "Finanzamt: Lohnsteuer",
+       "!Berufsgenossenschaft"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "bild": "assets/sketche/ma_ordner.png",
+   "fahrt": "rein",
+   "zeilen": [
+    {
+     "sprich": "[resigned] Na gut. Dann kommen die Abgaben."
+    },
+    {
+     "sprich": "Auf Tims Brutto zahlst du obendrauf: Rente, Krankenkasse, Pflege und Arbeitslosenversicherung.",
+     "karte": {
+      "titel": "Dein Anteil 2026",
+      "zeilen": [
+       "Rente: 9,3 %",
+       "Krankenkasse: 7,3 % + Zusatz ø 1,45 %",
+       "Pflege: 1,8 %",
+       "Arbeitslosenversicherung: 1,3 %"
+      ]
+     }
+    },
+    {
+     "sprich": "Macht rund einundzwanzig Prozent.",
+     "text": "Macht rund 21 Prozent.",
+     "marke": "+ 21 % OBENDRAUF"
+    },
+    {
+     "sprich": "Tim kostet dich also nicht dreitausend Euro, sondern gut dreitausendsechshundert.",
+     "text": "Tim kostet dich also nicht 3.000 Euro, sondern gut 3.600.",
+     "karte": {
+      "titel": "Tim im Monat",
+      "zeilen": [
+       "Brutto: 3.000 €",
+       "!+ dein Anteil: 634,50 €",
+       "!= 3.634,50 €"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "bild": "assets/sketche/ma_briefkasten.png",
+   "fahrt": "rein",
+   "zeilen": [
+    {
+     "sprich": "Fast geschafft. Es fehlen noch drei Umlagen."
+    },
+    {
+     "sprich": "Die erste, falls Tim krank wird.",
+     "marke": "UMLAGE U1"
+    },
+    {
+     "sprich": "Die zweite für den Mutterschutz. Ja. Auch für Tim.",
+     "marke": "UMLAGE U2: MUTTERSCHUTZ"
+    },
+    {
+     "sprich": "Und die dritte, falls du pleitegehst.",
+     "marke": "INSOLVENZGELDUMLAGE"
+    },
+    {
+     "sprich": "[dry] Du zahlst also vorab für deine eigene Pleite. Mega."
+    }
+   ]
+  },
+  {
+   "bild": "assets/sketche/ma_kalender.png",
+   "fahrt": "rein",
+   "zeilen": [
+    {
+     "sprich": "Und wann ist das alles fällig?"
+    },
+    {
+     "sprich": "Am drittletzten Bankarbeitstag des laufenden Monats.",
+     "karte": {
+      "titel": "Sozialabgaben fällig",
+      "zeilen": [
+       "drittletzter Bankarbeitstag",
+       "!des laufenden Monats"
+      ]
+     }
+    },
+    {
+     "sprich": "Also bevor der Monat vorbei ist. Du schätzt einfach, was Tim verdienen wird.",
+     "marke": "ZAHLEN NACH SCHÄTZUNG"
+    }
+   ]
+  },
+  {
+   "bild": "assets/sketche/ma_abend.png",
+   "fahrt": "raus",
+   "zeilen": [
+    {
+     "sprich": "Jetzt hast du zwar einen Mitarbeiter."
+    },
+    {
+     "sprich": "Aber abends sitzt du am Schreibtisch statt an der Hobelbank."
+    },
+    {
+     "sprich": "[dry] Herzlichen Glückwunsch. Du bist Arbeitgeber.",
+     "nach": 0.4
+    }
+   ]
+  }
+ ],
+ "abspann": [
+  "Den passenden Mitarbeiter finden?",
+  "Das übernehmen wir für dich.",
+  "Direktvermittlung aus der Region."
+ ],
+ "quellen": "§ 18i, § 23 Abs. 1, § 28a SGB IV; § 41a EStG; § 150 SGB VII; § 1, § 7 AAG; § 358, § 360 SGB III (gesetze-im-internet.de); Beitragssätze 2026: Deutsche Rentenversicherung (14.12.2026), Bundesgesundheitsministerium, § 341 SGB III. Arbeitgeberanteil mit durchschnittlichem Zusatzbeitrag, ohne Umlagen und Berufsgenossenschaft. Abgerufen am 17.12.2026."
+}
