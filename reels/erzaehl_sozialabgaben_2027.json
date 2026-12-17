@@ -1,0 +1,160 @@
+{
+ "stimme": "87AwpS6yC86wa2WglbsK",
+ "musik": "assets/musik/sneaky_snitch_kevin_macleod.mp3",
+ "hook": "Ich zahle 2027 keinen Cent mehr Sozialabgaben",
+ "szenen": [
+  {
+   "bild": "assets/sketche/sa_silvester.png",
+   "fahrt": "rein",
+   "zeilen": [
+    {
+     "sprich": "[excited] Neujahrsvorsatz: Zweitausendsiebenundzwanzig zahle ich keinen Cent mehr Sozialabgaben.",
+     "text": "Neujahrsvorsatz: 2027 zahle ich keinen Cent mehr Sozialabgaben."
+    }
+   ]
+  },
+  {
+   "bild": "assets/sketche/sa_geldbeutel.png",
+   "fahrt": "rein",
+   "zeilen": [
+    {
+     "sprich": "Problem eins: Ich habe keine Kinder. Mein Pflege-Zuschlag steigt von null Komma sechs auf null Komma neun Prozent.",
+     "text": "Problem eins: Ich habe keine Kinder. Mein Pflege-Zuschlag steigt von 0,6 auf 0,9 Prozent.",
+     "marke": "KINDERLOS: 0,9 % STATT 0,6 %"
+    },
+    {
+     "sprich": "Befreit ist, wer vor neunzehnhundertvierzig geboren ist. Bin ich nicht.",
+     "text": "Befreit ist, wer vor 1940 geboren ist. Bin ich nicht.",
+     "karte": {
+      "titel": "Kein Zuschlag",
+      "zeilen": [
+       "!geboren vor 1940"
+      ]
+     }
+    },
+    {
+     "sprich": "Oder wer Zivildienst leistet. Also melde ich mich zum Zivildienst.",
+     "karte": {
+      "titel": "Kein Zuschlag",
+      "zeilen": [
+       "!geboren vor 1940",
+       "Zivildienst"
+      ]
+     }
+    },
+    {
+     "sprich": "[dry] Der ist seit zweitausendelf ausgesetzt.",
+     "text": "Der ist seit 2011 ausgesetzt.",
+     "marke": "ZIVILDIENST: SEIT 2011 AUSGESETZT"
+    }
+   ]
+  },
+  {
+   "bild": "assets/sketche/sa_wartezimmer.png",
+   "fahrt": "rechts",
+   "zeilen": [
+    {
+     "sprich": "Plan B: Kinder. Jedes Kind senkt den Beitrag."
+    },
+    {
+     "sprich": "Aber nur bis zum fünften Kind. Und nur, solange es jünger als fünfundzwanzig ist.",
+     "text": "Aber nur bis zum fünften Kind. Und nur, solange es jünger als 25 ist.",
+     "marke": "6. KIND: SPART NICHTS"
+    },
+    {
+     "sprich": "Ich plane also genau fünf Kinder."
+    }
+   ]
+  },
+  {
+   "bild": "assets/sketche/sa_buero.png",
+   "fahrt": "rein",
+   "zeilen": [
+    {
+     "sprich": "Plan C: Ich mache nur noch einen Minijob."
+    },
+    {
+     "sprich": "Dafür zahlt mein Chef jetzt siebzehneinhalb statt dreizehn Prozent an die Krankenkasse.",
+     "text": "Dafür zahlt mein Chef jetzt 17,5 statt 13 Prozent an die Krankenkasse.",
+     "karte": {
+      "titel": "Minijob, Krankenkasse",
+      "zeilen": [
+       "2026: 13 %",
+       "!2027: 17,5 %"
+      ]
+     }
+    },
+    {
+     "sprich": "Versichert bin ich dadurch trotzdem nicht.",
+     "marke": "MEIN SCHUTZ: KEINER"
+    },
+    {
+     "sprich": "[dry] Und mein Chef sagt, ich bin zu teuer."
+    }
+   ]
+  },
+  {
+   "bild": "assets/sketche/sa_lohnzettel.png",
+   "fahrt": "rein",
+   "zeilen": [
+    {
+     "sprich": "Plan D: Ich verdiene einfach richtig viel. Über einer Grenze zahlt man keine Krankenkasse mehr."
+    },
+    {
+     "sprich": "Die Grenze steigt um knapp zehn Prozent. Die Löhne nur um gut vier.",
+     "text": "Die Grenze steigt um knapp 10 Prozent. Die Löhne nur um gut 4.",
+     "karte": {
+      "titel": "Grenze Krankenkasse",
+      "zeilen": [
+       "2026: 5.812,50 €",
+       "!2027: 6.375 €",
+       "Lohnplus: 4,38 %"
+      ]
+     }
+    },
+    {
+     "sprich": "Plan E: Ich ziehe nach Sachsen."
+    },
+    {
+     "sprich": "Dort zahle ich bei der Pflege einen Prozentpunkt mehr.",
+     "marke": "SACHSEN: + 1 %-PUNKT"
+    },
+    {
+     "sprich": "Denn Sachsen hat den Buß- und Bettag behalten.",
+     "marke": "SACHSEN: + 1 %-PUNKT"
+    }
+   ]
+  },
+  {
+   "bild": "assets/sketche/sa_silvester.png",
+   "fahrt": "raus",
+   "zeilen": [
+    {
+     "sprich": "Meine Bilanz: Ich warte auf den Zivildienst, plane fünf Kinder, bin Minijobber und wohne in Sachsen.",
+     "karte": {
+      "titel": "Mein 2027",
+      "zeilen": [
+       "wartet auf den Zivildienst",
+       "plant fünf Kinder",
+       "Minijobber",
+       "wohnt in Sachsen"
+      ]
+     }
+    },
+    {
+     "sprich": "[dry] Immerhin hat mein Jahr im Sozialrecht nur dreihundertsechzig Tage.",
+     "text": "Immerhin hat mein Jahr im Sozialrecht nur 360 Tage.",
+     "marke": "1 JAHR = 360 TAGE",
+     "farbe": "gelb",
+     "nach": 0.4
+    }
+   ]
+  }
+ ],
+ "abspann": [
+  "Mehr Netto fängt beim Job an.",
+  "Wir finden den passenden für dich.",
+  "Direktvermittlung aus der Region."
+ ],
+ "quellen": "Sozialversicherungsrechengrößen-Verordnung 2027 (BR-Drs. 576/26); § 223 Abs. 2 und 4 SGB V, § 249b SGB V in der Fassung des GKV-Beitragssatzstabilisierungsgesetzes (BGBl. 2026 I Nr. 228); § 55 Abs. 3, § 58 Abs. 3 SGB XI; Pflegeneuordnungsgesetz, Bundestagsbeschluss 11.12.2026 (BR-Drs. 727/26, Bundesrat am 18.12.2026); § 341 Abs. 3 SGB III; Minijob-Zentrale. Abgerufen am 17.12.2026."
+}

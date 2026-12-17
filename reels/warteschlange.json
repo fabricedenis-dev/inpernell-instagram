@@ -671,6 +671,17 @@
   "freigegeben": true
  },
  {
+  "id": "2026-12-22-mehrwertsteuer-challenge",
+  "datum": "2026-12-22",
+  "zeit": "07:30",
+  "thema": "Challenge: Ich zahle einen Tag lang nur 7 % Mehrwertsteuer",
+  "caption": "Mehrwertsteuer in Deutschland: Ein Tag lang nur 7 % zahlen ☕\n\nKaffeebohnen 7 %, fertiger Kaffee 19 %. Latte to go 7 %, im Sitzen 19 %. Haferdrink 19 %, Hafer 7 %. Schnitzel 7 %, jedes Getränk dazu 19 %. Pferd und Esel 19 %, ihr Kind, das Maultier, 7 %. Am Ende des Tages: Bohnen ohne Kaffee, ein Sack Hafer, ein trockenes Schnitzel und ein Maultier.\n\nWelche Steuerregel findest du am absurdesten?\n\nBei uns zählt nur der passende Job für dich. Top Jobs aus der Region: Link in der Bio.\n\nQuellen (abgerufen am 17.12.2026): § 12 UStG mit Anlage 2 Nr. 1, 4, 12, 13, 35 (gesetze-im-internet.de), BMF-Schreiben vom 05.08.2004 und vom 22.12.2025, BFH V R 49/04. Latte to go mit 7 % nur bei mindestens 75 % Milch.\nSzenenbilder und Stimme mit KI erzeugt. Musik: Quirky Dog von Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#steuern #mehrwertsteuer #deutschland #bürokratie #personalvermittlung",
+  "freigegeben": true,
+  "fertig_video": "reels/fertig/2026-12-22-mehrwertsteuer-challenge.mp4",
+  "fertig_titelbild": "reels/fertig/2026-12-22-mehrwertsteuer-challenge.jpg",
+  "sketch_quelle": "reels/erzaehl_mehrwertsteuer_tag.json"
+ },
+ {
   "id": "2026-12-23-sketch-arbeitszeugnis",
   "datum": "2026-12-23",
   "zeit": "12:00",
@@ -680,5 +691,16 @@
   "fertig_video": "reels/fertig/2026-12-23-sketch-arbeitszeugnis.mp4",
   "fertig_titelbild": "reels/fertig/2026-12-23-sketch-arbeitszeugnis.jpg",
   "sketch_quelle": "reels/sketch_zeugnis_dialog.json"
+ },
+ {
+  "id": "2026-12-27-sozialabgaben-2027",
+  "datum": "2026-12-27",
+  "zeit": "17:00",
+  "thema": "Ich zahle 2027 keinen Cent mehr Sozialabgaben",
+  "caption": "Sozialabgaben 2027: Was sich für dich ändert 💸\n\nDer Pflege-Zuschlag für Kinderlose soll von 0,6 auf 0,9 % steigen. Befreit sind nur Menschen, die vor 1940 geboren sind, und Zivildienstleistende, obwohl der Zivildienst seit 2011 ausgesetzt ist. Der Kinder-Rabatt gilt nur bis zum fünften Kind. Die Krankenkassen-Pauschale für Minijobs steigt von 13 auf 17,5 %. Die Beitragsgrenze der Krankenkasse steigt von 5.812,50 € auf 6.375 € im Monat. Und in Sachsen zahlst du bei der Pflege einen Prozentpunkt mehr.\n\nWelcher dieser Pläne hätte bei dir die besten Chancen?\n\nMehr Netto fängt beim Job an. Top Jobs aus der Region: Link in der Bio.\n\nQuellen (abgerufen am 17.12.2026): Sozialversicherungsrechengrößen-Verordnung 2027 (BR-Drs. 576/26), § 223 und § 249b SGB V in der Fassung des GKV-Beitragssatzstabilisierungsgesetzes (BGBl. 2026 I Nr. 228), § 55 und § 58 SGB XI, Pflegeneuordnungsgesetz (Bundestagsbeschluss vom 11.12.2026, BR-Drs. 727/26), § 341 SGB III, Minijob-Zentrale.\nSzenenbilder und Stimme mit KI erzeugt. Musik: Sneaky Snitch von Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#sozialabgaben #minijob #steuern #deutschland #personalvermittlung",
+  "freigegeben": true,
+  "fertig_video": "reels/fertig/2026-12-27-sozialabgaben-2027.mp4",
+  "fertig_titelbild": "reels/fertig/2026-12-27-sozialabgaben-2027.jpg",
+  "sketch_quelle": "reels/erzaehl_sozialabgaben_2027.json"
  }
 ]

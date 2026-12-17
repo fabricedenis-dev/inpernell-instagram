@@ -1,0 +1,168 @@
+{
+ "stimme": "87AwpS6yC86wa2WglbsK",
+ "musik": "assets/musik/quirky_dog_kevin_macleod.mp3",
+ "hook": "Ich zahle einen Tag lang nur 7 % Mehrwertsteuer",
+ "szenen": [
+  {
+   "bild": "assets/sketche/mw_kueche.png",
+   "fahrt": "rein",
+   "zeilen": [
+    {
+     "sprich": "[excited] Challenge: Heute zahle ich nur sieben Prozent Mehrwertsteuer.",
+     "text": "Challenge: Heute zahle ich nur 7 Prozent Mehrwertsteuer."
+    },
+    {
+     "sprich": "Fertiger Kaffee kostet neunzehn Prozent. Also kaufe ich Bohnen. Sieben.",
+     "text": "Fertiger Kaffee kostet 19 Prozent. Also kaufe ich Bohnen. 7.",
+     "karte": {
+      "titel": "Kaffee",
+      "zeilen": [
+       "!fertig im Becher: 19 %",
+       "Bohnen: 7 %"
+      ]
+     }
+    },
+    {
+     "sprich": "[dry] Jetzt habe ich Bohnen. Aber keinen Kaffee."
+    }
+   ]
+  },
+  {
+   "bild": "assets/sketche/mw_cafe.png",
+   "fahrt": "rechts",
+   "zeilen": [
+    {
+     "sprich": "Neuer Plan: Latte Macchiato zum Mitnehmen. Drei Viertel Milch, also sieben Prozent.",
+     "text": "Neuer Plan: Latte Macchiato zum Mitnehmen. Drei Viertel Milch, also 7 Prozent.",
+     "marke": "LATTE TO GO: 7 %",
+     "farbe": "gruen"
+    },
+    {
+     "sprich": "Setze ich mich damit hin, sind es neunzehn.",
+     "text": "Setze ich mich damit hin, sind es 19.",
+     "marke": "HINSETZEN: 19 %"
+    },
+    {
+     "sprich": "Also trinke ich ihn draußen. Im Stehen. Bei minus zwei Grad.",
+     "text": "Also trinke ich ihn draußen. Im Stehen. Bei minus 2 Grad."
+    }
+   ]
+  },
+  {
+   "bild": "assets/sketche/mw_supermarkt.png",
+   "fahrt": "rein",
+   "zeilen": [
+    {
+     "sprich": "Haferdrink: neunzehn Prozent. Hafer: sieben.",
+     "text": "Haferdrink: 19 Prozent. Hafer: 7.",
+     "karte": {
+      "titel": "Milchregal",
+      "zeilen": [
+       "!Haferdrink: 19 %",
+       "Hafer: 7 %",
+       "Kuhmilch: 7 %"
+      ]
+     }
+    },
+    {
+     "sprich": "Also kaufe ich einen Sack Hafer. Und mixe selbst."
+    }
+   ]
+  },
+  {
+   "bild": "assets/sketche/mw_restaurant.png",
+   "fahrt": "rein",
+   "zeilen": [
+    {
+     "sprich": "Mittags Schnitzel. Sieben Prozent.",
+     "text": "Mittags Schnitzel. 7 Prozent.",
+     "karte": {
+      "titel": "Restaurant",
+      "zeilen": [
+       "Schnitzel: 7 %"
+      ]
+     }
+    },
+    {
+     "sprich": "Jedes Getränk im Restaurant: neunzehn. Auch Leitungswasser.",
+     "text": "Jedes Getränk im Restaurant: 19. Auch Leitungswasser.",
+     "karte": {
+      "titel": "Restaurant",
+      "zeilen": [
+       "Schnitzel: 7 %",
+       "!jedes Getränk: 19 %"
+      ]
+     }
+    },
+    {
+     "sprich": "[dry] Ich esse das Schnitzel trocken."
+    }
+   ]
+  },
+  {
+   "bild": "assets/sketche/mw_bauernhof.png",
+   "fahrt": "rechts",
+   "zeilen": [
+    {
+     "sprich": "Abends will ich ein Haustier."
+    },
+    {
+     "sprich": "Ein Pferd: neunzehn. Ein Esel: neunzehn.",
+     "text": "Ein Pferd: 19. Ein Esel: 19.",
+     "karte": {
+      "titel": "Bauernhof",
+      "zeilen": [
+       "!Pferd: 19 %",
+       "!Esel: 19 %"
+      ]
+     }
+    },
+    {
+     "sprich": "Das Kind von beiden, das Maultier: sieben.",
+     "text": "Das Kind von beiden, das Maultier: 7.",
+     "karte": {
+      "titel": "Bauernhof",
+      "zeilen": [
+       "!Pferd: 19 %",
+       "!Esel: 19 %",
+       "Maultier: 7 %"
+      ]
+     }
+    },
+    {
+     "sprich": "Ich habe jetzt ein Maultier."
+    }
+   ]
+  },
+  {
+   "bild": "assets/sketche/mw_kueche.png",
+   "fahrt": "raus",
+   "zeilen": [
+    {
+     "sprich": "Bilanz: Bohnen ohne Kaffee. Ein Sack Hafer. Ein trockenes Schnitzel. Und ein Maultier.",
+     "karte": {
+      "titel": "Heute gekauft, alles 7 %",
+      "zeilen": [
+       "Bohnen, aber kein Kaffee",
+       "ein Sack Hafer",
+       "ein trockenes Schnitzel",
+       "ein Maultier"
+      ]
+     }
+    },
+    {
+     "sprich": "[dry] Challenge geschafft.",
+     "marke": "CHALLENGE GESCHAFFT",
+     "farbe": "gruen",
+     "nach": 0.4
+    }
+   ]
+  }
+ ],
+ "abspann": [
+  "Bei uns zählt nur eins:",
+  "der passende Job für dich.",
+  "Direktvermittlung aus der Region."
+ ],
+ "quellen": "§ 12 Abs. 1, Abs. 2 Nr. 1 und Nr. 15 UStG mit Anlage 2 Nr. 1, 4, 12, 13, 35 (gesetze-im-internet.de); BMF-Schreiben vom 05.08.2004 (BStBl I 2004, 638) zu Anlage 2, u. a. Pflanzendrinks, fertiger Kaffee; BFH V R 49/04; BMF-Schreiben vom 22.12.2025 (7 % auf Speisen ab 2026, Getränke 19 %). Latte to go 7 % nur bei mindestens 75 % Milch. Abgerufen am 17.12.2026."
+}
