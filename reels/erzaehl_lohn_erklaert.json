@@ -48,8 +48,8 @@
    "fahrt": "rein",
    "zeilen": [
     {
-     "sprich": "Von deinen dreitausend geht dann noch mal ab:",
-     "text": "Von deinen 3.000 geht dann noch mal ab:",
+     "sprich": "Von deinen dreitausend geht dann noch etwas ab:",
+     "text": "Von deinen 3.000 geht dann noch etwas ab:",
      "karte": {
       "titel": "Das geht bei dir ab",
       "zeilen": [
@@ -58,8 +58,8 @@
      }
     },
     {
-     "sprich": "Lohnsteuer, rund zweihundertneunzig Euro.",
-     "text": "Lohnsteuer, rund 290 Euro.",
+     "sprich": "Die Lohnsteuer: rund zweihundertneunzig Euro.",
+     "text": "Die Lohnsteuer: rund 290 Euro.",
      "karte": {
       "titel": "Das geht bei dir ab",
       "zeilen": [
@@ -198,7 +198,7 @@
    "fahrt": "raus",
    "zeilen": [
     {
-     "sprich": "Fünftens: Du hast Kinder? Melde sie deinem Chef."
+     "sprich": "Fünftens: Hast du Kinder? Dann melde sie deinem Chef."
     },
     {
      "sprich": "Sonst zahlst du bei der Pflege den Zuschlag für Kinderlose.",
