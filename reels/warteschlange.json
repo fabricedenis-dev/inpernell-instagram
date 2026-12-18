@@ -693,6 +693,17 @@
   "sketch_quelle": "reels/sketch_zeugnis_dialog.json"
  },
  {
+  "id": "2026-12-26-sketch-selbststaendig",
+  "datum": "2026-12-26",
+  "zeit": "11:00",
+  "thema": "Sketch: Leute, die seit 5 Minuten selbstständig sind",
+  "caption": "Leute, die seit 5 Minuten selbstständig sind 🧾\n\nEin Zeichentrick-Sketch von Inpernell, deiner Personalvermittlung im Schwarzwald. Direktvermittlung in Festanstellung, für dich kostenlos.\n\nWen kennst du, der seit der Selbstständigkeit alles absetzen will?\n\nLieber fest angestellt? Top Jobs aus der Region: Link in der Bio.\n\nMusik: Quirky Dog von Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#selbstständig #steuern #humor #schwarzwald #personalvermittlung",
+  "sketch_quelle": "reels/sketch_selbststaendig_stand.json",
+  "fertig_video": "reels/fertig/2026-12-26-sketch-selbststaendig.mp4",
+  "fertig_titelbild": "reels/fertig/2026-12-26-sketch-selbststaendig.jpg",
+  "freigegeben": true
+ },
+ {
   "id": "2026-12-27-sozialabgaben-2027",
   "datum": "2026-12-27",
   "zeit": "17:00",
