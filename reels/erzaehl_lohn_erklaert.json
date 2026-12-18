@@ -1,0 +1,220 @@
+{
+ "stimme": "87AwpS6yC86wa2WglbsK",
+ "musik": "assets/musik/carefree_kevin_macleod.mp3",
+ "hook": "3.000 € brutto: Wer bekommt eigentlich wie viel?",
+ "szenen": [
+  {
+   "bild": "assets/sketche/lo_chefbuero.png",
+   "fahrt": "rein",
+   "zeilen": [
+    {
+     "sprich": "[calm] Dein Vertrag sagt: dreitausend Euro brutto.",
+     "text": "Dein Vertrag sagt: 3.000 Euro brutto.",
+     "marke": "3.000 € BRUTTO",
+     "farbe": "gelb"
+    },
+    {
+     "sprich": "Dein Chef zahlt aber mehr. Obendrauf kommt sein Anteil an Rente, Krankenkasse, Pflege und Arbeitslosenversicherung.",
+     "karte": {
+      "titel": "Das zahlt dein Chef",
+      "zeilen": [
+       "Brutto: 3.000,00 €",
+       "+ Rente: 279,00 €",
+       "+ Krankenkasse: 262,50 €",
+       "+ Pflege: 54,00 €",
+       "+ Arbeitslos: 39,00 €"
+      ]
+     }
+    },
+    {
+     "sprich": "Du kostest ihn rund dreitausendsechshundertvierzig Euro im Monat.",
+     "text": "Du kostest ihn rund 3.640 Euro im Monat.",
+     "karte": {
+      "titel": "Das zahlt dein Chef",
+      "zeilen": [
+       "Brutto: 3.000,00 €",
+       "+ Rente: 279,00 €",
+       "+ Krankenkasse: 262,50 €",
+       "+ Pflege: 54,00 €",
+       "+ Arbeitslos: 39,00 €",
+       "!= rund 3.640 €"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "bild": "assets/sketche/lo_geldstapel.png",
+   "fahrt": "rein",
+   "zeilen": [
+    {
+     "sprich": "Von deinen dreitausend geht dann noch etwas ab:",
+     "text": "Von deinen 3.000 geht dann noch etwas ab:",
+     "karte": {
+      "titel": "Das geht bei dir ab",
+      "zeilen": [
+       "Brutto: 3.000,00 €"
+      ]
+     }
+    },
+    {
+     "sprich": "Die Lohnsteuer: rund zweihundertneunzig Euro.",
+     "text": "Die Lohnsteuer: rund 290 Euro.",
+     "karte": {
+      "titel": "Das geht bei dir ab",
+      "zeilen": [
+       "Brutto: 3.000,00 €",
+       "!− Lohnsteuer: rund 290 €"
+      ]
+     }
+    },
+    {
+     "sprich": "Rente, Krankenkasse, Pflege und Arbeitslosenversicherung. Zusammen rund sechshundertsechzig.",
+     "text": "Rente, Krankenkasse, Pflege und Arbeitslosenversicherung. Zusammen rund 660.",
+     "karte": {
+      "titel": "Das geht bei dir ab",
+      "zeilen": [
+       "Brutto: 3.000,00 €",
+       "!− Lohnsteuer: rund 290 €",
+       "!− Rente: 279,00 €",
+       "!− Krankenkasse: 262,50 €",
+       "!− Pflege: rund 80 €",
+       "!− Arbeitslos: 39,00 €"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "bild": "assets/sketche/lo_sparschwein.png",
+   "fahrt": "rein",
+   "zeilen": [
+    {
+     "sprich": "Bei dir kommen rund zweitausendfünfzig Euro an.",
+     "text": "Bei dir kommen rund 2.050 Euro an.",
+     "marke": "NETTO: RUND 2.050 €",
+     "farbe": "gruen"
+    },
+    {
+     "sprich": "Von dreitausendsechshundertvierzig. Also gut die Hälfte.",
+     "text": "Von 3.640. Also gut die Hälfte.",
+     "karte": {
+      "titel": "Von 3.640 € deines Chefs",
+      "zeilen": [
+       "bei dir: rund 2.050 €",
+       "!Staat und Sozialkassen: rund 1.590 €"
+      ]
+     }
+    },
+    {
+     "sprich": "[dry] Deshalb hier fünf legale Tricks für mehr Netto."
+    }
+   ]
+  },
+  {
+   "bild": "assets/sketche/lo_gutschein.png",
+   "fahrt": "rein",
+   "zeilen": [
+    {
+     "sprich": "Erstens: Fünfzig Euro mehr Gehalt bringen dir nur rund achtundzwanzig Euro.",
+     "text": "Erstens: 50 Euro mehr Gehalt bringen dir nur rund 28 Euro.",
+     "karte": {
+      "titel": "50 € mehr Gehalt",
+      "zeilen": [
+       "!bei dir: rund 28 €",
+       "Chef zahlt: rund 61 €"
+      ]
+     }
+    },
+    {
+     "sprich": "Ein Gutschein über fünfzig Euro im Monat kommt komplett bei dir an. Wenn er zusätzlich zum Gehalt kommt.",
+     "text": "Ein Gutschein über 50 Euro im Monat kommt komplett bei dir an. Wenn er zusätzlich zum Gehalt kommt.",
+     "karte": {
+      "titel": "50 € Gutschein",
+      "zeilen": [
+       "bei dir: 50 €",
+       "Chef zahlt: 50 €"
+      ]
+     }
+    },
+    {
+     "sprich": "Du bekommst mehr. Und dein Chef zahlt weniger.",
+     "marke": "BEIDE GEWINNEN",
+     "farbe": "gruen"
+    }
+   ]
+  },
+  {
+   "bild": "assets/sketche/lo_zug.png",
+   "fahrt": "rechts",
+   "zeilen": [
+    {
+     "sprich": "Zweitens: Lass dir das Deutschlandticket bezuschussen. Das ist steuerfrei.",
+     "marke": "TICKET-ZUSCHUSS: STEUERFREI",
+     "farbe": "gruen"
+    }
+   ]
+  },
+  {
+   "bild": "assets/sketche/lo_fahrrad.png",
+   "fahrt": "rein",
+   "zeilen": [
+    {
+     "sprich": "Drittens: Ein Dienstrad zusätzlich zum Gehalt ist komplett steuerfrei.",
+     "marke": "DIENSTRAD: STEUERFREI",
+     "farbe": "gruen"
+    }
+   ]
+  },
+  {
+   "bild": "assets/sketche/lo_homeoffice.png",
+   "fahrt": "rein",
+   "zeilen": [
+    {
+     "sprich": "Viertens, in der Steuererklärung: achtunddreißig Cent pro Kilometer zur Arbeit. Ab dem ersten Kilometer.",
+     "text": "Viertens, in der Steuererklärung: 38 Cent pro Kilometer zur Arbeit. Ab dem ersten Kilometer.",
+     "karte": {
+      "titel": "Steuererklärung",
+      "zeilen": [
+       "Arbeitsweg: 0,38 € pro km"
+      ]
+     }
+    },
+    {
+     "sprich": "Und sechs Euro für jeden Tag im Homeoffice.",
+     "text": "Und 6 Euro für jeden Tag im Homeoffice.",
+     "karte": {
+      "titel": "Steuererklärung",
+      "zeilen": [
+       "Arbeitsweg: 0,38 € pro km",
+       "Homeoffice: 6 € pro Tag"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "bild": "assets/sketche/lo_sparschwein.png",
+   "fahrt": "raus",
+   "zeilen": [
+    {
+     "sprich": "Fünftens: Hast du Kinder? Dann melde sie deinem Chef."
+    },
+    {
+     "sprich": "Sonst zahlst du bei der Pflege den Zuschlag für Kinderlose.",
+     "marke": "KINDER MELDEN: BIS 27 € MEHR"
+    },
+    {
+     "sprich": "[dry] Mehr Brutto ist schön. Mehr Netto ist schöner.",
+     "nach": 0.4
+    }
+   ]
+  }
+ ],
+ "abspann": [
+  "Den passenden Job dazu?",
+  "Finden wir für dich.",
+  "Direktvermittlung aus der Region."
+ ],
+ "quellen": "Beispiel Steuerklasse I, kinderlos, ohne Kirchensteuer, Baden-Württemberg, Stand Januar 2027. Lohnsteuer nach Programmablaufplan 2026 (Übergangsregel BMF vom 04.12.2026), Sozialabgaben 2027 mit durchschnittlichem Zusatzbeitrag. § 3 Nr. 15 und 37, § 4 Abs. 5 Nr. 6c, § 8 Abs. 2 Satz 11, § 9 Abs. 2, § 32a EStG; § 55 SGB XI; § 241 SGB V; § 341, § 360 SGB III. Abgerufen am 18.12.2026."
+}
