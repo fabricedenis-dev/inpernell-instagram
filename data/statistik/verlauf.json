@@ -1154,8 +1154,8 @@
     "saved": 0,
     "shares": 0,
     "ig_reels_avg_watch_time": null,
-    "follows": 0,
-    "profile_visits": 1
+    "follows": null,
+    "profile_visits": null
    },
    "tag1": {
     "reach": 45,
@@ -1587,8 +1587,8 @@
    "titel": "SPS-Programmierer (w/m/d) in Schramberg – 60.000 – 80.000 € ",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 63,
-    "views": 144,
+    "reach": 64,
+    "views": 147,
     "likes": 0,
     "comments": 0,
     "saved": 0,
@@ -1675,8 +1675,8 @@
    "titel": "Projektmanager (m/w/d) in Schramberg – 60.000 – 80.000 € im ",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 75,
-    "views": 183,
+    "reach": 77,
+    "views": 193,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -1719,8 +1719,8 @@
    "titel": "Softwareentwickler Testsysteme und Automatisierung (m/w/d) i",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 59,
-    "views": 137,
+    "reach": 60,
+    "views": 141,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -1764,12 +1764,12 @@
    "sonderzeit": "15:00",
    "aktuell": {
     "reach": 906,
-    "views": 1145,
-    "likes": 10,
+    "views": 1146,
+    "likes": 11,
     "comments": 0,
     "saved": 2,
     "shares": 19,
-    "ig_reels_avg_watch_time": 16866,
+    "ig_reels_avg_watch_time": 16850,
     "follows": null,
     "profile_visits": null
    },
@@ -1807,8 +1807,8 @@
    "titel": "Konstrukteur & Entwickler (m/w/d) in Tuttlingen – 65.000 – 8",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 51,
-    "views": 134,
+    "reach": 52,
+    "views": 138,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -1852,7 +1852,7 @@
    "sonderzeit": null,
    "aktuell": {
     "reach": 184,
-    "views": 331,
+    "views": 336,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -1895,8 +1895,8 @@
    "titel": "Zerspanungsmechaniker (m/w/d) in Titisee – 50.000 – 60.000 €",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 53,
-    "views": 121,
+    "reach": 54,
+    "views": 122,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -1983,8 +1983,8 @@
    "titel": "Messtechniker (m/w/d) in Donaueschingen – 55.000 – 70.000 € ",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 45,
-    "views": 95,
+    "reach": 48,
+    "views": 102,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -2029,8 +2029,8 @@
    "titel": "Verfahrensmechaniker (m/w/d) in Schramberg – 50.000 – 58.000",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 56,
-    "views": 132,
+    "reach": 58,
+    "views": 137,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -2056,6 +2056,17 @@
     "saved": 0,
     "shares": 0,
     "ig_reels_avg_watch_time": null
+   },
+   "tag7": {
+    "reach": 58,
+    "views": 137,
+    "likes": 2,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "ig_reels_avg_watch_time": null,
+    "follows": 0,
+    "profile_visits": 0
    }
   },
   "18101201456243644": {
@@ -2064,8 +2075,8 @@
    "titel": "Personalreferent (m/w/d) in Renquishausen – 50.000 – 70.000 ",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 46,
-    "views": 141,
+    "reach": 48,
+    "views": 145,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -2099,13 +2110,13 @@
    "titel": "Wenn die Stellenanzeige zu gut klingt 👀",
    "sonderzeit": "11:00",
    "aktuell": {
-    "reach": 1499,
-    "views": 1796,
+    "reach": 1501,
+    "views": 1798,
     "likes": 31,
     "comments": 0,
     "saved": 3,
     "shares": 1,
-    "ig_reels_avg_watch_time": 14224,
+    "ig_reels_avg_watch_time": 14207,
     "follows": null,
     "profile_visits": null
    },
@@ -2126,6 +2137,17 @@
     "saved": 3,
     "shares": 1,
     "ig_reels_avg_watch_time": 14332
+   },
+   "tag7": {
+    "reach": 1501,
+    "views": 1798,
+    "likes": 31,
+    "comments": 0,
+    "saved": 3,
+    "shares": 1,
+    "ig_reels_avg_watch_time": 14207,
+    "follows": null,
+    "profile_visits": null
    }
   },
   "18389779333236601": {
@@ -2134,8 +2156,8 @@
    "titel": "Einrichter CNC-Drehen (m/w/d) in Gosheim – 25 € / Stunde – V",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 39,
-    "views": 106,
+    "reach": 42,
+    "views": 114,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -2169,8 +2191,8 @@
    "titel": "Privatkundenberater (m/w/d) in Villingen-Schwenningen – 50.0",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 54,
-    "views": 147,
+    "reach": 58,
+    "views": 161,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -2189,6 +2211,17 @@
     "ig_reels_avg_watch_time": null,
     "follows": 0,
     "profile_visits": 0
+   },
+   "tag3": {
+    "reach": 58,
+    "views": 161,
+    "likes": 2,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "ig_reels_avg_watch_time": null,
+    "follows": 0,
+    "profile_visits": 0
    }
   },
   "18168138589450807": {
@@ -2197,13 +2230,13 @@
    "titel": "Wenn dein Opa fragt, was du beruflich machst 👴",
    "sonderzeit": "12:00",
    "aktuell": {
-    "reach": 892,
-    "views": 1030,
+    "reach": 896,
+    "views": 1036,
     "likes": 7,
     "comments": 0,
     "saved": 2,
     "shares": 0,
-    "ig_reels_avg_watch_time": 17255,
+    "ig_reels_avg_watch_time": 17192,
     "follows": null,
     "profile_visits": null
    },
@@ -2217,6 +2250,17 @@
     "ig_reels_avg_watch_time": 17528,
     "follows": null,
     "profile_visits": null
+   },
+   "tag3": {
+    "reach": 896,
+    "views": 1036,
+    "likes": 7,
+    "comments": 0,
+    "saved": 2,
+    "shares": 0,
+    "ig_reels_avg_watch_time": 17192,
+    "follows": null,
+    "profile_visits": null
    }
   },
   "17997896238059197": {
@@ -2225,9 +2269,9 @@
    "titel": "Privatkundenberater (m/w/d) in Blumberg – 50.000 – 75.000 € ",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 41,
-    "views": 105,
-    "likes": 0,
+    "reach": 45,
+    "views": 116,
+    "likes": 1,
     "comments": 0,
     "saved": 0,
     "shares": 0,
@@ -2239,6 +2283,23 @@
     "reach": 41,
     "views": 105,
     "likes": 0,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "ig_reels_avg_watch_time": null,
+    "follows": 0,
+    "profile_visits": 0
+   }
+  },
+  "18123896474087742": {
+   "zeit": "2026-12-18 18:57",
+   "art": "Top Job",
+   "titel": "IFS Senior Consultant (m/w/d) in Bad Krozingen – 85.000 – 11",
+   "sonderzeit": null,
+   "aktuell": {
+    "reach": 28,
+    "views": 80,
+    "likes": 1,
     "comments": 0,
     "saved": 0,
     "shares": 0,
@@ -2272,7 +2333,8 @@
   "2026-12-14": 933,
   "2026-12-16": 930,
   "2026-12-17": 930,
-  "2026-12-18": 930
+  "2026-12-18": 930,
+  "2026-12-19": 930
  },
  "konto": {
   "2026-12-16": {
@@ -2382,7 +2444,10 @@
   },
   "2026-12-17": {
    "follows_and_unfollows": null,
-   "follows_and_unfollows_nach_typ": {},
+   "follows_and_unfollows_nach_typ": {
+    "FOLLOWER": 0,
+    "NON_FOLLOWER": 0
+   },
    "reach": 404,
    "reach_nach_typ": {
     "NON_FOLLOWER": 247,
@@ -2391,6 +2456,18 @@
    "profile_views": 5,
    "views": 578,
    "accounts_engaged": 4
+  },
+  "2026-12-18": {
+   "follows_and_unfollows": null,
+   "follows_and_unfollows_nach_typ": {},
+   "reach": 148,
+   "reach_nach_typ": {
+    "NON_FOLLOWER": 7,
+    "FOLLOWER": 141
+   },
+   "profile_views": 2,
+   "views": 323,
+   "accounts_engaged": 2
   }
  },
  "konto_fehler": {}
