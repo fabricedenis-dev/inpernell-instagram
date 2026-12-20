@@ -1191,15 +1191,15 @@
    "titel": "Personalreferent (m/w/d) in Renquishausen – 50.000 – 70.000 ",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 90,
+    "reach": 91,
     "views": 246,
     "likes": 3,
     "comments": 0,
     "saved": 0,
     "shares": 0,
     "ig_reels_avg_watch_time": null,
-    "follows": 0,
-    "profile_visits": 1
+    "follows": null,
+    "profile_visits": null
    },
    "tag1": {
     "reach": 52,
@@ -1632,12 +1632,12 @@
    "sonderzeit": "11:00",
    "aktuell": {
     "reach": 2788,
-    "views": 3270,
+    "views": 3271,
     "likes": 26,
     "comments": 1,
     "saved": 4,
     "shares": 5,
-    "ig_reels_avg_watch_time": 37217,
+    "ig_reels_avg_watch_time": 37207,
     "follows": null,
     "profile_visits": null
    },
@@ -1675,8 +1675,8 @@
    "titel": "Projektmanager (m/w/d) in Schramberg – 60.000 – 80.000 € im ",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 77,
-    "views": 193,
+    "reach": 78,
+    "views": 194,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -1807,8 +1807,8 @@
    "titel": "Konstrukteur & Entwickler (m/w/d) in Tuttlingen – 65.000 – 8",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 52,
-    "views": 138,
+    "reach": 54,
+    "views": 139,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -1851,8 +1851,8 @@
    "titel": "Manager Arbeitsschutz & Fachkraft für Arbeitssicherheit (m/w",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 184,
-    "views": 336,
+    "reach": 185,
+    "views": 339,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -1896,7 +1896,7 @@
    "sonderzeit": null,
    "aktuell": {
     "reach": 54,
-    "views": 122,
+    "views": 123,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -1983,8 +1983,8 @@
    "titel": "Messtechniker (m/w/d) in Donaueschingen – 55.000 – 70.000 € ",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 48,
-    "views": 102,
+    "reach": 50,
+    "views": 104,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -2029,8 +2029,8 @@
    "titel": "Verfahrensmechaniker (m/w/d) in Schramberg – 50.000 – 58.000",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 58,
-    "views": 137,
+    "reach": 60,
+    "views": 140,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -2075,8 +2075,8 @@
    "titel": "Personalreferent (m/w/d) in Renquishausen – 50.000 – 70.000 ",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 48,
-    "views": 145,
+    "reach": 50,
+    "views": 153,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -2102,6 +2102,17 @@
     "saved": 0,
     "shares": 0,
     "ig_reels_avg_watch_time": null
+   },
+   "tag7": {
+    "reach": 50,
+    "views": 153,
+    "likes": 1,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "ig_reels_avg_watch_time": null,
+    "follows": 0,
+    "profile_visits": 0
    }
   },
   "17922581184544734": {
@@ -2111,12 +2122,12 @@
    "sonderzeit": "11:00",
    "aktuell": {
     "reach": 1501,
-    "views": 1798,
+    "views": 1801,
     "likes": 31,
     "comments": 0,
     "saved": 3,
     "shares": 1,
-    "ig_reels_avg_watch_time": 14207,
+    "ig_reels_avg_watch_time": 14182,
     "follows": null,
     "profile_visits": null
    },
@@ -2191,8 +2202,8 @@
    "titel": "Privatkundenberater (m/w/d) in Villingen-Schwenningen – 50.0",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 58,
-    "views": 161,
+    "reach": 62,
+    "views": 170,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -2230,13 +2241,13 @@
    "titel": "Wenn dein Opa fragt, was du beruflich machst 👴",
    "sonderzeit": "12:00",
    "aktuell": {
-    "reach": 896,
-    "views": 1036,
+    "reach": 904,
+    "views": 1043,
     "likes": 7,
     "comments": 0,
     "saved": 2,
     "shares": 0,
-    "ig_reels_avg_watch_time": 17192,
+    "ig_reels_avg_watch_time": 17117,
     "follows": null,
     "profile_visits": null
    },
@@ -2270,7 +2281,7 @@
    "sonderzeit": null,
    "aktuell": {
     "reach": 45,
-    "views": 116,
+    "views": 119,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -2289,6 +2300,17 @@
     "ig_reels_avg_watch_time": null,
     "follows": 0,
     "profile_visits": 0
+   },
+   "tag3": {
+    "reach": 45,
+    "views": 119,
+    "likes": 1,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "ig_reels_avg_watch_time": null,
+    "follows": 0,
+    "profile_visits": 0
    }
   },
   "18123896474087742": {
@@ -2297,8 +2319,8 @@
    "titel": "IFS Senior Consultant (m/w/d) in Bad Krozingen – 85.000 – 11",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 28,
-    "views": 80,
+    "reach": 39,
+    "views": 106,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -2306,6 +2328,45 @@
     "ig_reels_avg_watch_time": null,
     "follows": 0,
     "profile_visits": 0
+   },
+   "tag1": {
+    "reach": 39,
+    "views": 106,
+    "likes": 1,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "ig_reels_avg_watch_time": null,
+    "follows": 0,
+    "profile_visits": 0
+   }
+  },
+  "18108559010642243": {
+   "zeit": "2026-12-19 12:16",
+   "art": "Sketch",
+   "titel": "Wenn der Bewerber das Vorstellungsgespräch führt 😎",
+   "sonderzeit": "11:00",
+   "aktuell": {
+    "reach": 1826,
+    "views": 2050,
+    "likes": 14,
+    "comments": 0,
+    "saved": 3,
+    "shares": 2,
+    "ig_reels_avg_watch_time": 16752,
+    "follows": null,
+    "profile_visits": null
+   },
+   "tag1": {
+    "reach": 1826,
+    "views": 2050,
+    "likes": 14,
+    "comments": 0,
+    "saved": 3,
+    "shares": 2,
+    "ig_reels_avg_watch_time": 16752,
+    "follows": null,
+    "profile_visits": null
    }
   }
  },
@@ -2334,7 +2395,8 @@
   "2026-12-16": 930,
   "2026-12-17": 930,
   "2026-12-18": 930,
-  "2026-12-19": 930
+  "2026-12-19": 930,
+  "2026-12-20": 928
  },
  "konto": {
   "2026-12-16": {
@@ -2459,7 +2521,10 @@
   },
   "2026-12-18": {
    "follows_and_unfollows": null,
-   "follows_and_unfollows_nach_typ": {},
+   "follows_and_unfollows_nach_typ": {
+    "FOLLOWER": 0,
+    "NON_FOLLOWER": 1
+   },
    "reach": 148,
    "reach_nach_typ": {
     "NON_FOLLOWER": 7,
@@ -2468,6 +2533,18 @@
    "profile_views": 2,
    "views": 323,
    "accounts_engaged": 2
+  },
+  "2026-12-19": {
+   "follows_and_unfollows": null,
+   "follows_and_unfollows_nach_typ": {},
+   "reach": 1935,
+   "reach_nach_typ": {
+    "FOLLOWER": 168,
+    "NON_FOLLOWER": 1770
+   },
+   "profile_views": 5,
+   "views": 2294,
+   "accounts_engaged": 23
   }
  },
  "konto_fehler": {}
