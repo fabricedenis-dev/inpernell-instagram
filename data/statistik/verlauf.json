@@ -1374,8 +1374,8 @@
     "saved": 0,
     "shares": 0,
     "ig_reels_avg_watch_time": null,
-    "follows": 0,
-    "profile_visits": 2
+    "follows": null,
+    "profile_visits": null
    },
    "tag1": {
     "reach": 72,
@@ -1676,7 +1676,7 @@
    "sonderzeit": null,
    "aktuell": {
     "reach": 79,
-    "views": 195,
+    "views": 196,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -1764,12 +1764,12 @@
    "sonderzeit": "15:00",
    "aktuell": {
     "reach": 910,
-    "views": 1149,
+    "views": 1150,
     "likes": 11,
     "comments": 0,
     "saved": 2,
     "shares": 19,
-    "ig_reels_avg_watch_time": 16821,
+    "ig_reels_avg_watch_time": 16813,
     "follows": null,
     "profile_visits": null
    },
@@ -1808,7 +1808,7 @@
    "sonderzeit": null,
    "aktuell": {
     "reach": 57,
-    "views": 143,
+    "views": 145,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -1851,8 +1851,8 @@
    "titel": "Manager Arbeitsschutz & Fachkraft für Arbeitssicherheit (m/w",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 187,
-    "views": 345,
+    "reach": 188,
+    "views": 346,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -1940,12 +1940,12 @@
    "sonderzeit": "12:00",
    "aktuell": {
     "reach": 772,
-    "views": 938,
+    "views": 939,
     "likes": 13,
     "comments": 0,
     "saved": 4,
     "shares": 5,
-    "ig_reels_avg_watch_time": 10216,
+    "ig_reels_avg_watch_time": 10206,
     "follows": null,
     "profile_visits": null
    },
@@ -1983,8 +1983,8 @@
    "titel": "Messtechniker (m/w/d) in Donaueschingen – 55.000 – 70.000 € ",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 54,
-    "views": 109,
+    "reach": 55,
+    "views": 116,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -2030,7 +2030,7 @@
    "sonderzeit": null,
    "aktuell": {
     "reach": 63,
-    "views": 144,
+    "views": 146,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -2076,7 +2076,7 @@
    "sonderzeit": null,
    "aktuell": {
     "reach": 52,
-    "views": 158,
+    "views": 159,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -2122,12 +2122,12 @@
    "sonderzeit": "11:00",
    "aktuell": {
     "reach": 1501,
-    "views": 1802,
+    "views": 1806,
     "likes": 31,
     "comments": 0,
     "saved": 3,
     "shares": 1,
-    "ig_reels_avg_watch_time": 14175,
+    "ig_reels_avg_watch_time": 14167,
     "follows": null,
     "profile_visits": null
    },
@@ -2167,8 +2167,8 @@
    "titel": "Einrichter CNC-Drehen (m/w/d) in Gosheim – 25 € / Stunde – V",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 45,
-    "views": 119,
+    "reach": 48,
+    "views": 122,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -2213,8 +2213,8 @@
    "titel": "Privatkundenberater (m/w/d) in Villingen-Schwenningen – 50.0",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 68,
-    "views": 188,
+    "reach": 70,
+    "views": 192,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -2252,13 +2252,13 @@
    "titel": "Wenn dein Opa fragt, was du beruflich machst 👴",
    "sonderzeit": "12:00",
    "aktuell": {
-    "reach": 910,
-    "views": 1052,
+    "reach": 914,
+    "views": 1056,
     "likes": 8,
     "comments": 0,
     "saved": 2,
     "shares": 0,
-    "ig_reels_avg_watch_time": 17019,
+    "ig_reels_avg_watch_time": 16950,
     "follows": null,
     "profile_visits": null
    },
@@ -2292,7 +2292,7 @@
    "sonderzeit": null,
    "aktuell": {
     "reach": 50,
-    "views": 130,
+    "views": 133,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -2330,8 +2330,8 @@
    "titel": "IFS Senior Consultant (m/w/d) in Bad Krozingen – 85.000 – 11",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 45,
-    "views": 129,
+    "reach": 51,
+    "views": 142,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -2350,6 +2350,17 @@
     "ig_reels_avg_watch_time": null,
     "follows": 0,
     "profile_visits": 0
+   },
+   "tag3": {
+    "reach": 51,
+    "views": 142,
+    "likes": 1,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "ig_reels_avg_watch_time": null,
+    "follows": 0,
+    "profile_visits": 0
    }
   },
   "18108559010642243": {
@@ -2358,13 +2369,13 @@
    "titel": "Wenn der Bewerber das Vorstellungsgespräch führt 😎",
    "sonderzeit": "11:00",
    "aktuell": {
-    "reach": 1867,
-    "views": 2112,
+    "reach": 1885,
+    "views": 2144,
     "likes": 15,
     "comments": 0,
     "saved": 3,
     "shares": 2,
-    "ig_reels_avg_watch_time": 16809,
+    "ig_reels_avg_watch_time": 16739,
     "follows": null,
     "profile_visits": null
    },
@@ -2378,6 +2389,51 @@
     "ig_reels_avg_watch_time": 16752,
     "follows": null,
     "profile_visits": null
+   },
+   "tag3": {
+    "reach": 1885,
+    "views": 2144,
+    "likes": 15,
+    "comments": 0,
+    "saved": 3,
+    "shares": 2,
+    "ig_reels_avg_watch_time": 16739,
+    "follows": null,
+    "profile_visits": null
+   }
+  },
+  "18084492242563091": {
+   "zeit": "2026-12-22 12:17",
+   "art": "Sonstiges",
+   "titel": "Mehrwertsteuer in Deutschland: Ein Tag lang nur 7 % zahlen ☕",
+   "sonderzeit": "07:30",
+   "aktuell": {
+    "reach": 27,
+    "views": 38,
+    "likes": 1,
+    "comments": 0,
+    "saved": 1,
+    "shares": 0,
+    "ig_reels_avg_watch_time": 10193,
+    "follows": null,
+    "profile_visits": null
+   }
+  },
+  "18065393660551113": {
+   "zeit": "2026-12-21 18:57",
+   "art": "Top Job",
+   "titel": "Softwareentwickler Testsysteme und Automatisierung (m/w/d) i",
+   "sonderzeit": null,
+   "aktuell": {
+    "reach": 31,
+    "views": 91,
+    "likes": 1,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "ig_reels_avg_watch_time": null,
+    "follows": 0,
+    "profile_visits": 0
    }
   }
  },
@@ -2408,7 +2464,8 @@
   "2026-12-18": 930,
   "2026-12-19": 930,
   "2026-12-20": 928,
-  "2026-12-21": 927
+  "2026-12-21": 927,
+  "2026-12-22": 926
  },
  "konto": {
   "2026-12-16": {
@@ -2563,7 +2620,10 @@
   },
   "2026-12-20": {
    "follows_and_unfollows": null,
-   "follows_and_unfollows_nach_typ": {},
+   "follows_and_unfollows_nach_typ": {
+    "FOLLOWER": 0,
+    "NON_FOLLOWER": 1
+   },
    "reach": 201,
    "reach_nach_typ": {
     "NON_FOLLOWER": 48,
@@ -2572,6 +2632,18 @@
    "profile_views": 5,
    "views": 371,
    "accounts_engaged": 1
+  },
+  "2026-12-21": {
+   "follows_and_unfollows": null,
+   "follows_and_unfollows_nach_typ": {},
+   "reach": 171,
+   "reach_nach_typ": {
+    "NON_FOLLOWER": 17,
+    "FOLLOWER": 154
+   },
+   "profile_views": 3,
+   "views": 366,
+   "accounts_engaged": 3
   }
  },
  "konto_fehler": {}
