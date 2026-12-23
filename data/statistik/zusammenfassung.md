@@ -32,7 +32,7 @@ Gruppen laut Instagram bei Follower-Bewegung: FOLLOWER, NON_FOLLOWER
 |---|---|---|---|---|---|
 | 21.12. | Top Job | Softwareentwickler Testsysteme und | 37 | 0 | 0 |
 | 18.12. | Top Job | IFS Senior Consultant (m/w/d) in Bad | 52 | 0 | 0 |
-| 16.12. | Top Job | Privatkundenberater (m/w/d) in | 51 | 0 | 0 |
+| 16.12. | Top Job | Privatkundenberater (m/w/d) in | 52 | 0 | 0 |
 | 15.12. | Top Job | Privatkundenberater (m/w/d) in | 70 | 0 | 0 |
 | 13.12. | Top Job | Einrichter CNC-Drehen (m/w/d) in | 49 | 0 | 0 |
 | 12.12. | Top Job | Personalreferent (m/w/d) in | 52 | 0 | 0 |
@@ -51,13 +51,13 @@ Gruppen laut Instagram bei Follower-Bewegung: FOLLOWER, NON_FOLLOWER
 
 | Datum | Format | Titel | Likes | Komm. | Reichw. | Aufrufe | Geteilt | Gespeich. | Sehdauer s |
 |---|---|---|---|---|---|---|---|---|---|
-| 23.12. 12:00 | Sketch | Wenn der Chef dein Arbeitszeugnis | 1 | 0 | 144 | 209 | 0 | 0 | 10.7 |
-| 22.12. 12:17 | Sonstiges | Mehrwertsteuer in Deutschland: Ein Tag | 3 | 0 | 160 | 189 | 0 | 1 | 10.6 |
+| 23.12. 12:00 | Sketch | Wenn der Chef dein Arbeitszeugnis | 1 | 0 | 216 | 257 | 0 | 0 | 12.7 |
+| 22.12. 12:17 | Sonstiges | Mehrwertsteuer in Deutschland: Ein Tag | 3 | 0 | 161 | 190 | 0 | 1 | 10.4 |
 | 21.12. 18:57 | Top Job | Softwareentwickler Testsysteme und | 1 | 0 | 37 | 110 | 0 | 0 | – |
 | 19.12. 12:16 | Sketch | Wenn der Bewerber das | 15 | 0 | 1900 | 2156 | 2 | 3 | 16.7 |
-| 18.12. 18:57 | Top Job | IFS Senior Consultant (m/w/d) in Bad | 1 | 0 | 52 | 145 | 0 | 0 | – |
-| 16.12. 18:57 | Top Job | Privatkundenberater (m/w/d) in | 1 | 0 | 51 | 135 | 0 | 0 | – |
-| 16.12. 12:15 | Sketch | Wenn dein Opa fragt, was du beruflich | 8 | 0 | 915 | 1057 | 0 | 2 | 16.9 |
+| 18.12. 18:57 | Top Job | IFS Senior Consultant (m/w/d) in Bad | 1 | 0 | 52 | 146 | 0 | 0 | – |
+| 16.12. 18:57 | Top Job | Privatkundenberater (m/w/d) in | 1 | 0 | 52 | 135 | 0 | 0 | – |
+| 16.12. 12:15 | Sketch | Wenn dein Opa fragt, was du beruflich | 8 | 0 | 916 | 1057 | 0 | 2 | 16.9 |
 | 15.12. 22:11 | Top Job | Privatkundenberater (m/w/d) in | 2 | 0 | 70 | 192 | 0 | 0 | – |
 | 13.12. 18:50 | Top Job | Einrichter CNC-Drehen (m/w/d) in | 2 | 0 | 49 | 124 | 0 | 0 | – |
 | 12.12. 18:50 | Top Job | Personalreferent (m/w/d) in | 1 | 0 | 52 | 159 | 0 | 0 | – |
@@ -73,8 +73,8 @@ Gruppen laut Instagram bei Follower-Bewegung: FOLLOWER, NON_FOLLOWER
 |---|---|---|---|---|---|---|
 | Top Job | 24 | 1.8 | 0 | 55 | 0.1 % | 3.2 % |
 | Reel | 4 | 5.8 | 0.2 | 296 | 0.9 % | 1.9 % |
-| Sketch | 9 | 14.3 | 0.2 | 1169 | 0.1 % | 1.2 % |
-| Sonstiges | 3 | 5.3 | 0 | 372 | 1.7 % | 1.4 % |
+| Sketch | 9 | 14.3 | 0.2 | 1177 | 0.1 % | 1.2 % |
+| Sonstiges | 3 | 5.3 | 0 | 373 | 1.7 % | 1.4 % |
 
 ## Beste und schwächste Beiträge (30 Tage)
 
@@ -89,4 +89,4 @@ Gruppen laut Instagram bei Follower-Bewegung: FOLLOWER, NON_FOLLOWER
 
 Mo: 2.2 · Di: 3.9 · Mi: 4.1 · Do: 2.2 · Fr: 6.2 · Sa: 13.0 · So: 3.8
 
-Rohdaten verschlüsselt in data/statistik/daten.enc · Abruf 2026-12-23 11:46 UTC
+Rohdaten verschlüsselt in data/statistik/daten.enc · Abruf 2026-12-23 12:23 UTC
