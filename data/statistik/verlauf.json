@@ -1462,8 +1462,8 @@
     "saved": 0,
     "shares": 0,
     "ig_reels_avg_watch_time": null,
-    "follows": 0,
-    "profile_visits": 1
+    "follows": null,
+    "profile_visits": null
    },
    "tag1": {
     "reach": 36,
@@ -1983,8 +1983,8 @@
    "titel": "Messtechniker (m/w/d) in Donaueschingen – 55.000 – 70.000 € ",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 56,
-    "views": 118,
+    "reach": 57,
+    "views": 120,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -2029,8 +2029,8 @@
    "titel": "Verfahrensmechaniker (m/w/d) in Schramberg – 50.000 – 58.000",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 64,
-    "views": 148,
+    "reach": 66,
+    "views": 151,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -2167,8 +2167,8 @@
    "titel": "Einrichter CNC-Drehen (m/w/d) in Gosheim – 25 € / Stunde – V",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 49,
-    "views": 124,
+    "reach": 50,
+    "views": 125,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -2213,8 +2213,8 @@
    "titel": "Privatkundenberater (m/w/d) in Villingen-Schwenningen – 50.0",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 70,
-    "views": 192,
+    "reach": 71,
+    "views": 195,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -2313,8 +2313,8 @@
    "titel": "Privatkundenberater (m/w/d) in Blumberg – 50.000 – 75.000 € ",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 52,
-    "views": 135,
+    "reach": 53,
+    "views": 138,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -2344,6 +2344,17 @@
     "ig_reels_avg_watch_time": null,
     "follows": 0,
     "profile_visits": 0
+   },
+   "tag7": {
+    "reach": 53,
+    "views": 138,
+    "likes": 1,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "ig_reels_avg_watch_time": null,
+    "follows": 0,
+    "profile_visits": 0
    }
   },
   "18123896474087742": {
@@ -2352,8 +2363,8 @@
    "titel": "IFS Senior Consultant (m/w/d) in Bad Krozingen – 85.000 – 11",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 52,
-    "views": 146,
+    "reach": 53,
+    "views": 148,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -2391,13 +2402,13 @@
    "titel": "Wenn der Bewerber das Vorstellungsgespräch führt 😎",
    "sonderzeit": "11:00",
    "aktuell": {
-    "reach": 1900,
-    "views": 2156,
+    "reach": 1902,
+    "views": 2160,
     "likes": 15,
     "comments": 0,
     "saved": 3,
     "shares": 2,
-    "ig_reels_avg_watch_time": 16663,
+    "ig_reels_avg_watch_time": 16632,
     "follows": null,
     "profile_visits": null
    },
@@ -2430,13 +2441,13 @@
    "titel": "Mehrwertsteuer in Deutschland: Ein Tag lang nur 7 % zahlen ☕",
    "sonderzeit": "07:30",
    "aktuell": {
-    "reach": 161,
-    "views": 190,
+    "reach": 169,
+    "views": 199,
     "likes": 3,
     "comments": 0,
     "saved": 1,
     "shares": 0,
-    "ig_reels_avg_watch_time": 10392,
+    "ig_reels_avg_watch_time": 10177,
     "follows": null,
     "profile_visits": null
    },
@@ -2458,8 +2469,8 @@
    "titel": "Softwareentwickler Testsysteme und Automatisierung (m/w/d) i",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 37,
-    "views": 110,
+    "reach": 40,
+    "views": 118,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -2486,15 +2497,43 @@
    "titel": "Wenn der Chef dein Arbeitszeugnis schreibt 📝",
    "sonderzeit": "12:00",
    "aktuell": {
-    "reach": 216,
-    "views": 257,
-    "likes": 1,
+    "reach": 1456,
+    "views": 1645,
+    "likes": 17,
+    "comments": 0,
+    "saved": 3,
+    "shares": 0,
+    "ig_reels_avg_watch_time": 18937,
+    "follows": null,
+    "profile_visits": null
+   },
+   "tag1": {
+    "reach": 1456,
+    "views": 1645,
+    "likes": 17,
+    "comments": 0,
+    "saved": 3,
+    "shares": 0,
+    "ig_reels_avg_watch_time": 18937,
+    "follows": null,
+    "profile_visits": null
+   }
+  },
+  "18659860168025462": {
+   "zeit": "2026-12-23 18:57",
+   "art": "Top Job",
+   "titel": "Zerspanungsmechaniker (m/w/d) in Titisee – 50.000 – 60.000 €",
+   "sonderzeit": null,
+   "aktuell": {
+    "reach": 23,
+    "views": 51,
+    "likes": 2,
     "comments": 0,
     "saved": 0,
     "shares": 0,
-    "ig_reels_avg_watch_time": 12717,
-    "follows": null,
-    "profile_visits": null
+    "ig_reels_avg_watch_time": null,
+    "follows": 0,
+    "profile_visits": 0
    }
   }
  },
@@ -2527,7 +2566,8 @@
   "2026-12-20": 928,
   "2026-12-21": 927,
   "2026-12-22": 926,
-  "2026-12-23": 925
+  "2026-12-23": 925,
+  "2026-12-24": 926
  },
  "konto": {
   "2026-12-16": {
@@ -2712,7 +2752,10 @@
   },
   "2026-12-22": {
    "follows_and_unfollows": null,
-   "follows_and_unfollows_nach_typ": {},
+   "follows_and_unfollows_nach_typ": {
+    "FOLLOWER": 0,
+    "NON_FOLLOWER": 1
+   },
    "reach": 226,
    "reach_nach_typ": {
     "NON_FOLLOWER": 77,
@@ -2721,6 +2764,18 @@
    "profile_views": 2,
    "views": 355,
    "accounts_engaged": 2
+  },
+  "2026-12-23": {
+   "follows_and_unfollows": null,
+   "follows_and_unfollows_nach_typ": {},
+   "reach": 1556,
+   "reach_nach_typ": {
+    "NON_FOLLOWER": 1456,
+    "FOLLOWER": 94
+   },
+   "profile_views": 3,
+   "views": 1846,
+   "accounts_engaged": 20
   }
  },
  "konto_fehler": {}
