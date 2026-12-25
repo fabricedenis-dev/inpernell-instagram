@@ -1,0 +1,11 @@
+{
+  "name": "inpernell-bewerbung-test",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-01",
+  "account_id": "1a64b1e6b26d8839a4ba720560a04ad3",
+  "workers_dev": true,
+  "build": { "command": "node build.mjs" },
+  "ratelimits": [{ "name": "BREMSE", "namespace_id": "4711", "simple": { "limit": 8, "period": 60 } }],
+  // STELLEN: nur diese Stellen sind offen (Slug aus Recruitee). RT_TOKEN (Secret) ist spätestens ab 10.02.2027 nötig.
+  "vars": { "STELLEN": "verfahrensmechaniker-mwd" }
+}
