@@ -1550,8 +1550,8 @@
     "saved": 0,
     "shares": 0,
     "ig_reels_avg_watch_time": null,
-    "follows": 0,
-    "profile_visits": 1
+    "follows": null,
+    "profile_visits": null
    },
    "tag1": {
     "reach": 32,
@@ -1587,8 +1587,8 @@
    "titel": "SPS-Programmierer (w/m/d) in Schramberg – 60.000 – 80.000 € ",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 65,
-    "views": 149,
+    "reach": 66,
+    "views": 151,
     "likes": 0,
     "comments": 0,
     "saved": 0,
@@ -2030,7 +2030,7 @@
    "sonderzeit": null,
    "aktuell": {
     "reach": 66,
-    "views": 151,
+    "views": 152,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -2075,15 +2075,15 @@
    "titel": "Personalreferent (m/w/d) in Renquishausen – 50.000 – 70.000 ",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 52,
-    "views": 159,
+    "reach": 53,
+    "views": 162,
     "likes": 1,
     "comments": 0,
     "saved": 0,
     "shares": 0,
     "ig_reels_avg_watch_time": null,
     "follows": 0,
-    "profile_visits": 0
+    "profile_visits": 1
    },
    "tag1": {
     "reach": 34,
@@ -2121,13 +2121,13 @@
    "titel": "Wenn die Stellenanzeige zu gut klingt 👀",
    "sonderzeit": "11:00",
    "aktuell": {
-    "reach": 1501,
-    "views": 1806,
+    "reach": 1503,
+    "views": 1811,
     "likes": 31,
     "comments": 0,
     "saved": 3,
     "shares": 1,
-    "ig_reels_avg_watch_time": 14167,
+    "ig_reels_avg_watch_time": 14162,
     "follows": null,
     "profile_visits": null
    },
@@ -2167,8 +2167,8 @@
    "titel": "Einrichter CNC-Drehen (m/w/d) in Gosheim – 25 € / Stunde – V",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 50,
-    "views": 125,
+    "reach": 52,
+    "views": 131,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -2313,8 +2313,8 @@
    "titel": "Privatkundenberater (m/w/d) in Blumberg – 50.000 – 75.000 € ",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 53,
-    "views": 138,
+    "reach": 54,
+    "views": 141,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -2363,8 +2363,8 @@
    "titel": "IFS Senior Consultant (m/w/d) in Bad Krozingen – 85.000 – 11",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 53,
-    "views": 148,
+    "reach": 54,
+    "views": 149,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -2402,13 +2402,13 @@
    "titel": "Wenn der Bewerber das Vorstellungsgespräch führt 😎",
    "sonderzeit": "11:00",
    "aktuell": {
-    "reach": 1902,
-    "views": 2160,
+    "reach": 1905,
+    "views": 2161,
     "likes": 15,
     "comments": 0,
     "saved": 3,
     "shares": 2,
-    "ig_reels_avg_watch_time": 16632,
+    "ig_reels_avg_watch_time": 16625,
     "follows": null,
     "profile_visits": null
    },
@@ -2441,13 +2441,13 @@
    "titel": "Mehrwertsteuer in Deutschland: Ein Tag lang nur 7 % zahlen ☕",
    "sonderzeit": "07:30",
    "aktuell": {
-    "reach": 169,
-    "views": 199,
+    "reach": 174,
+    "views": 207,
     "likes": 3,
     "comments": 0,
     "saved": 1,
     "shares": 0,
-    "ig_reels_avg_watch_time": 10177,
+    "ig_reels_avg_watch_time": 10057,
     "follows": null,
     "profile_visits": null
    },
@@ -2461,6 +2461,17 @@
     "ig_reels_avg_watch_time": 10551,
     "follows": null,
     "profile_visits": null
+   },
+   "tag3": {
+    "reach": 174,
+    "views": 207,
+    "likes": 3,
+    "comments": 0,
+    "saved": 1,
+    "shares": 0,
+    "ig_reels_avg_watch_time": 10057,
+    "follows": null,
+    "profile_visits": null
    }
   },
   "18065393660551113": {
@@ -2469,8 +2480,8 @@
    "titel": "Softwareentwickler Testsysteme und Automatisierung (m/w/d) i",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 40,
-    "views": 118,
+    "reach": 44,
+    "views": 133,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -2489,6 +2500,17 @@
     "ig_reels_avg_watch_time": null,
     "follows": 0,
     "profile_visits": 0
+   },
+   "tag3": {
+    "reach": 44,
+    "views": 133,
+    "likes": 1,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "ig_reels_avg_watch_time": null,
+    "follows": 0,
+    "profile_visits": 0
    }
   },
   "18506002531109300": {
@@ -2497,13 +2519,13 @@
    "titel": "Wenn der Chef dein Arbeitszeugnis schreibt 📝",
    "sonderzeit": "12:00",
    "aktuell": {
-    "reach": 1456,
-    "views": 1645,
-    "likes": 17,
+    "reach": 1472,
+    "views": 1662,
+    "likes": 18,
     "comments": 0,
     "saved": 3,
     "shares": 0,
-    "ig_reels_avg_watch_time": 18937,
+    "ig_reels_avg_watch_time": 18870,
     "follows": null,
     "profile_visits": null
    },
@@ -2525,8 +2547,19 @@
    "titel": "Zerspanungsmechaniker (m/w/d) in Titisee – 50.000 – 60.000 €",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 23,
-    "views": 51,
+    "reach": 30,
+    "views": 69,
+    "likes": 2,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "ig_reels_avg_watch_time": null,
+    "follows": 0,
+    "profile_visits": 0
+   },
+   "tag1": {
+    "reach": 30,
+    "views": 69,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -2567,7 +2600,8 @@
   "2026-12-21": 927,
   "2026-12-22": 926,
   "2026-12-23": 925,
-  "2026-12-24": 926
+  "2026-12-24": 926,
+  "2026-12-25": 926
  },
  "konto": {
   "2026-12-16": {
@@ -2767,15 +2801,30 @@
   },
   "2026-12-23": {
    "follows_and_unfollows": null,
-   "follows_and_unfollows_nach_typ": {},
-   "reach": 1556,
+   "follows_and_unfollows_nach_typ": {
+    "FOLLOWER": 1,
+    "NON_FOLLOWER": 0
+   },
+   "reach": 1558,
    "reach_nach_typ": {
-    "NON_FOLLOWER": 1456,
-    "FOLLOWER": 94
+    "FOLLOWER": 94,
+    "NON_FOLLOWER": 1458
    },
    "profile_views": 3,
-   "views": 1846,
+   "views": 1847,
    "accounts_engaged": 20
+  },
+  "2026-12-24": {
+   "follows_and_unfollows": null,
+   "follows_and_unfollows_nach_typ": {},
+   "reach": 89,
+   "reach_nach_typ": {
+    "NON_FOLLOWER": 16,
+    "FOLLOWER": 73
+   },
+   "profile_views": 3,
+   "views": 167,
+   "accounts_engaged": 2
   }
  },
  "konto_fehler": {}
