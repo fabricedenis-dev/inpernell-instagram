@@ -1594,8 +1594,8 @@
     "saved": 0,
     "shares": 0,
     "ig_reels_avg_watch_time": null,
-    "follows": 0,
-    "profile_visits": 1
+    "follows": null,
+    "profile_visits": null
    },
    "tag1": {
     "reach": 33,
@@ -1631,13 +1631,13 @@
    "titel": "Personalvermittler, wenn sie checken, was Umsatz wirklich is",
    "sonderzeit": "11:00",
    "aktuell": {
-    "reach": 2796,
-    "views": 3273,
+    "reach": 2800,
+    "views": 3274,
     "likes": 26,
     "comments": 1,
     "saved": 4,
     "shares": 5,
-    "ig_reels_avg_watch_time": 37185,
+    "ig_reels_avg_watch_time": 37174,
     "follows": null,
     "profile_visits": null
    },
@@ -2029,8 +2029,8 @@
    "titel": "Verfahrensmechaniker (m/w/d) in Schramberg – 50.000 – 58.000",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 66,
-    "views": 152,
+    "reach": 67,
+    "views": 155,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -2075,8 +2075,8 @@
    "titel": "Personalreferent (m/w/d) in Renquishausen – 50.000 – 70.000 ",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 53,
-    "views": 162,
+    "reach": 54,
+    "views": 166,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -2127,7 +2127,7 @@
     "comments": 0,
     "saved": 3,
     "shares": 1,
-    "ig_reels_avg_watch_time": 14162,
+    "ig_reels_avg_watch_time": 14155,
     "follows": null,
     "profile_visits": null
    },
@@ -2167,8 +2167,8 @@
    "titel": "Einrichter CNC-Drehen (m/w/d) in Gosheim – 25 € / Stunde – V",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 52,
-    "views": 131,
+    "reach": 53,
+    "views": 135,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -2213,8 +2213,8 @@
    "titel": "Privatkundenberater (m/w/d) in Villingen-Schwenningen – 50.0",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 71,
-    "views": 195,
+    "reach": 74,
+    "views": 201,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -2263,13 +2263,13 @@
    "titel": "Wenn dein Opa fragt, was du beruflich machst 👴",
    "sonderzeit": "12:00",
    "aktuell": {
-    "reach": 916,
-    "views": 1057,
+    "reach": 917,
+    "views": 1058,
     "likes": 8,
     "comments": 0,
     "saved": 2,
     "shares": 0,
-    "ig_reels_avg_watch_time": 16932,
+    "ig_reels_avg_watch_time": 16916,
     "follows": null,
     "profile_visits": null
    },
@@ -2313,8 +2313,8 @@
    "titel": "Privatkundenberater (m/w/d) in Blumberg – 50.000 – 75.000 € ",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 54,
-    "views": 141,
+    "reach": 55,
+    "views": 152,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -2363,8 +2363,8 @@
    "titel": "IFS Senior Consultant (m/w/d) in Bad Krozingen – 85.000 – 11",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 54,
-    "views": 149,
+    "reach": 58,
+    "views": 154,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -2394,6 +2394,17 @@
     "ig_reels_avg_watch_time": null,
     "follows": 0,
     "profile_visits": 0
+   },
+   "tag7": {
+    "reach": 58,
+    "views": 154,
+    "likes": 1,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "ig_reels_avg_watch_time": null,
+    "follows": 0,
+    "profile_visits": 0
    }
   },
   "18108559010642243": {
@@ -2402,13 +2413,13 @@
    "titel": "Wenn der Bewerber das Vorstellungsgespräch führt 😎",
    "sonderzeit": "11:00",
    "aktuell": {
-    "reach": 1905,
-    "views": 2161,
+    "reach": 1907,
+    "views": 2167,
     "likes": 15,
     "comments": 0,
     "saved": 3,
     "shares": 2,
-    "ig_reels_avg_watch_time": 16625,
+    "ig_reels_avg_watch_time": 16588,
     "follows": null,
     "profile_visits": null
    },
@@ -2433,6 +2444,17 @@
     "ig_reels_avg_watch_time": 16739,
     "follows": null,
     "profile_visits": null
+   },
+   "tag7": {
+    "reach": 1907,
+    "views": 2167,
+    "likes": 15,
+    "comments": 0,
+    "saved": 3,
+    "shares": 2,
+    "ig_reels_avg_watch_time": 16588,
+    "follows": null,
+    "profile_visits": null
    }
   },
   "18084492242563091": {
@@ -2441,13 +2463,13 @@
    "titel": "Mehrwertsteuer in Deutschland: Ein Tag lang nur 7 % zahlen ☕",
    "sonderzeit": "07:30",
    "aktuell": {
-    "reach": 174,
-    "views": 207,
+    "reach": 179,
+    "views": 217,
     "likes": 3,
     "comments": 0,
     "saved": 1,
     "shares": 0,
-    "ig_reels_avg_watch_time": 10057,
+    "ig_reels_avg_watch_time": 10117,
     "follows": null,
     "profile_visits": null
    },
@@ -2480,8 +2502,8 @@
    "titel": "Softwareentwickler Testsysteme und Automatisierung (m/w/d) i",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 44,
-    "views": 133,
+    "reach": 48,
+    "views": 141,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -2519,13 +2541,13 @@
    "titel": "Wenn der Chef dein Arbeitszeugnis schreibt 📝",
    "sonderzeit": "12:00",
    "aktuell": {
-    "reach": 1472,
-    "views": 1662,
+    "reach": 1480,
+    "views": 1672,
     "likes": 18,
     "comments": 0,
     "saved": 3,
     "shares": 0,
-    "ig_reels_avg_watch_time": 18870,
+    "ig_reels_avg_watch_time": 18787,
     "follows": null,
     "profile_visits": null
    },
@@ -2539,6 +2561,17 @@
     "ig_reels_avg_watch_time": 18937,
     "follows": null,
     "profile_visits": null
+   },
+   "tag3": {
+    "reach": 1480,
+    "views": 1672,
+    "likes": 18,
+    "comments": 0,
+    "saved": 3,
+    "shares": 0,
+    "ig_reels_avg_watch_time": 18787,
+    "follows": null,
+    "profile_visits": null
    }
   },
   "18659860168025462": {
@@ -2547,8 +2580,8 @@
    "titel": "Zerspanungsmechaniker (m/w/d) in Titisee – 50.000 – 60.000 €",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 30,
-    "views": 69,
+    "reach": 33,
+    "views": 76,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -2567,6 +2600,40 @@
     "ig_reels_avg_watch_time": null,
     "follows": 0,
     "profile_visits": 0
+   }
+  },
+  "18107512403538555": {
+   "zeit": "2026-12-26 11:01",
+   "art": "Sketch",
+   "titel": "Leute, die seit 5 Minuten selbstständig sind 🧾",
+   "sonderzeit": "11:00",
+   "aktuell": {
+    "reach": 360,
+    "views": 616,
+    "likes": 7,
+    "comments": 0,
+    "saved": 4,
+    "shares": 0,
+    "ig_reels_avg_watch_time": 20813,
+    "follows": null,
+    "profile_visits": null
+   }
+  },
+  "18365065204223263": {
+   "zeit": "2026-12-25 18:57",
+   "art": "Top Job",
+   "titel": "Verfahrensmechaniker (m/w/d) in Schramberg – 50.000 – 58.000",
+   "sonderzeit": null,
+   "aktuell": {
+    "reach": 39,
+    "views": 108,
+    "likes": 2,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "ig_reels_avg_watch_time": null,
+    "follows": 0,
+    "profile_visits": 3
    }
   }
  },
@@ -2601,7 +2668,8 @@
   "2026-12-22": 926,
   "2026-12-23": 925,
   "2026-12-24": 926,
-  "2026-12-25": 926
+  "2026-12-25": 926,
+  "2026-12-26": 925
  },
  "konto": {
   "2026-12-16": {
@@ -2816,7 +2884,10 @@
   },
   "2026-12-24": {
    "follows_and_unfollows": null,
-   "follows_and_unfollows_nach_typ": {},
+   "follows_and_unfollows_nach_typ": {
+    "FOLLOWER": 0,
+    "NON_FOLLOWER": 0
+   },
    "reach": 89,
    "reach_nach_typ": {
     "NON_FOLLOWER": 16,
@@ -2824,6 +2895,18 @@
    },
    "profile_views": 3,
    "views": 167,
+   "accounts_engaged": 2
+  },
+  "2026-12-25": {
+   "follows_and_unfollows": null,
+   "follows_and_unfollows_nach_typ": {},
+   "reach": 118,
+   "reach_nach_typ": {
+    "FOLLOWER": 110,
+    "NON_FOLLOWER": 8
+   },
+   "profile_views": 3,
+   "views": 290,
    "accounts_engaged": 2
   }
  },
