@@ -1682,8 +1682,8 @@
     "saved": 0,
     "shares": 0,
     "ig_reels_avg_watch_time": null,
-    "follows": 0,
-    "profile_visits": 1
+    "follows": null,
+    "profile_visits": null
    },
    "tag1": {
     "reach": 35,
@@ -2075,8 +2075,8 @@
    "titel": "Personalreferent (m/w/d) in Renquishausen – 50.000 – 70.000 ",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 54,
-    "views": 166,
+    "reach": 56,
+    "views": 170,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -2167,8 +2167,8 @@
    "titel": "Einrichter CNC-Drehen (m/w/d) in Gosheim – 25 € / Stunde – V",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 53,
-    "views": 135,
+    "reach": 54,
+    "views": 140,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -2213,8 +2213,8 @@
    "titel": "Privatkundenberater (m/w/d) in Villingen-Schwenningen – 50.0",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 74,
-    "views": 201,
+    "reach": 76,
+    "views": 204,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -2263,13 +2263,13 @@
    "titel": "Wenn dein Opa fragt, was du beruflich machst 👴",
    "sonderzeit": "12:00",
    "aktuell": {
-    "reach": 917,
-    "views": 1058,
+    "reach": 918,
+    "views": 1059,
     "likes": 8,
     "comments": 0,
     "saved": 2,
     "shares": 0,
-    "ig_reels_avg_watch_time": 16916,
+    "ig_reels_avg_watch_time": 16900,
     "follows": null,
     "profile_visits": null
    },
@@ -2313,8 +2313,8 @@
    "titel": "Privatkundenberater (m/w/d) in Blumberg – 50.000 – 75.000 € ",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 55,
-    "views": 152,
+    "reach": 56,
+    "views": 156,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -2363,8 +2363,8 @@
    "titel": "IFS Senior Consultant (m/w/d) in Bad Krozingen – 85.000 – 11",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 58,
-    "views": 154,
+    "reach": 60,
+    "views": 159,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -2413,13 +2413,13 @@
    "titel": "Wenn der Bewerber das Vorstellungsgespräch führt 😎",
    "sonderzeit": "11:00",
    "aktuell": {
-    "reach": 1907,
-    "views": 2167,
+    "reach": 1915,
+    "views": 2172,
     "likes": 15,
     "comments": 0,
     "saved": 3,
     "shares": 2,
-    "ig_reels_avg_watch_time": 16588,
+    "ig_reels_avg_watch_time": 16594,
     "follows": null,
     "profile_visits": null
    },
@@ -2463,13 +2463,13 @@
    "titel": "Mehrwertsteuer in Deutschland: Ein Tag lang nur 7 % zahlen ☕",
    "sonderzeit": "07:30",
    "aktuell": {
-    "reach": 179,
-    "views": 217,
+    "reach": 185,
+    "views": 228,
     "likes": 3,
     "comments": 0,
     "saved": 1,
     "shares": 0,
-    "ig_reels_avg_watch_time": 10117,
+    "ig_reels_avg_watch_time": 10515,
     "follows": null,
     "profile_visits": null
    },
@@ -2502,8 +2502,8 @@
    "titel": "Softwareentwickler Testsysteme und Automatisierung (m/w/d) i",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 48,
-    "views": 141,
+    "reach": 50,
+    "views": 147,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -2541,13 +2541,13 @@
    "titel": "Wenn der Chef dein Arbeitszeugnis schreibt 📝",
    "sonderzeit": "12:00",
    "aktuell": {
-    "reach": 1480,
-    "views": 1672,
+    "reach": 1487,
+    "views": 1679,
     "likes": 18,
     "comments": 0,
     "saved": 3,
     "shares": 0,
-    "ig_reels_avg_watch_time": 18787,
+    "ig_reels_avg_watch_time": 18724,
     "follows": null,
     "profile_visits": null
    },
@@ -2580,8 +2580,8 @@
    "titel": "Zerspanungsmechaniker (m/w/d) in Titisee – 50.000 – 60.000 €",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 33,
-    "views": 76,
+    "reach": 40,
+    "views": 92,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -2600,6 +2600,17 @@
     "ig_reels_avg_watch_time": null,
     "follows": 0,
     "profile_visits": 0
+   },
+   "tag3": {
+    "reach": 40,
+    "views": 92,
+    "likes": 2,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "ig_reels_avg_watch_time": null,
+    "follows": 0,
+    "profile_visits": 0
    }
   },
   "18107512403538555": {
@@ -2608,13 +2619,24 @@
    "titel": "Leute, die seit 5 Minuten selbstständig sind 🧾",
    "sonderzeit": "11:00",
    "aktuell": {
-    "reach": 360,
-    "views": 616,
-    "likes": 7,
+    "reach": 1588,
+    "views": 1854,
+    "likes": 29,
     "comments": 0,
-    "saved": 4,
-    "shares": 0,
-    "ig_reels_avg_watch_time": 20813,
+    "saved": 5,
+    "shares": 4,
+    "ig_reels_avg_watch_time": 28274,
+    "follows": null,
+    "profile_visits": null
+   },
+   "tag1": {
+    "reach": 1588,
+    "views": 1854,
+    "likes": 29,
+    "comments": 0,
+    "saved": 5,
+    "shares": 4,
+    "ig_reels_avg_watch_time": 28274,
     "follows": null,
     "profile_visits": null
    }
@@ -2625,8 +2647,19 @@
    "titel": "Verfahrensmechaniker (m/w/d) in Schramberg – 50.000 – 58.000",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 39,
-    "views": 108,
+    "reach": 46,
+    "views": 124,
+    "likes": 2,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "ig_reels_avg_watch_time": null,
+    "follows": 0,
+    "profile_visits": 3
+   },
+   "tag1": {
+    "reach": 46,
+    "views": 124,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -2669,7 +2702,8 @@
   "2026-12-23": 925,
   "2026-12-24": 926,
   "2026-12-25": 926,
-  "2026-12-26": 925
+  "2026-12-26": 925,
+  "2026-12-27": 925
  },
  "konto": {
   "2026-12-16": {
@@ -2899,7 +2933,10 @@
   },
   "2026-12-25": {
    "follows_and_unfollows": null,
-   "follows_and_unfollows_nach_typ": {},
+   "follows_and_unfollows_nach_typ": {
+    "FOLLOWER": 0,
+    "NON_FOLLOWER": 1
+   },
    "reach": 118,
    "reach_nach_typ": {
     "FOLLOWER": 110,
@@ -2908,6 +2945,18 @@
    "profile_views": 3,
    "views": 290,
    "accounts_engaged": 2
+  },
+  "2026-12-26": {
+   "follows_and_unfollows": null,
+   "follows_and_unfollows_nach_typ": {},
+   "reach": 1586,
+   "reach_nach_typ": {
+    "NON_FOLLOWER": 1483,
+    "FOLLOWER": 125
+   },
+   "profile_views": 4,
+   "views": 2125,
+   "accounts_engaged": 37
   }
  },
  "konto_fehler": {}
