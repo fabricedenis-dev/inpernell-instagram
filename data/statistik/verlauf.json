@@ -1632,12 +1632,12 @@
    "sonderzeit": "11:00",
    "aktuell": {
     "reach": 2800,
-    "views": 3274,
+    "views": 3275,
     "likes": 26,
     "comments": 1,
     "saved": 4,
     "shares": 5,
-    "ig_reels_avg_watch_time": 37174,
+    "ig_reels_avg_watch_time": 37161,
     "follows": null,
     "profile_visits": null
    },
@@ -1726,8 +1726,8 @@
     "saved": 0,
     "shares": 0,
     "ig_reels_avg_watch_time": null,
-    "follows": 0,
-    "profile_visits": 1
+    "follows": null,
+    "profile_visits": null
    },
    "tag1": {
     "reach": 37,
@@ -1807,8 +1807,8 @@
    "titel": "Konstrukteur & Entwickler (m/w/d) in Tuttlingen – 65.000 – 8",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 57,
-    "views": 145,
+    "reach": 58,
+    "views": 146,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -1851,8 +1851,8 @@
    "titel": "Manager Arbeitsschutz & Fachkraft für Arbeitssicherheit (m/w",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 189,
-    "views": 355,
+    "reach": 190,
+    "views": 356,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -1940,12 +1940,12 @@
    "sonderzeit": "12:00",
    "aktuell": {
     "reach": 773,
-    "views": 942,
+    "views": 943,
     "likes": 13,
     "comments": 0,
     "saved": 4,
     "shares": 5,
-    "ig_reels_avg_watch_time": 10189,
+    "ig_reels_avg_watch_time": 10177,
     "follows": null,
     "profile_visits": null
    },
@@ -2121,13 +2121,13 @@
    "titel": "Wenn die Stellenanzeige zu gut klingt 👀",
    "sonderzeit": "11:00",
    "aktuell": {
-    "reach": 1503,
-    "views": 1811,
+    "reach": 1505,
+    "views": 1812,
     "likes": 31,
     "comments": 0,
     "saved": 3,
     "shares": 1,
-    "ig_reels_avg_watch_time": 14155,
+    "ig_reels_avg_watch_time": 14146,
     "follows": null,
     "profile_visits": null
    },
@@ -2167,8 +2167,8 @@
    "titel": "Einrichter CNC-Drehen (m/w/d) in Gosheim – 25 € / Stunde – V",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 54,
-    "views": 140,
+    "reach": 56,
+    "views": 142,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -2213,8 +2213,8 @@
    "titel": "Privatkundenberater (m/w/d) in Villingen-Schwenningen – 50.0",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 76,
-    "views": 204,
+    "reach": 77,
+    "views": 205,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -2263,7 +2263,7 @@
    "titel": "Wenn dein Opa fragt, was du beruflich machst 👴",
    "sonderzeit": "12:00",
    "aktuell": {
-    "reach": 918,
+    "reach": 919,
     "views": 1059,
     "likes": 8,
     "comments": 0,
@@ -2313,8 +2313,8 @@
    "titel": "Privatkundenberater (m/w/d) in Blumberg – 50.000 – 75.000 € ",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 56,
-    "views": 156,
+    "reach": 57,
+    "views": 158,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -2463,13 +2463,13 @@
    "titel": "Mehrwertsteuer in Deutschland: Ein Tag lang nur 7 % zahlen ☕",
    "sonderzeit": "07:30",
    "aktuell": {
-    "reach": 185,
-    "views": 228,
+    "reach": 192,
+    "views": 235,
     "likes": 3,
     "comments": 0,
     "saved": 1,
     "shares": 0,
-    "ig_reels_avg_watch_time": 10515,
+    "ig_reels_avg_watch_time": 10561,
     "follows": null,
     "profile_visits": null
    },
@@ -2502,8 +2502,8 @@
    "titel": "Softwareentwickler Testsysteme und Automatisierung (m/w/d) i",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 50,
-    "views": 147,
+    "reach": 52,
+    "views": 149,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -2533,6 +2533,17 @@
     "ig_reels_avg_watch_time": null,
     "follows": 0,
     "profile_visits": 0
+   },
+   "tag7": {
+    "reach": 52,
+    "views": 149,
+    "likes": 1,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "ig_reels_avg_watch_time": null,
+    "follows": 0,
+    "profile_visits": 0
    }
   },
   "18506002531109300": {
@@ -2541,13 +2552,13 @@
    "titel": "Wenn der Chef dein Arbeitszeugnis schreibt 📝",
    "sonderzeit": "12:00",
    "aktuell": {
-    "reach": 1487,
-    "views": 1679,
+    "reach": 1491,
+    "views": 1684,
     "likes": 18,
     "comments": 0,
     "saved": 3,
     "shares": 0,
-    "ig_reels_avg_watch_time": 18724,
+    "ig_reels_avg_watch_time": 18665,
     "follows": null,
     "profile_visits": null
    },
@@ -2580,8 +2591,8 @@
    "titel": "Zerspanungsmechaniker (m/w/d) in Titisee – 50.000 – 60.000 €",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 40,
-    "views": 92,
+    "reach": 44,
+    "views": 105,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -2619,13 +2630,13 @@
    "titel": "Leute, die seit 5 Minuten selbstständig sind 🧾",
    "sonderzeit": "11:00",
    "aktuell": {
-    "reach": 1588,
-    "views": 1854,
+    "reach": 1595,
+    "views": 1867,
     "likes": 29,
     "comments": 0,
     "saved": 5,
     "shares": 4,
-    "ig_reels_avg_watch_time": 28274,
+    "ig_reels_avg_watch_time": 28235,
     "follows": null,
     "profile_visits": null
    },
@@ -2647,8 +2658,8 @@
    "titel": "Verfahrensmechaniker (m/w/d) in Schramberg – 50.000 – 58.000",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 46,
-    "views": 124,
+    "reach": 52,
+    "views": 140,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -2667,6 +2678,45 @@
     "ig_reels_avg_watch_time": null,
     "follows": 0,
     "profile_visits": 3
+   },
+   "tag3": {
+    "reach": 52,
+    "views": 140,
+    "likes": 2,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "ig_reels_avg_watch_time": null,
+    "follows": 0,
+    "profile_visits": 3
+   }
+  },
+  "18137760445770917": {
+   "zeit": "2026-12-27 17:00",
+   "art": "Sonstiges",
+   "titel": "Sozialabgaben 2027: Was sich für dich ändert 💸",
+   "sonderzeit": "17:00",
+   "aktuell": {
+    "reach": 224,
+    "views": 267,
+    "likes": 0,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "ig_reels_avg_watch_time": 9145,
+    "follows": null,
+    "profile_visits": null
+   },
+   "tag1": {
+    "reach": 224,
+    "views": 267,
+    "likes": 0,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "ig_reels_avg_watch_time": 9145,
+    "follows": null,
+    "profile_visits": null
    }
   }
  },
@@ -2703,7 +2753,8 @@
   "2026-12-24": 926,
   "2026-12-25": 926,
   "2026-12-26": 925,
-  "2026-12-27": 925
+  "2026-12-27": 925,
+  "2026-12-28": 925
  },
  "konto": {
   "2026-12-16": {
@@ -2948,7 +2999,10 @@
   },
   "2026-12-26": {
    "follows_and_unfollows": null,
-   "follows_and_unfollows_nach_typ": {},
+   "follows_and_unfollows_nach_typ": {
+    "FOLLOWER": 0,
+    "NON_FOLLOWER": 0
+   },
    "reach": 1586,
    "reach_nach_typ": {
     "NON_FOLLOWER": 1483,
@@ -2957,6 +3011,18 @@
    "profile_views": 4,
    "views": 2125,
    "accounts_engaged": 37
+  },
+  "2026-12-27": {
+   "follows_and_unfollows": null,
+   "follows_and_unfollows_nach_typ": {},
+   "reach": 292,
+   "reach_nach_typ": {
+    "NON_FOLLOWER": 163,
+    "FOLLOWER": 129
+   },
+   "profile_views": 7,
+   "views": 439,
+   "accounts_engaged": 1
   }
  },
  "konto_fehler": {}
