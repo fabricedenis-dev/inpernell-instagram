@@ -1814,8 +1814,8 @@
     "saved": 0,
     "shares": 0,
     "ig_reels_avg_watch_time": null,
-    "follows": 0,
-    "profile_visits": 0
+    "follows": null,
+    "profile_visits": null
    },
    "tag1": {
     "reach": 30,
@@ -2122,12 +2122,12 @@
    "sonderzeit": "11:00",
    "aktuell": {
     "reach": 1505,
-    "views": 1812,
+    "views": 1813,
     "likes": 31,
     "comments": 0,
     "saved": 3,
     "shares": 1,
-    "ig_reels_avg_watch_time": 14146,
+    "ig_reels_avg_watch_time": 14137,
     "follows": null,
     "profile_visits": null
    },
@@ -2213,8 +2213,8 @@
    "titel": "Privatkundenberater (m/w/d) in Villingen-Schwenningen – 50.0",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 77,
-    "views": 205,
+    "reach": 78,
+    "views": 206,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -2263,13 +2263,13 @@
    "titel": "Wenn dein Opa fragt, was du beruflich machst 👴",
    "sonderzeit": "12:00",
    "aktuell": {
-    "reach": 919,
-    "views": 1059,
+    "reach": 920,
+    "views": 1060,
     "likes": 8,
     "comments": 0,
     "saved": 2,
     "shares": 0,
-    "ig_reels_avg_watch_time": 16900,
+    "ig_reels_avg_watch_time": 16882,
     "follows": null,
     "profile_visits": null
    },
@@ -2313,8 +2313,8 @@
    "titel": "Privatkundenberater (m/w/d) in Blumberg – 50.000 – 75.000 € ",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 57,
-    "views": 158,
+    "reach": 58,
+    "views": 159,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -2363,8 +2363,8 @@
    "titel": "IFS Senior Consultant (m/w/d) in Bad Krozingen – 85.000 – 11",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 60,
-    "views": 159,
+    "reach": 62,
+    "views": 161,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -2414,12 +2414,12 @@
    "sonderzeit": "11:00",
    "aktuell": {
     "reach": 1915,
-    "views": 2172,
+    "views": 2173,
     "likes": 15,
     "comments": 0,
     "saved": 3,
     "shares": 2,
-    "ig_reels_avg_watch_time": 16594,
+    "ig_reels_avg_watch_time": 16591,
     "follows": null,
     "profile_visits": null
    },
@@ -2463,13 +2463,13 @@
    "titel": "Mehrwertsteuer in Deutschland: Ein Tag lang nur 7 % zahlen ☕",
    "sonderzeit": "07:30",
    "aktuell": {
-    "reach": 192,
-    "views": 235,
+    "reach": 195,
+    "views": 239,
     "likes": 3,
     "comments": 0,
     "saved": 1,
     "shares": 0,
-    "ig_reels_avg_watch_time": 10561,
+    "ig_reels_avg_watch_time": 10531,
     "follows": null,
     "profile_visits": null
    },
@@ -2494,6 +2494,17 @@
     "ig_reels_avg_watch_time": 10057,
     "follows": null,
     "profile_visits": null
+   },
+   "tag7": {
+    "reach": 195,
+    "views": 239,
+    "likes": 3,
+    "comments": 0,
+    "saved": 1,
+    "shares": 0,
+    "ig_reels_avg_watch_time": 10531,
+    "follows": null,
+    "profile_visits": null
    }
   },
   "18065393660551113": {
@@ -2502,8 +2513,8 @@
    "titel": "Softwareentwickler Testsysteme und Automatisierung (m/w/d) i",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 52,
-    "views": 149,
+    "reach": 53,
+    "views": 150,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -2552,13 +2563,13 @@
    "titel": "Wenn der Chef dein Arbeitszeugnis schreibt 📝",
    "sonderzeit": "12:00",
    "aktuell": {
-    "reach": 1491,
-    "views": 1684,
+    "reach": 1495,
+    "views": 1687,
     "likes": 18,
     "comments": 0,
     "saved": 3,
     "shares": 0,
-    "ig_reels_avg_watch_time": 18665,
+    "ig_reels_avg_watch_time": 18650,
     "follows": null,
     "profile_visits": null
    },
@@ -2591,8 +2602,8 @@
    "titel": "Zerspanungsmechaniker (m/w/d) in Titisee – 50.000 – 60.000 €",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 44,
-    "views": 105,
+    "reach": 47,
+    "views": 112,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -2631,12 +2642,12 @@
    "sonderzeit": "11:00",
    "aktuell": {
     "reach": 1595,
-    "views": 1867,
+    "views": 1879,
     "likes": 29,
     "comments": 0,
     "saved": 5,
     "shares": 4,
-    "ig_reels_avg_watch_time": 28235,
+    "ig_reels_avg_watch_time": 28217,
     "follows": null,
     "profile_visits": null
    },
@@ -2650,6 +2661,17 @@
     "ig_reels_avg_watch_time": 28274,
     "follows": null,
     "profile_visits": null
+   },
+   "tag3": {
+    "reach": 1595,
+    "views": 1879,
+    "likes": 29,
+    "comments": 0,
+    "saved": 5,
+    "shares": 4,
+    "ig_reels_avg_watch_time": 28217,
+    "follows": null,
+    "profile_visits": null
    }
   },
   "18365065204223263": {
@@ -2658,8 +2680,8 @@
    "titel": "Verfahrensmechaniker (m/w/d) in Schramberg – 50.000 – 58.000",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 52,
-    "views": 140,
+    "reach": 53,
+    "views": 142,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -2697,13 +2719,13 @@
    "titel": "Sozialabgaben 2027: Was sich für dich ändert 💸",
    "sonderzeit": "17:00",
    "aktuell": {
-    "reach": 224,
-    "views": 267,
+    "reach": 239,
+    "views": 286,
     "likes": 0,
     "comments": 0,
     "saved": 0,
     "shares": 0,
-    "ig_reels_avg_watch_time": 9145,
+    "ig_reels_avg_watch_time": 9601,
     "follows": null,
     "profile_visits": null
    },
@@ -2717,6 +2739,23 @@
     "ig_reels_avg_watch_time": 9145,
     "follows": null,
     "profile_visits": null
+   }
+  },
+  "18174886264487729": {
+   "zeit": "2026-12-28 18:57",
+   "art": "Top Job",
+   "titel": "Privatkundenberater (m/w/d) in Villingen-Schwenningen – 50.0",
+   "sonderzeit": null,
+   "aktuell": {
+    "reach": 39,
+    "views": 124,
+    "likes": 0,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "ig_reels_avg_watch_time": null,
+    "follows": 0,
+    "profile_visits": 0
    }
   }
  },
@@ -2754,7 +2793,8 @@
   "2026-12-25": 926,
   "2026-12-26": 925,
   "2026-12-27": 925,
-  "2026-12-28": 925
+  "2026-12-28": 925,
+  "2026-12-29": 925
  },
  "konto": {
   "2026-12-16": {
@@ -3014,7 +3054,10 @@
   },
   "2026-12-27": {
    "follows_and_unfollows": null,
-   "follows_and_unfollows_nach_typ": {},
+   "follows_and_unfollows_nach_typ": {
+    "FOLLOWER": 0,
+    "NON_FOLLOWER": 0
+   },
    "reach": 292,
    "reach_nach_typ": {
     "NON_FOLLOWER": 163,
@@ -3023,6 +3066,18 @@
    "profile_views": 7,
    "views": 439,
    "accounts_engaged": 1
+  },
+  "2026-12-28": {
+   "follows_and_unfollows": null,
+   "follows_and_unfollows_nach_typ": {},
+   "reach": 118,
+   "reach_nach_typ": {
+    "FOLLOWER": 112,
+    "NON_FOLLOWER": 6
+   },
+   "profile_views": 4,
+   "views": 342,
+   "accounts_engaged": 2
   }
  },
  "konto_fehler": {}
