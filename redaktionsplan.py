@@ -86,10 +86,10 @@ def eintraege(start, tage):
             else:
                 status = "geplant"
             e["punkte"].append({"art": "reel", "zeit": zeit, "titel": _reel_titel(r), "status": status, "reel": r})
-        if tag.weekday() in REEL_ZEIT and not any(p["art"] == "reel" and not p["reel"].get("zeit") for p in e["punkte"]):
-            e["punkte"].append({"art": "offen", "zeit": REEL_ZEIT[tag.weekday()], "titel": "Reel-Thema folgt (Montags-Aufgabe)",
+        if tag.weekday() == 5 and tag >= start and not any(p["art"] == "reel" for p in e["punkte"]):
+            e["punkte"].append({"art": "offen", "zeit": "11:00", "titel": "Sketch folgt (nach Freigabe)",
                                 "status": "geplant"})
-        if tag.weekday() == 0:
+        if tag.weekday() == 0 and tag >= date(2027, 2, 8):     # Montags-Aufgabe pausiert bis 07.02.2027
             e["punkte"].append({"art": "aufgabe", "zeit": "10:13", "titel": "Neue Reel-Themen für die Folgewoche",
                                 "status": "geplant"})
         ov = os.path.join(HIER, "overrides", iso + ".json")
@@ -101,13 +101,17 @@ def eintraege(start, tage):
         else:
             e["punkte"].append({"art": "job", "zeit": "18:50", "titel": "Stelle wird um 16:07 ausgewählt",
                                 "status": "geplant"})
-        for p in e["punkte"]:                 # Feed-Beitrag nur Mo/Mi/Fr, sonst erscheint der Top Job nur als Story
+        if iso not in posts and tag.weekday() != 2:          # Top Job nur mittwochs (agent.FEED_TAGE)
+            e["punkte"] = [p for p in e["punkte"] if p["art"] != "job"]
+        for p in e["punkte"]:
             if p["art"] == "job":
                 if iso in posts:
                     feed = posts[iso]["media_id"] != "nur-story"
                 else:
-                    feed = tag.weekday() in {0, 2, 4} or (os.path.exists(ov) and "format" in json.load(open(ov, encoding="utf-8")))
+                    feed = True
                 p["art"] = "job" if feed else "story"
+        if not e["punkte"]:
+            e["punkte"].append({"art": "frei", "zeit": "", "titel": "Kein Beitrag", "status": "Pause"})
         e["punkte"].sort(key=lambda p: p["zeit"])
         plan.append(e)
     return plan
@@ -119,7 +123,7 @@ def zeichne(plan, heute, ziel=ZIEL):
         h = 30
         for p in e["punkte"]:
             h += 196 if p["art"] == "reel" else 128
-        zeilen_h.append(max(h, 120))
+        zeilen_h.append(max(h, 146))
     kopf = 250
     H = kopf + sum(zeilen_h) + 60 * (1 + sum(1 for e in plan[1:] if e["tag"].weekday() == 0)) + 120
     img = Image.new("RGB", (B, H), NAVY)
@@ -150,6 +154,9 @@ def zeichne(plan, heute, ziel=ZIEL):
         py = y + 20
         for p in e["punkte"]:
             x0 = 210
+            if p["art"] == "frei":
+                d.text((x0, y + 65), p["titel"], font=font("t400", 30), fill=GRAU, anchor="lm")
+                continue
             farbe = {"reel": ORANGE, "offen": ORANGE, "job": (70, 150, 230), "story": (70, 150, 230), "aufgabe": GRAU}[p["art"]]
             label = {"reel": "REEL", "offen": "REEL", "job": "TOP JOB + STORY", "story": "TOP JOB NUR ALS STORY", "aufgabe": "CLAUDE-AUFGABE"}[p["art"]]
             if p["art"] == "reel":
@@ -173,8 +180,8 @@ def zeichne(plan, heute, ziel=ZIEL):
             d.text((tx + 26, sy), st, font=font("t400", 26), fill=sf)
             py += 196 if p["art"] == "reel" else 128
         y += h
-    d.text((60, H - 70), f"Stand: {datetime.now(ZoneInfo('Europe/Berlin')):%d.%m.%Y %H:%M} Uhr · Reels Di/Do 07:30, "
-                         "So 17:00 · Top Job 18:50: Mo/Mi/Fr Beitrag + Story, sonst nur Story", font=font("t400", 24), fill=GRAU)
+    d.text((60, H - 70), f"Stand: {datetime.now(ZoneInfo('Europe/Berlin')):%d.%m.%Y %H:%M} Uhr · "
+                         "Mittwoch 18:50 Top Job (Beitrag + Story) · Samstag Sketch", font=font("t400", 24), fill=GRAU)
     os.makedirs(os.path.dirname(ziel), exist_ok=True)
     img.save(ziel, optimize=True)
     return ziel

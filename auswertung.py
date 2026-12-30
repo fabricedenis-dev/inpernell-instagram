@@ -27,7 +27,7 @@ KENNZAHLEN = ["reach", "views", "likes", "comments", "saved", "shares", "ig_reel
 FARBE = {"Top Job": (42, 120, 214), "Reel": (235, 104, 52), "Sketch": (27, 175, 122), "Sonstiges": (237, 161, 0)}
 # Geplante Uhrzeiten (Pünktlichkeit)
 TOPJOB_ZEIT = (18, 50)
-FEED_TAGE = {0, 2, 4}          # wie agent.FEED_TAGE (Mo, Mi, Fr); hier ohne Import, damit die Auswertung leicht bleibt
+FEED_TAGE = {2}                # wie agent.FEED_TAGE (Mittwoch); hier ohne Import, damit die Auswertung leicht bleibt
 REEL_ZEIT = {1: (7, 30), 3: (7, 30), 6: (17, 0)}
 
 
@@ -102,7 +102,7 @@ def pruefen(verlauf, heute, neu_tag1=()):
     gestern = heute - timedelta(days=1)
     bt = [e for e in verlauf["beitraege"].values() if e["zeit"].startswith(gestern.isoformat())]
     tj = [e for e in bt if e["art"] == "Top Job"]
-    if not tj and gestern.weekday() in FEED_TAGE:      # Di/Do/Sa/So erscheint der Top Job nur als Story
+    if not tj and gestern.weekday() in FEED_TAGE:      # Top Job nur mittwochs
         w.append(f"{gestern:%d.%m.}: kein Top Job erschienen.")
     for e in tj:
         ist = datetime.strptime(e["zeit"], "%Y-%m-%d %H:%M")
@@ -110,7 +110,9 @@ def pruefen(verlauf, heute, neu_tag1=()):
             w.append(f"{gestern:%d.%m.}: Top Job um {ist:%H:%M} statt 18:50.")
     plan = REEL_ZEIT.get(gestern.weekday())
     reels = [e for e in bt if e["art"] == "Reel"]
-    if plan and not reels:
+    faellig = [r for r in json.load(open(os.path.join(HIER, "reels", "warteschlange.json"), encoding="utf-8"))
+               if r.get("datum") == gestern.isoformat() and not r.get("zeit")]
+    if plan and faellig and not reels:             # nur warnen, wenn wirklich ein Reel eingeplant war
         w.append(f"{gestern:%d.%m.}: geplantes Reel ({plan[0]:02d}:{plan[1]:02d}) nicht erschienen.")
     for e in reels + [e for e in bt if e["art"] in ("Sketch", "Sonstiges") and e.get("sonderzeit")]:
         soll = e.get("sonderzeit") or (f"{plan[0]:02d}:{plan[1]:02d}" if plan else None)
