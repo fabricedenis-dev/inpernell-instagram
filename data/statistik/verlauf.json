@@ -1858,8 +1858,8 @@
     "saved": 0,
     "shares": 1,
     "ig_reels_avg_watch_time": null,
-    "follows": 0,
-    "profile_visits": 2
+    "follows": null,
+    "profile_visits": null
    },
    "tag1": {
     "reach": 172,
@@ -1940,12 +1940,12 @@
    "sonderzeit": "12:00",
    "aktuell": {
     "reach": 773,
-    "views": 943,
+    "views": 944,
     "likes": 13,
     "comments": 0,
-    "saved": 4,
+    "saved": 3,
     "shares": 5,
-    "ig_reels_avg_watch_time": 10177,
+    "ig_reels_avg_watch_time": 10170,
     "follows": null,
     "profile_visits": null
    },
@@ -2363,8 +2363,8 @@
    "titel": "IFS Senior Consultant (m/w/d) in Bad Krozingen – 85.000 – 11",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 62,
-    "views": 161,
+    "reach": 63,
+    "views": 162,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -2413,13 +2413,13 @@
    "titel": "Wenn der Bewerber das Vorstellungsgespräch führt 😎",
    "sonderzeit": "11:00",
    "aktuell": {
-    "reach": 1915,
-    "views": 2173,
+    "reach": 1923,
+    "views": 2177,
     "likes": 15,
     "comments": 0,
     "saved": 3,
     "shares": 2,
-    "ig_reels_avg_watch_time": 16591,
+    "ig_reels_avg_watch_time": 16568,
     "follows": null,
     "profile_visits": null
    },
@@ -2513,8 +2513,8 @@
    "titel": "Softwareentwickler Testsysteme und Automatisierung (m/w/d) i",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 53,
-    "views": 150,
+    "reach": 54,
+    "views": 151,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -2563,13 +2563,13 @@
    "titel": "Wenn der Chef dein Arbeitszeugnis schreibt 📝",
    "sonderzeit": "12:00",
    "aktuell": {
-    "reach": 1495,
-    "views": 1687,
+    "reach": 1499,
+    "views": 1694,
     "likes": 18,
     "comments": 0,
     "saved": 3,
     "shares": 0,
-    "ig_reels_avg_watch_time": 18650,
+    "ig_reels_avg_watch_time": 18630,
     "follows": null,
     "profile_visits": null
    },
@@ -2594,6 +2594,17 @@
     "ig_reels_avg_watch_time": 18787,
     "follows": null,
     "profile_visits": null
+   },
+   "tag7": {
+    "reach": 1499,
+    "views": 1694,
+    "likes": 18,
+    "comments": 0,
+    "saved": 3,
+    "shares": 0,
+    "ig_reels_avg_watch_time": 18630,
+    "follows": null,
+    "profile_visits": null
    }
   },
   "18659860168025462": {
@@ -2602,8 +2613,8 @@
    "titel": "Zerspanungsmechaniker (m/w/d) in Titisee – 50.000 – 60.000 €",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 47,
-    "views": 112,
+    "reach": 50,
+    "views": 117,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -2641,13 +2652,13 @@
    "titel": "Leute, die seit 5 Minuten selbstständig sind 🧾",
    "sonderzeit": "11:00",
    "aktuell": {
-    "reach": 1595,
-    "views": 1879,
+    "reach": 1604,
+    "views": 1891,
     "likes": 29,
     "comments": 0,
     "saved": 5,
     "shares": 4,
-    "ig_reels_avg_watch_time": 28217,
+    "ig_reels_avg_watch_time": 28105,
     "follows": null,
     "profile_visits": null
    },
@@ -2680,8 +2691,8 @@
    "titel": "Verfahrensmechaniker (m/w/d) in Schramberg – 50.000 – 58.000",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 53,
-    "views": 142,
+    "reach": 54,
+    "views": 143,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -2719,13 +2730,13 @@
    "titel": "Sozialabgaben 2027: Was sich für dich ändert 💸",
    "sonderzeit": "17:00",
    "aktuell": {
-    "reach": 239,
-    "views": 286,
+    "reach": 242,
+    "views": 294,
     "likes": 0,
     "comments": 0,
     "saved": 0,
     "shares": 0,
-    "ig_reels_avg_watch_time": 9601,
+    "ig_reels_avg_watch_time": 9588,
     "follows": null,
     "profile_visits": null
    },
@@ -2739,6 +2750,17 @@
     "ig_reels_avg_watch_time": 9145,
     "follows": null,
     "profile_visits": null
+   },
+   "tag3": {
+    "reach": 242,
+    "views": 294,
+    "likes": 0,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "ig_reels_avg_watch_time": 9588,
+    "follows": null,
+    "profile_visits": null
    }
   },
   "18174886264487729": {
@@ -2747,8 +2769,19 @@
    "titel": "Privatkundenberater (m/w/d) in Villingen-Schwenningen – 50.0",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 39,
-    "views": 124,
+    "reach": 45,
+    "views": 142,
+    "likes": 0,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "ig_reels_avg_watch_time": null,
+    "follows": 0,
+    "profile_visits": 0
+   },
+   "tag1": {
+    "reach": 45,
+    "views": 142,
     "likes": 0,
     "comments": 0,
     "saved": 0,
@@ -2794,7 +2827,8 @@
   "2026-12-26": 925,
   "2026-12-27": 925,
   "2026-12-28": 925,
-  "2026-12-29": 925
+  "2026-12-29": 925,
+  "2026-12-30": 925
  },
  "konto": {
   "2026-12-16": {
@@ -3069,7 +3103,10 @@
   },
   "2026-12-28": {
    "follows_and_unfollows": null,
-   "follows_and_unfollows_nach_typ": {},
+   "follows_and_unfollows_nach_typ": {
+    "FOLLOWER": 0,
+    "NON_FOLLOWER": 0
+   },
    "reach": 118,
    "reach_nach_typ": {
     "FOLLOWER": 112,
@@ -3078,6 +3115,18 @@
    "profile_views": 4,
    "views": 342,
    "accounts_engaged": 2
+  },
+  "2026-12-29": {
+   "follows_and_unfollows": null,
+   "follows_and_unfollows_nach_typ": {},
+   "reach": 88,
+   "reach_nach_typ": {
+    "NON_FOLLOWER": 11,
+    "FOLLOWER": 77
+   },
+   "profile_views": 4,
+   "views": 135,
+   "accounts_engaged": 0
   }
  },
  "konto_fehler": {}
