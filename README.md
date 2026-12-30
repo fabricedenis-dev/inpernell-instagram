@@ -93,7 +93,7 @@ Im Projekt: **Actions > Top Job des Tages > Run workflow**
   Bewerbungsweg, DM-Option und die Bitte, den Beitrag an passende Bekannte weiterzuschicken.
 - **Genau 5 Hashtags:** Beruf, #Jobs<Ort>, Region (z. B. #SchwarzwaldBaar), #Stellenangebot, #TopJobDesTages.
 - **Gehalt zuerst:** Stellen mit Gehaltsangabe kommen bevorzugt (schon nach 10 anderen Posts wieder).
-- **Zeitplan:** jeden Tag um 18:50 Uhr (änderbar in `poststunde()` in agent.py und in den `cron`-Zeilen
+- **Zeitplan:** mittwochs um 18:50 Uhr (Tage: `FEED_TAGE`, Uhrzeit: `poststunde()` in agent.py und in den `cron`-Zeilen
   des Workflows).
 - **Link-Seite:** mit Impressum/Datenschutz und Hinweis „kein Anschreiben nötig“.
 

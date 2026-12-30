@@ -62,6 +62,8 @@ Diese Regeln gelten für alle Beiträge, Stories, Reels und die Top-Job-Seite.
   Namensnennung im Bildtext). Nicht zweimal hintereinander dieselbe Musik oder denselben Hintergrund.
 
 ## Abläufe
+- Taktung (Inhaber, 30.12.2026): höchstens zwei Feed-Beiträge pro Woche, Mittwoch ein Top Job (mit Story), Samstag ein
+  Sketch. An allen anderen Tagen nichts, auch keine Top-Job-Story.
 - Redaktionsplan immer bildlich zeigen: `python redaktionsplan.py` erzeugt `vorschau/redaktionsplan.png`
   (ab heute 14 Tage, mit Status und Vorschaubildern). Nach jeder Planänderung neu erzeugen und mitschicken.
 - Veröffentlichen nur über die Workflows; Löschen geht nicht über die Schnittstelle (Inhaber löscht in der App).
