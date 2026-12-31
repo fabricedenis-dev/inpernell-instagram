@@ -1902,8 +1902,8 @@
     "saved": 0,
     "shares": 0,
     "ig_reels_avg_watch_time": null,
-    "follows": 0,
-    "profile_visits": 0
+    "follows": null,
+    "profile_visits": null
    },
    "tag1": {
     "reach": 35,
@@ -2313,8 +2313,8 @@
    "titel": "Privatkundenberater (m/w/d) in Blumberg – 50.000 – 75.000 € ",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 58,
-    "views": 159,
+    "reach": 59,
+    "views": 160,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -2363,8 +2363,8 @@
    "titel": "IFS Senior Consultant (m/w/d) in Bad Krozingen – 85.000 – 11",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 63,
-    "views": 162,
+    "reach": 65,
+    "views": 164,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -2413,13 +2413,13 @@
    "titel": "Wenn der Bewerber das Vorstellungsgespräch führt 😎",
    "sonderzeit": "11:00",
    "aktuell": {
-    "reach": 1923,
-    "views": 2177,
+    "reach": 1925,
+    "views": 2179,
     "likes": 15,
     "comments": 0,
     "saved": 3,
     "shares": 2,
-    "ig_reels_avg_watch_time": 16568,
+    "ig_reels_avg_watch_time": 16554,
     "follows": null,
     "profile_visits": null
    },
@@ -2464,12 +2464,12 @@
    "sonderzeit": "07:30",
    "aktuell": {
     "reach": 195,
-    "views": 239,
+    "views": 240,
     "likes": 3,
     "comments": 0,
     "saved": 1,
     "shares": 0,
-    "ig_reels_avg_watch_time": 10531,
+    "ig_reels_avg_watch_time": 10485,
     "follows": null,
     "profile_visits": null
    },
@@ -2513,8 +2513,8 @@
    "titel": "Softwareentwickler Testsysteme und Automatisierung (m/w/d) i",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 54,
-    "views": 151,
+    "reach": 58,
+    "views": 160,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -2563,13 +2563,13 @@
    "titel": "Wenn der Chef dein Arbeitszeugnis schreibt 📝",
    "sonderzeit": "12:00",
    "aktuell": {
-    "reach": 1499,
-    "views": 1694,
+    "reach": 1501,
+    "views": 1696,
     "likes": 18,
     "comments": 0,
     "saved": 3,
     "shares": 0,
-    "ig_reels_avg_watch_time": 18630,
+    "ig_reels_avg_watch_time": 18608,
     "follows": null,
     "profile_visits": null
    },
@@ -2613,8 +2613,8 @@
    "titel": "Zerspanungsmechaniker (m/w/d) in Titisee – 50.000 – 60.000 €",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 50,
-    "views": 117,
+    "reach": 51,
+    "views": 118,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -2644,6 +2644,17 @@
     "ig_reels_avg_watch_time": null,
     "follows": 0,
     "profile_visits": 0
+   },
+   "tag7": {
+    "reach": 51,
+    "views": 118,
+    "likes": 2,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "ig_reels_avg_watch_time": null,
+    "follows": 0,
+    "profile_visits": 0
    }
   },
   "18107512403538555": {
@@ -2652,13 +2663,13 @@
    "titel": "Leute, die seit 5 Minuten selbstständig sind 🧾",
    "sonderzeit": "11:00",
    "aktuell": {
-    "reach": 1604,
-    "views": 1891,
+    "reach": 1606,
+    "views": 1898,
     "likes": 29,
     "comments": 0,
     "saved": 5,
     "shares": 4,
-    "ig_reels_avg_watch_time": 28105,
+    "ig_reels_avg_watch_time": 28023,
     "follows": null,
     "profile_visits": null
    },
@@ -2691,8 +2702,8 @@
    "titel": "Verfahrensmechaniker (m/w/d) in Schramberg – 50.000 – 58.000",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 54,
-    "views": 143,
+    "reach": 56,
+    "views": 149,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -2730,13 +2741,13 @@
    "titel": "Sozialabgaben 2027: Was sich für dich ändert 💸",
    "sonderzeit": "17:00",
    "aktuell": {
-    "reach": 242,
-    "views": 294,
+    "reach": 250,
+    "views": 307,
     "likes": 0,
     "comments": 0,
     "saved": 0,
     "shares": 0,
-    "ig_reels_avg_watch_time": 9588,
+    "ig_reels_avg_watch_time": 9952,
     "follows": null,
     "profile_visits": null
    },
@@ -2769,8 +2780,8 @@
    "titel": "Privatkundenberater (m/w/d) in Villingen-Schwenningen – 50.0",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 45,
-    "views": 142,
+    "reach": 50,
+    "views": 157,
     "likes": 0,
     "comments": 0,
     "saved": 0,
@@ -2783,6 +2794,23 @@
     "reach": 45,
     "views": 142,
     "likes": 0,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "ig_reels_avg_watch_time": null,
+    "follows": 0,
+    "profile_visits": 0
+   }
+  },
+  "18141873055863929": {
+   "zeit": "2026-12-30 18:57",
+   "art": "Top Job",
+   "titel": "Individualkundenberater (m/w/d) in Blumberg – 60.000 – 75.00",
+   "sonderzeit": null,
+   "aktuell": {
+    "reach": 35,
+    "views": 100,
+    "likes": 1,
     "comments": 0,
     "saved": 0,
     "shares": 0,
@@ -2828,7 +2856,8 @@
   "2026-12-27": 925,
   "2026-12-28": 925,
   "2026-12-29": 925,
-  "2026-12-30": 925
+  "2026-12-30": 925,
+  "2026-12-31": 925
  },
  "konto": {
   "2026-12-16": {
@@ -3118,7 +3147,10 @@
   },
   "2026-12-29": {
    "follows_and_unfollows": null,
-   "follows_and_unfollows_nach_typ": {},
+   "follows_and_unfollows_nach_typ": {
+    "FOLLOWER": 0,
+    "NON_FOLLOWER": 0
+   },
    "reach": 88,
    "reach_nach_typ": {
     "NON_FOLLOWER": 11,
@@ -3127,6 +3159,18 @@
    "profile_views": 4,
    "views": 135,
    "accounts_engaged": 0
+  },
+  "2026-12-30": {
+   "follows_and_unfollows": null,
+   "follows_and_unfollows_nach_typ": {},
+   "reach": 97,
+   "reach_nach_typ": {
+    "NON_FOLLOWER": 2,
+    "FOLLOWER": 95
+   },
+   "profile_views": 2,
+   "views": 229,
+   "accounts_engaged": 2
   }
  },
  "konto_fehler": {}
