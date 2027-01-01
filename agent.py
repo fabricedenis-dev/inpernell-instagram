@@ -57,10 +57,10 @@ def poststunde(jetzt):
 # ein Einzelbild. Reel später z. B. an einzelnen Tagen: {1: "reel", ...}
 WOCHENPLAN = {0: "karussell", 1: "karussell", 2: "karussell", 3: "karussell", 4: "karussell", 5: "karussell",
               6: "karussell"}
-# Top Job nur an diesen Wochentagen (0 = Montag): Mittwoch, als Feed-Beitrag mit Story. An allen anderen Tagen
-# erscheint nichts, auch keine Story (Inhaber, 30.12.2026: höchstens zwei Feed-Beiträge pro Woche, Mi Top Job und
-# Sa Sketch). Gilt auch für von Hand gestartete Läufe; nur FORMAT, JOB_ID oder NEU_POSTEN erzwingen einen Beitrag.
-FEED_TAGE = {2}
+# Top Job nur an diesen Wochentagen (0 = Montag): Mo und Mi, als Feed-Beitrag mit Story. An allen anderen Tagen
+# erscheint nichts, auch keine Story (Inhaber, Januar 2027: zwei Top Jobs pro Woche, dazu
+# samstags ein Video). Gilt auch für von Hand gestartete Läufe; nur FORMAT, JOB_ID oder NEU_POSTEN erzwingen einen Beitrag.
+FEED_TAGE = {0, 2}
 NUR_STORY = "nur-story"
 # Instagram erlaubt seit Dez. 2025 höchstens 5 Hashtags. Satz: Beruf, Jobs<Ort>, Region, Absicht, Marke.
 HASHTAG_ABSICHT, HASHTAG_MARKE = "#Stellenangebot", "#TopJobDesTages"
@@ -679,7 +679,7 @@ def main():
     von_hand = (wahr("NEU_POSTEN") or (os.environ.get("FORMAT") or "").strip()
                 or os.environ.get("JOB_ID", "").strip())
     if not probe and jetzt.weekday() not in FEED_TAGE and not von_hand:
-        print("Heute ist laut Zeitplan kein Top Job vorgesehen (nur mittwochs). Ende.")
+        print("Heute ist laut Zeitplan kein Top Job vorgesehen (nur montags und mittwochs). Ende.")
         return
     protokoll = protokoll_lesen()
     mit_story = os.environ.get("STORY", "true").strip().lower() not in ("0", "false", "nein", "no")

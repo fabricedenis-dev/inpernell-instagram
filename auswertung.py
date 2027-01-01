@@ -27,7 +27,7 @@ KENNZAHLEN = ["reach", "views", "likes", "comments", "saved", "shares", "ig_reel
 FARBE = {"Top Job": (42, 120, 214), "Reel": (235, 104, 52), "Sketch": (27, 175, 122), "Sonstiges": (237, 161, 0)}
 # Geplante Uhrzeiten (Pünktlichkeit)
 TOPJOB_ZEIT = (18, 50)
-FEED_TAGE = {2}                # wie agent.FEED_TAGE (Mittwoch); hier ohne Import, damit die Auswertung leicht bleibt
+FEED_TAGE = {0, 2}             # wie agent.FEED_TAGE (Mo, Mi); hier ohne Import, damit die Auswertung leicht bleibt
 REEL_ZEIT = {1: (7, 30), 3: (7, 30), 6: (17, 0)}
 
 
@@ -102,7 +102,7 @@ def pruefen(verlauf, heute, neu_tag1=()):
     gestern = heute - timedelta(days=1)
     bt = [e for e in verlauf["beitraege"].values() if e["zeit"].startswith(gestern.isoformat())]
     tj = [e for e in bt if e["art"] == "Top Job"]
-    if not tj and gestern.weekday() in FEED_TAGE:      # Top Job nur mittwochs
+    if not tj and gestern.weekday() in FEED_TAGE:      # Top Job nur Mo und Mi
         w.append(f"{gestern:%d.%m.}: kein Top Job erschienen.")
     for e in tj:
         ist = datetime.strptime(e["zeit"], "%Y-%m-%d %H:%M")

@@ -62,7 +62,7 @@ Diese Regeln gelten für alle Beiträge, Stories, Reels und die Top-Job-Seite.
   Namensnennung im Bildtext). Nicht zweimal hintereinander dieselbe Musik oder denselben Hintergrund.
 
 ## Abläufe
-- Taktung (Inhaber, 30.12.2026): höchstens zwei Feed-Beiträge pro Woche, Mittwoch ein Top Job (mit Story), Samstag ein
+- Taktung (Inhaber, Januar 2027): zwei Top Jobs pro Woche, Montag und Mittwoch (Beitrag mit Story), dazu Samstag ein
   Sketch. An allen anderen Tagen nichts, auch keine Top-Job-Story.
   Samstage ohne freigegebenen Sketch füllen die Kurz-Tipps (Inhaber, 01.01.2027); kommt ein Sketch dazu, rücken sie
   eine Woche weiter.

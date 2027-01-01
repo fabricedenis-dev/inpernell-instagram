@@ -101,7 +101,7 @@ def eintraege(start, tage):
         else:
             e["punkte"].append({"art": "job", "zeit": "18:50", "titel": "Stelle wird um 16:07 ausgewählt",
                                 "status": "geplant"})
-        if iso not in posts and tag.weekday() != 2:          # Top Job nur mittwochs (agent.FEED_TAGE)
+        if iso not in posts and tag.weekday() not in {0, 2}:  # Top Job nur Mo und Mi (agent.FEED_TAGE)
             e["punkte"] = [p for p in e["punkte"] if p["art"] != "job"]
         for p in e["punkte"]:
             if p["art"] == "job":
@@ -181,7 +181,7 @@ def zeichne(plan, heute, ziel=ZIEL):
             py += 196 if p["art"] == "reel" else 128
         y += h
     d.text((60, H - 70), f"Stand: {datetime.now(ZoneInfo('Europe/Berlin')):%d.%m.%Y %H:%M} Uhr · "
-                         "Mittwoch 18:50 Top Job (Beitrag + Story) · Samstag Sketch", font=font("t400", 24), fill=GRAU)
+                         "Mo und Mi 18:50 Top Job (Beitrag + Story) · Samstag Video", font=font("t400", 24), fill=GRAU)
     os.makedirs(os.path.dirname(ziel), exist_ok=True)
     img.save(ziel, optimize=True)
     return ziel
