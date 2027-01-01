@@ -1632,12 +1632,12 @@
    "sonderzeit": "11:00",
    "aktuell": {
     "reach": 2800,
-    "views": 3275,
+    "views": 3276,
     "likes": 26,
     "comments": 1,
     "saved": 4,
     "shares": 5,
-    "ig_reels_avg_watch_time": 37161,
+    "ig_reels_avg_watch_time": 37148,
     "follows": null,
     "profile_visits": null
    },
@@ -1990,8 +1990,8 @@
     "saved": 0,
     "shares": 0,
     "ig_reels_avg_watch_time": null,
-    "follows": 0,
-    "profile_visits": 0
+    "follows": null,
+    "profile_visits": null
    },
    "tag1": {
     "reach": 30,
@@ -2364,7 +2364,7 @@
    "sonderzeit": null,
    "aktuell": {
     "reach": 65,
-    "views": 164,
+    "views": 165,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -2463,13 +2463,13 @@
    "titel": "Mehrwertsteuer in Deutschland: Ein Tag lang nur 7 % zahlen ☕",
    "sonderzeit": "07:30",
    "aktuell": {
-    "reach": 195,
-    "views": 240,
+    "reach": 196,
+    "views": 241,
     "likes": 3,
     "comments": 0,
     "saved": 1,
     "shares": 0,
-    "ig_reels_avg_watch_time": 10485,
+    "ig_reels_avg_watch_time": 10438,
     "follows": null,
     "profile_visits": null
    },
@@ -2513,8 +2513,8 @@
    "titel": "Softwareentwickler Testsysteme und Automatisierung (m/w/d) i",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 58,
-    "views": 160,
+    "reach": 59,
+    "views": 163,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -2563,13 +2563,13 @@
    "titel": "Wenn der Chef dein Arbeitszeugnis schreibt 📝",
    "sonderzeit": "12:00",
    "aktuell": {
-    "reach": 1501,
-    "views": 1696,
+    "reach": 1503,
+    "views": 1697,
     "likes": 18,
     "comments": 0,
     "saved": 3,
     "shares": 0,
-    "ig_reels_avg_watch_time": 18608,
+    "ig_reels_avg_watch_time": 18596,
     "follows": null,
     "profile_visits": null
    },
@@ -2613,8 +2613,8 @@
    "titel": "Zerspanungsmechaniker (m/w/d) in Titisee – 50.000 – 60.000 €",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 51,
-    "views": 118,
+    "reach": 53,
+    "views": 124,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -2663,13 +2663,13 @@
    "titel": "Leute, die seit 5 Minuten selbstständig sind 🧾",
    "sonderzeit": "11:00",
    "aktuell": {
-    "reach": 1606,
-    "views": 1898,
+    "reach": 1608,
+    "views": 1901,
     "likes": 29,
     "comments": 0,
     "saved": 5,
     "shares": 4,
-    "ig_reels_avg_watch_time": 28023,
+    "ig_reels_avg_watch_time": 27977,
     "follows": null,
     "profile_visits": null
    },
@@ -2741,13 +2741,13 @@
    "titel": "Sozialabgaben 2027: Was sich für dich ändert 💸",
    "sonderzeit": "17:00",
    "aktuell": {
-    "reach": 250,
-    "views": 307,
+    "reach": 254,
+    "views": 311,
     "likes": 0,
     "comments": 0,
     "saved": 0,
     "shares": 0,
-    "ig_reels_avg_watch_time": 9952,
+    "ig_reels_avg_watch_time": 9838,
     "follows": null,
     "profile_visits": null
    },
@@ -2780,8 +2780,8 @@
    "titel": "Privatkundenberater (m/w/d) in Villingen-Schwenningen – 50.0",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 50,
-    "views": 157,
+    "reach": 53,
+    "views": 165,
     "likes": 0,
     "comments": 0,
     "saved": 0,
@@ -2800,6 +2800,17 @@
     "ig_reels_avg_watch_time": null,
     "follows": 0,
     "profile_visits": 0
+   },
+   "tag3": {
+    "reach": 53,
+    "views": 165,
+    "likes": 0,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "ig_reels_avg_watch_time": null,
+    "follows": 0,
+    "profile_visits": 0
    }
   },
   "18141873055863929": {
@@ -2808,8 +2819,19 @@
    "titel": "Individualkundenberater (m/w/d) in Blumberg – 60.000 – 75.00",
    "sonderzeit": null,
    "aktuell": {
-    "reach": 35,
-    "views": 100,
+    "reach": 46,
+    "views": 142,
+    "likes": 1,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "ig_reels_avg_watch_time": null,
+    "follows": 0,
+    "profile_visits": 0
+   },
+   "tag1": {
+    "reach": 46,
+    "views": 142,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -2857,7 +2879,8 @@
   "2026-12-28": 925,
   "2026-12-29": 925,
   "2026-12-30": 925,
-  "2026-12-31": 925
+  "2026-12-31": 925,
+  "2027-01-01": 922
  },
  "konto": {
   "2026-12-16": {
@@ -3162,7 +3185,10 @@
   },
   "2026-12-30": {
    "follows_and_unfollows": null,
-   "follows_and_unfollows_nach_typ": {},
+   "follows_and_unfollows_nach_typ": {
+    "FOLLOWER": 0,
+    "NON_FOLLOWER": 0
+   },
    "reach": 97,
    "reach_nach_typ": {
     "NON_FOLLOWER": 2,
@@ -3171,6 +3197,18 @@
    "profile_views": 2,
    "views": 229,
    "accounts_engaged": 2
+  },
+  "2026-12-31": {
+   "follows_and_unfollows": null,
+   "follows_and_unfollows_nach_typ": {},
+   "reach": 35,
+   "reach_nach_typ": {
+    "FOLLOWER": 31,
+    "NON_FOLLOWER": 4
+   },
+   "profile_views": 4,
+   "views": 94,
+   "accounts_engaged": 0
   }
  },
  "konto_fehler": {}
